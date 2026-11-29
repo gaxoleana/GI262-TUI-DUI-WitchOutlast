@@ -7,12 +7,25 @@ public abstract class Weapon : MonoBehaviour
     [SerializeField, Min(1)] private int maxLevel = 8;
     [SerializeField, Min(0)] private int damageIncreasePerLevel = 5;
     [SerializeField, Min(0f)] private float attackSpeedIncreasePerLevel = 0.15f;
+    [SerializeField] private bool unlockedAtStart = true;
 
     protected Player player;
     private float attackTimer;
     private int weaponLevel = 1;
     private int startingDamage;
     private float startingAttackSpeed;
+
+    public abstract string DisplayName { get; }
+
+    public bool IsUnlocked
+    {
+        get { return weaponLevel > 0; }
+    }
+
+    protected virtual float AttackInterval
+    {
+        get { return 1f / Mathf.Max(0.01f, attackSpeed); }
+    }
 
     public int WeaponLevel
     {
@@ -43,7 +56,7 @@ public abstract class Weapon : MonoBehaviour
     {
         get
         {
-            if (!CanUpgrade)
+            if (!CanUpgrade || !IsUnlocked)
             {
                 return baseDamage;
             }
@@ -56,7 +69,7 @@ public abstract class Weapon : MonoBehaviour
     {
         get
         {
-            if (!CanUpgrade)
+            if (!CanUpgrade || !IsUnlocked)
             {
                 return attackSpeed;
             }
@@ -80,7 +93,7 @@ public abstract class Weapon : MonoBehaviour
 
     protected void Update()
     {
-        if (Time.timeScale <= 0f || player == null || player.CurrentHealth <= 0 || attackSpeed <= 0f)
+        if (Time.timeScale <= 0f || !IsUnlocked || player == null || player.CurrentHealth <= 0 || attackSpeed <= 0f)
         {
             return;
         }
@@ -90,7 +103,7 @@ public abstract class Weapon : MonoBehaviour
         if (attackTimer <= 0f)
         {
             Attack();
-            attackTimer = 1f / attackSpeed;
+            attackTimer = AttackInterval;
         }
     }
 
@@ -101,19 +114,33 @@ public abstract class Weapon : MonoBehaviour
             return false;
         }
 
+        if (!IsUnlocked)
+        {
+            weaponLevel = 1;
+            attackTimer = 0f;
+            return true;
+        }
+
         baseDamage = NextDamage;
         attackSpeed = NextAttackSpeed;
         weaponLevel++;
-        attackTimer = Mathf.Min(attackTimer, 1f / attackSpeed);
+        attackTimer = Mathf.Min(attackTimer, AttackInterval);
         return true;
     }
 
-    public void ResetUpgrades()
+    public virtual void ResetUpgrades()
     {
-        weaponLevel = 1;
+        weaponLevel = unlockedAtStart ? 1 : 0;
         baseDamage = startingDamage;
         attackSpeed = startingAttackSpeed;
         attackTimer = 0f;
+    }
+
+    public virtual string GetUpgradeDescription()
+    {
+        return "Damage: " + Damage + " -> " + NextDamage
+            + "\nFire rate: " + AttackSpeed.ToString("0.00") + " -> "
+            + NextAttackSpeed.ToString("0.00") + " shots/s";
     }
 
     public abstract void Attack();

@@ -4,6 +4,16 @@ public class Staff : Weapon
 {
     [SerializeField] private Projectile projectilePrefab;
 
+    public override string DisplayName
+    {
+        get { return "Staff"; }
+    }
+
+    public override string GetUpgradeDescription()
+    {
+        return base.GetUpgradeDescription() + "\nExtra pierce: " + PierceCount + " -> " + NextPierceCount;
+    }
+
     public int PierceCount
     {
         get { return GetPierceCount(WeaponLevel); }
@@ -31,7 +41,7 @@ public class Staff : Weapon
 
     public override void Attack()
     {
-        if (player == null || player.CurrentHealth <= 0 || projectilePrefab == null)
+        if (!IsUnlocked || player == null || player.CurrentHealth <= 0 || projectilePrefab == null)
         {
             return;
         }

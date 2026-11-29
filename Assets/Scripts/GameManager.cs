@@ -175,6 +175,13 @@ public class GameManager : MonoBehaviour
             projectile.enabled = false;
         }
 
+        EnemyProjectile[] enemyProjectiles = FindObjectsByType<EnemyProjectile>(FindObjectsInactive.Exclude);
+
+        foreach (EnemyProjectile projectile in enemyProjectiles)
+        {
+            projectile.enabled = false;
+        }
+
         if (RunEnded != null)
         {
             RunEnded.Invoke();

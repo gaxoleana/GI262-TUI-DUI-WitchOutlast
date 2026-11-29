@@ -23,6 +23,16 @@ public abstract class Enemy : MonoBehaviour
     private Rigidbody2D enemyBody;
     private int currentDamage;
 
+    protected Transform PlayerTarget
+    {
+        get { return player; }
+    }
+
+    public virtual float HealthMultiplier
+    {
+        get { return 1f; }
+    }
+
     public int BaseHealth
     {
         get { return baseHealth; }
@@ -40,7 +50,7 @@ public abstract class Enemy : MonoBehaviour
 
     protected void Awake()
     {
-        currentHealth = baseHealth;
+        currentHealth = Mathf.Max(1, Mathf.CeilToInt(baseHealth * HealthMultiplier));
         currentDamage = baseDamage;
         enemyBody = GetComponent<Rigidbody2D>();
     }
@@ -68,6 +78,29 @@ public abstract class Enemy : MonoBehaviour
         Vector2 movement = nextPosition - enemyPosition;
 
         enemyBody.linearVelocity = movement / Time.fixedDeltaTime;
+    }
+
+    protected void RetreatFromPlayer()
+    {
+        if (player == null)
+        {
+            StopMoving();
+            return;
+        }
+
+        Vector2 direction = enemyBody.position - (Vector2)player.position;
+
+        if (direction.sqrMagnitude < 0.001f)
+        {
+            direction = Vector2.right;
+        }
+
+        enemyBody.linearVelocity = direction.normalized * moveSpeed;
+    }
+
+    protected void StopMoving()
+    {
+        enemyBody.linearVelocity = Vector2.zero;
     }
 
     protected void OnDisable()

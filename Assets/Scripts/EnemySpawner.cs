@@ -3,7 +3,34 @@ using UnityEngine;
 
 public class EnemySpawner : MonoBehaviour
 {
+    [System.Serializable]
+    public class SpawnChances
+    {
+        [Min(0f)] public float tank;
+        [Min(0f)] public float range;
+        [Min(0f)] public float assassin;
+
+        public SpawnChances(float tankChance, float rangeChance, float assassinChance)
+        {
+            tank = tankChance;
+            range = rangeChance;
+            assassin = assassinChance;
+        }
+    }
+
     [SerializeField] private Enemy enemyPrefab;
+    [SerializeField] private Enemy[] additionalEnemyPrefabs;
+    [SerializeField, Min(1f)] private float spawnChanceInterval = 300f;
+    [SerializeField] private SpawnChances[] spawnChancesByStep =
+    {
+        new SpawnChances(80f, 15f, 5f),
+        new SpawnChances(75f, 15f, 10f),
+        new SpawnChances(65f, 20f, 15f),
+        new SpawnChances(55f, 25f, 20f),
+        new SpawnChances(45f, 30f, 25f),
+        new SpawnChances(37f, 33f, 30f),
+        new SpawnChances(33.3333f, 33.3333f, 33.3333f)
+    };
     [SerializeField] private Player player;
     [SerializeField] private GameManager gameManager;
     [SerializeField] private EnemyScaling scaling;
@@ -63,28 +90,108 @@ public class EnemySpawner : MonoBehaviour
             return null;
         }
 
+        Enemy selectedPrefab = SelectEnemyPrefab();
         Vector2 spawnPosition;
 
-        if (!TrySelectSpawnPosition(out spawnPosition))
+        if (!TrySelectSpawnPosition(selectedPrefab, out spawnPosition))
         {
             return null;
         }
 
         float elapsedTime = gameManager.ElapsedTime;
-        int health = scaling.CalculateHealth(enemyPrefab.BaseHealth, elapsedTime);
-        int damage = scaling.CalculateDamage(enemyPrefab.BaseDamage, elapsedTime);
+        int scaledHealth = scaling.CalculateHealth(selectedPrefab.BaseHealth, elapsedTime);
+        int health = Mathf.Max(1, Mathf.CeilToInt(scaledHealth * selectedPrefab.HealthMultiplier));
+        int damage = scaling.CalculateDamage(selectedPrefab.BaseDamage, elapsedTime);
 
-        Enemy enemy = Instantiate(enemyPrefab, spawnPosition, Quaternion.identity);
+        Enemy enemy = Instantiate(selectedPrefab, spawnPosition, Quaternion.identity);
         enemy.Initialize(player.transform, health, damage);
         return enemy;
     }
 
-    private bool TrySelectSpawnPosition(out Vector2 spawnPosition)
+    public Vector3 GetSpawnChances(float elapsedTime)
+    {
+        if (spawnChancesByStep == null || spawnChancesByStep.Length == 0)
+        {
+            return new Vector3(80f, 15f, 5f);
+        }
+
+        float interval = Mathf.Max(1f, spawnChanceInterval);
+        int step = Mathf.FloorToInt(Mathf.Max(0f, elapsedTime) / interval);
+        int index = Mathf.Min(step, spawnChancesByStep.Length - 1);
+        SpawnChances chances = spawnChancesByStep[index];
+        Vector3 weights = new Vector3(Mathf.Max(0f, chances.tank),
+            Mathf.Max(0f, chances.range), Mathf.Max(0f, chances.assassin));
+        float totalWeight = weights.x + weights.y + weights.z;
+
+        if (totalWeight <= 0f)
+        {
+            return new Vector3(80f, 15f, 5f);
+        }
+
+        return weights / totalWeight * 100f;
+    }
+
+    private float GetSpawnWeight(Enemy prefab, Vector3 chances)
+    {
+        if (prefab is EnemyRange)
+        {
+            return chances.y;
+        }
+
+        if (prefab is EnemyAssassin)
+        {
+            return chances.z;
+        }
+
+        return chances.x;
+    }
+
+    private Enemy SelectEnemyPrefab()
+    {
+        List<Enemy> prefabs = new List<Enemy> { enemyPrefab };
+
+        if (additionalEnemyPrefabs != null)
+        {
+            foreach (Enemy prefab in additionalEnemyPrefabs)
+            {
+                if (prefab != null)
+                {
+                    prefabs.Add(prefab);
+                }
+            }
+        }
+
+        Vector3 chances = GetSpawnChances(gameManager.ElapsedTime);
+        float totalWeight = 0f;
+
+        foreach (Enemy prefab in prefabs)
+        {
+            totalWeight += GetSpawnWeight(prefab, chances);
+        }
+
+        float randomWeight = Random.value * totalWeight;
+        float accumulatedWeight = 0f;
+
+        foreach (Enemy prefab in prefabs)
+        {
+            float weight = GetSpawnWeight(prefab, chances);
+            accumulatedWeight += weight;
+
+            if (weight > 0f && randomWeight <= accumulatedWeight)
+            {
+                return prefab;
+            }
+        }
+
+        return enemyPrefab;
+    }
+
+    private bool TrySelectSpawnPosition(Enemy selectedPrefab, out Vector2 spawnPosition)
     {
         spawnPosition = Vector2.zero;
 
-        CircleCollider2D enemyCollider = enemyPrefab.GetComponent<CircleCollider2D>();
-        Vector3 enemyScale = enemyPrefab.transform.lossyScale;
+        CircleCollider2D enemyCollider = selectedPrefab.GetComponent<CircleCollider2D>();
+        Vector3 enemyScale = selectedPrefab.transform.lossyScale;
         float largestScale = Mathf.Max(Mathf.Abs(enemyScale.x), Mathf.Abs(enemyScale.y));
         float enemyRadius = enemyCollider.radius * largestScale;
         float floorInset = enemyRadius + 0.05f;

@@ -2,6 +2,14 @@
 #
 # Get latest from https://github.com/github/gitignore/blob/main/Unity.gitignore
 #
+# Track the Unity game and Git settings only at the repository root.
+/*
+!/Assets/
+!/Packages/
+!/ProjectSettings/
+!/.gitignore
+!/.gitattributes
+
 .utmp/
 /[Ll]ibrary/
 /[Tt]emp/

@@ -13,6 +13,14 @@ public class LevelUpManager : MonoBehaviour
     [SerializeField] private Button staffButton;
     [SerializeField] private TMP_Text staffName;
     [SerializeField] private TMP_Text staffDescription;
+    [SerializeField] private FireSpell fireSpell;
+    [SerializeField] private Button fireSpellButton;
+    [SerializeField] private TMP_Text fireSpellName;
+    [SerializeField] private TMP_Text fireSpellDescription;
+    [SerializeField] private AcidSpit acidSpit;
+    [SerializeField] private Button acidSpitButton;
+    [SerializeField] private TMP_Text acidSpitName;
+    [SerializeField] private TMP_Text acidSpitDescription;
 
     private int pendingUpgrades;
 
@@ -57,7 +65,7 @@ public class LevelUpManager : MonoBehaviour
 
     private void QueueUpgrade()
     {
-        if (!gameManager.IsRunning || player.CurrentHealth <= 0 || !staff.CanUpgrade)
+        if (!gameManager.IsRunning || player.CurrentHealth <= 0 || !HasAvailableUpgrades())
         {
             return;
         }
@@ -68,7 +76,7 @@ public class LevelUpManager : MonoBehaviour
 
     public void ShowUpgradeChoices()
     {
-        if (pendingUpgrades <= 0 || !staff.CanUpgrade || !gameManager.IsRunning || player.CurrentHealth <= 0)
+        if (pendingUpgrades <= 0 || !HasAvailableUpgrades() || !gameManager.IsRunning || player.CurrentHealth <= 0)
         {
             FinishChoices();
             return;
@@ -80,27 +88,82 @@ public class LevelUpManager : MonoBehaviour
             return;
         }
 
-        staffName.text = "Staff LV " + staff.WeaponLevel + " > LV " + (staff.WeaponLevel + 1);
-        staffDescription.text = "Damage: " + staff.Damage + " -> " + staff.NextDamage
-            + "\nFire rate: " + staff.AttackSpeed.ToString("0.00") + " -> "
-            + staff.NextAttackSpeed.ToString("0.00") + " shots/s"
-            + "\nExtra pierce: " + staff.PierceCount + " -> " + staff.NextPierceCount;
-
+        RefreshChoice(staff, staffButton, staffName, staffDescription);
+        RefreshChoice(fireSpell, fireSpellButton, fireSpellName, fireSpellDescription);
+        RefreshChoice(acidSpit, acidSpitButton, acidSpitName, acidSpitDescription);
         upgradePanel.SetActive(true);
-        staffButton.interactable = true;
-        staffButton.Select();
+
+        if (staffButton.interactable)
+        {
+            staffButton.Select();
+        }
+        else if (fireSpellButton != null && fireSpellButton.interactable)
+        {
+            fireSpellButton.Select();
+        }
+        else if (acidSpitButton != null && acidSpitButton.interactable)
+        {
+            acidSpitButton.Select();
+        }
     }
 
     public void ChooseStaffUpgrade()
+    {
+        ChooseUpgrade(staff);
+    }
+
+    public void ChooseFireSpellUpgrade()
+    {
+        ChooseUpgrade(fireSpell);
+    }
+
+    public void ChooseAcidSpitUpgrade()
+    {
+        ChooseUpgrade(acidSpit);
+    }
+
+    private bool HasAvailableUpgrades()
+    {
+        return (staff != null && staff.CanUpgrade)
+            || (fireSpell != null && fireSpell.CanUpgrade)
+            || (acidSpit != null && acidSpit.CanUpgrade);
+    }
+
+    private void RefreshChoice(Weapon weapon, Button button, TMP_Text title, TMP_Text description)
+    {
+        if (weapon == null || button == null || title == null || description == null)
+        {
+            return;
+        }
+
+        button.interactable = weapon.CanUpgrade;
+
+        if (!weapon.CanUpgrade)
+        {
+            title.text = weapon.DisplayName + " LV " + weapon.WeaponLevel + " MAX";
+            description.text = "Fully upgraded";
+        }
+        else if (!weapon.IsUnlocked)
+        {
+            title.text = "Learn " + weapon.DisplayName + " LV 1";
+            description.text = weapon.GetUpgradeDescription();
+        }
+        else
+        {
+            title.text = weapon.DisplayName + " LV " + weapon.WeaponLevel + " > LV " + (weapon.WeaponLevel + 1);
+            description.text = weapon.GetUpgradeDescription();
+        }
+    }
+
+    private void ChooseUpgrade(Weapon weapon)
     {
         if (!IsChoosingUpgrade || !gameManager.IsRunning || !gameManager.IsPaused || player.CurrentHealth <= 0)
         {
             return;
         }
 
-        if (!upgradeManager.UpgradeWeapon(staff))
+        if (!upgradeManager.UpgradeWeapon(weapon))
         {
-            FinishChoices();
             return;
         }
 
@@ -123,8 +186,9 @@ public class LevelUpManager : MonoBehaviour
             upgradePanel.SetActive(false);
         }
 
-        if (staffButton != null && EventSystem.current != null
-            && EventSystem.current.currentSelectedGameObject == staffButton.gameObject)
+        if (upgradePanel != null && EventSystem.current != null
+            && EventSystem.current.currentSelectedGameObject != null
+            && EventSystem.current.currentSelectedGameObject.transform.IsChildOf(upgradePanel.transform))
         {
             EventSystem.current.SetSelectedGameObject(null);
         }

@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1018749981389546534
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3294037239124731653}
+  - component: {fileID: 1070292199330491708}
+  m_Layer: 0
+  m_Name: Acid Spit
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3294037239124731653
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1018749981389546534}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1070292199330491708
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1018749981389546534}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 915939e807f844a2ad47e569e98ac94b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AcidSpit
+  baseDamage: 10
+  attackSpeed: 0.33333334
+  maxLevel: 8
+  damageIncreasePerLevel: 5
+  attackSpeedIncreasePerLevel: 0
+  unlockedAtStart: 0
+  poisonPrefab: {fileID: 7745647503003460814, guid: 84e9b99cb4c9fdd46b544ec8c0d09162, type: 3}
+  globPrefab: {fileID: 608662711791782121, guid: afc101ed5b9bac8458182b1ca2567ac1, type: 3}
+  floor: {fileID: 0}
+  throwRadius: 6
+  poisonRadius: 1.25
+  duration: 5
+  attackInterval: 3

@@ -226,6 +226,16 @@ public class Player : MonoBehaviour
         }
     }
 
+    public void Heal(int amount)
+    {
+        if (amount <= 0 || currentHealth <= 0)
+        {
+            return;
+        }
+
+        currentHealth = Mathf.Min(baseHealth, currentHealth + amount);
+    }
+
     public void TakeDamage(int damage)
     {
         /*
