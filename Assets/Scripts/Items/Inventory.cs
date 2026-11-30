@@ -11,62 +11,51 @@ public class Inventory : MonoBehaviour
     [SerializeField, Min(1)] private int capacity = 3;
     private readonly List<Item> items = new List<Item>();
 
-    private InputAction useItem1;
-    private InputAction useItem2;
-    private InputAction useItem3;
+    private readonly InputAction[] useItemActions = new InputAction[3];
 
-    public int Count
-    {
-        get { return items.Count; }
-    }
+    public int Count => items.Count;
 
-    public bool CanUseItems
-    {
-        get { return gameManager.IsRunning && !gameManager.IsPaused && player.CurrentHealth > 0 && Time.timeScale > 0f; }
-    }
+    public bool CanUseItems => gameManager.IsRunning && !gameManager.IsPaused && player.CurrentHealth > 0 && Time.timeScale > 0f;
 
     private void Awake()
     {
-        useItem1 = InputSystem.actions.FindAction("Player/UseItem1", true);
-        useItem2 = InputSystem.actions.FindAction("Player/UseItem2", true);
-        useItem3 = InputSystem.actions.FindAction("Player/UseItem3", true);
+        for (int i = 0; i < useItemActions.Length; i++)
+        {
+            useItemActions[i] = InputSystem.actions.FindAction("Player/UseItem" + (i + 1), true);
+        }
     }
 
     private void OnEnable()
     {
         gameManager.RunStarted += ClearItems;
-        useItem1.performed += OnUseItem;
-        useItem2.performed += OnUseItem;
-        useItem3.performed += OnUseItem;
-        useItem1.Enable();
-        useItem2.Enable();
-        useItem3.Enable();
+
+        foreach (InputAction action in useItemActions)
+        {
+            action.performed += OnUseItem;
+            action.Enable();
+        }
     }
 
     private void OnDisable()
     {
         gameManager.RunStarted -= ClearItems;
-        useItem1.performed -= OnUseItem;
-        useItem2.performed -= OnUseItem;
-        useItem3.performed -= OnUseItem;
-        useItem1.Disable();
-        useItem2.Disable();
-        useItem3.Disable();
+
+        foreach (InputAction action in useItemActions)
+        {
+            action.performed -= OnUseItem;
+            action.Disable();
+        }
     }
 
     private void OnUseItem(InputAction.CallbackContext context)
     {
-        if (context.action == useItem1)
+        for (int i = 0; i < useItemActions.Length; i++)
         {
-            UseItem(0);
-        }
-        else if (context.action == useItem2)
-        {
-            UseItem(1);
-        }
-        else if (context.action == useItem3)
-        {
-            UseItem(2);
+            if (context.action == useItemActions[i])
+            {
+                UseItem(i);
+                return;
+            }
         }
     }
 

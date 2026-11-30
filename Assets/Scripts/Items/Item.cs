@@ -5,10 +5,7 @@ public abstract class Item : MonoBehaviour
     [SerializeField] private string itemName;
     private Inventory owner;
 
-    public bool IsStored
-    {
-        get { return owner != null; }
-    }
+    public bool IsStored => owner != null;
 
     public void Store(Inventory inventory)
     {
@@ -18,10 +15,7 @@ public abstract class Item : MonoBehaviour
         gameObject.SetActive(false);
     }
 
-    public string ItemName
-    {
-        get { return itemName; }
-    }
+    public string ItemName => itemName;
 
     public Sprite Icon
     {
@@ -32,10 +26,7 @@ public abstract class Item : MonoBehaviour
         }
     }
 
-    public virtual bool CanUseManually
-    {
-        get { return true; }
-    }
+    public virtual bool CanUseManually => true;
 
     public abstract void Use(Player player);
 }

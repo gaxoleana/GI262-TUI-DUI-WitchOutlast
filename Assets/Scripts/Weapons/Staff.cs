@@ -3,21 +3,11 @@ using UnityEngine;
 public class Staff : Weapon
 {
     [SerializeField] private Projectile projectilePrefab;
+    [SerializeField] private AudioSource shootAudioSource;
 
-    public override string DisplayName
-    {
-        get { return "Staff"; }
-    }
+    public override string DisplayName => "Staff";
 
-    public int PierceCount
-    {
-        get { return GetPierceCount(WeaponLevel); }
-    }
-
-    public int NextPierceCount
-    {
-        get { return GetPierceCount(Mathf.Min(WeaponLevel + 1, MaxLevel)); }
-    }
+    public int PierceCount => GetPierceCount(WeaponLevel);
 
     private int GetPierceCount(int level)
     {
@@ -57,6 +47,11 @@ public class Staff : Weapon
 
         Projectile projectile = Instantiate(projectilePrefab, transform.position, Quaternion.identity);
         projectile.Initialize(shootDirection, baseDamage, PierceCount);
+
+        if (shootAudioSource != null && shootAudioSource.clip != null)
+        {
+            shootAudioSource.PlayOneShot(shootAudioSource.clip);
+        }
     }
 
     private Enemy FindNearestEnemy()

@@ -8,10 +8,7 @@ public class SecretDoor : MonoBehaviour
     [SerializeField] private SpriteRenderer doorRenderer;
     private bool isOpen;
 
-    public bool IsOpen
-    {
-        get { return isOpen; }
-    }
+    public bool IsOpen => isOpen;
 
     private void OnTriggerStay2D(Collider2D other)
     {

@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class EnemyRange : Enemy
+public class EnemyMage : Enemy
 {
     [SerializeField] private EnemyProjectile projectilePrefab;
     [SerializeField, Min(0.1f)] private float retreatDistance = 5f;

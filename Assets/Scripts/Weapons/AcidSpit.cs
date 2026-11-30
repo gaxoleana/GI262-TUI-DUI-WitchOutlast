@@ -13,9 +13,9 @@ public class AcidSpit : Weapon
     private readonly List<PoisonPool> pools = new List<PoisonPool>();
     private readonly List<AcidGlob> globs = new List<AcidGlob>();
 
-    public override string DisplayName { get { return "Acid Spit"; } }
-    public int PoisonCount { get { return Mathf.Max(1, WeaponLevel); } }
-    protected override float AttackInterval { get { return Mathf.Max(0.1f, attackInterval); } }
+    public override string DisplayName => "Acid Spit";
+    public int PoisonCount => Mathf.Max(1, WeaponLevel);
+    protected override float AttackInterval => Mathf.Max(0.1f, attackInterval);
 
     public override void Attack()
     {

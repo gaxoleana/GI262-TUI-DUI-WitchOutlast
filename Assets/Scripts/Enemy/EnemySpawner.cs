@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Serialization;
 
 public class EnemySpawner : MonoBehaviour
 {
@@ -7,13 +8,13 @@ public class EnemySpawner : MonoBehaviour
     public class SpawnChances
     {
         [Min(0f)] public float tank;
-        [Min(0f)] public float range;
+        [FormerlySerializedAs("range"), Min(0f)] public float mage;
         [Min(0f)] public float assassin;
 
-        public SpawnChances(float tankChance, float rangeChance, float assassinChance)
+        public SpawnChances(float tankChance, float mageChance, float assassinChance)
         {
             tank = tankChance;
-            range = rangeChance;
+            mage = mageChance;
             assassin = assassinChance;
         }
     }
@@ -46,6 +47,8 @@ public class EnemySpawner : MonoBehaviour
     [SerializeField, Min(0.1f)] private float spawnDistance = 1f;
     [SerializeField, Min(0.1f)] private float spawnBandWidth = 2f;
 
+    private bool CanSpawn => Time.timeScale > 0f && isSpawning && player != null && player.CurrentHealth > 0;
+
     private bool isSpawning;
     private float spawnTimer;
     private bool hasSpawnedEndSessionEnemy;
@@ -61,7 +64,7 @@ public class EnemySpawner : MonoBehaviour
 
     private void Update()
     {
-        if (Time.timeScale <= 0f || !isSpawning || player == null || player.CurrentHealth <= 0)
+        if (!CanSpawn)
         {
             return;
         }
@@ -117,9 +120,7 @@ public class EnemySpawner : MonoBehaviour
 
     private bool TrySelectEndSessionPosition(out Vector2 position)
     {
-        CircleCollider2D collider = endSessionEnemyPrefab.GetComponent<CircleCollider2D>();
-        Vector3 scale = endSessionEnemyPrefab.transform.lossyScale;
-        float radius = collider.radius * Mathf.Max(Mathf.Abs(scale.x), Mathf.Abs(scale.y));
+        float radius = GetEnemyRadius(endSessionEnemyPrefab);
         int wallMask = LayerMask.GetMask("Wall");
 
         for (int attempt = 0; attempt < 20; attempt++)
@@ -155,7 +156,7 @@ public class EnemySpawner : MonoBehaviour
 
     public Enemy SpawnEnemy()
     {
-        if (Time.timeScale <= 0f || !isSpawning || player == null || player.CurrentHealth <= 0)
+        if (!CanSpawn)
         {
             return null;
         }
@@ -202,7 +203,7 @@ public class EnemySpawner : MonoBehaviour
         int index = Mathf.Min(step, spawnChancesByStep.Length - 1);
         SpawnChances chances = spawnChancesByStep[index];
         Vector3 weights = new Vector3(Mathf.Max(0f, chances.tank),
-            Mathf.Max(0f, chances.range), Mathf.Max(0f, chances.assassin));
+            Mathf.Max(0f, chances.mage), Mathf.Max(0f, chances.assassin));
         float totalWeight = weights.x + weights.y + weights.z;
 
         if (totalWeight <= 0f)
@@ -215,7 +216,7 @@ public class EnemySpawner : MonoBehaviour
 
     private float GetSpawnWeight(Enemy prefab, Vector3 chances)
     {
-        if (prefab is EnemyRange)
+        if (prefab is EnemyMage)
         {
             return chances.y;
         }
@@ -268,14 +269,18 @@ public class EnemySpawner : MonoBehaviour
         return enemyPrefab;
     }
 
+    private float GetEnemyRadius(Enemy prefab)
+    {
+        CircleCollider2D collider = prefab.GetComponent<CircleCollider2D>();
+        Vector3 scale = prefab.transform.lossyScale;
+        return collider.radius * Mathf.Max(Mathf.Abs(scale.x), Mathf.Abs(scale.y));
+    }
+
     private bool TrySelectSpawnPosition(Enemy selectedPrefab, out Vector2 spawnPosition)
     {
         spawnPosition = Vector2.zero;
 
-        CircleCollider2D enemyCollider = selectedPrefab.GetComponent<CircleCollider2D>();
-        Vector3 enemyScale = selectedPrefab.transform.lossyScale;
-        float largestScale = Mathf.Max(Mathf.Abs(enemyScale.x), Mathf.Abs(enemyScale.y));
-        float enemyRadius = enemyCollider.radius * largestScale;
+        float enemyRadius = GetEnemyRadius(selectedPrefab);
         float floorInset = enemyRadius + 0.05f;
 
         Bounds floorBounds = floor.bounds;

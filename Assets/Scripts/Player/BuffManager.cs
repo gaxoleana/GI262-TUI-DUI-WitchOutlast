@@ -18,8 +18,8 @@ public class BuffManager : MonoBehaviour
 
     private readonly List<ActiveBuff> activeBuffs = new List<ActiveBuff>();
 
-    public float SpeedMultiplier { get { return GetMultiplier(BuffType.Speed); } }
-    public float AttackSpeedMultiplier { get { return GetMultiplier(BuffType.AttackSpeed); } }
+    public float SpeedMultiplier => GetMultiplier(BuffType.Speed);
+    public float AttackSpeedMultiplier => GetMultiplier(BuffType.AttackSpeed);
 
     private float GetMultiplier(BuffType type)
     {

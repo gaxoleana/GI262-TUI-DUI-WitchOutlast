@@ -4,11 +4,10 @@ using UnityEngine;
 public abstract class Enemy : MonoBehaviour
 {
     public static event System.Action Killed;
+    public event System.Action Damaged;
+    public event System.Action MovementStopped;
 
-    [SerializeField] private bool spriteFacesRight = true;
-    private Animator animator;
-    private SpriteRenderer spriteRenderer;
-
+    public Vector2 Velocity => enemyBody.linearVelocity;
 
     [SerializeField] private Transform player;
     [SerializeField] private float moveSpeed = 1f;
@@ -17,49 +16,26 @@ public abstract class Enemy : MonoBehaviour
     [SerializeField] private int baseDamage = 4;
     [SerializeField] private ExpOrb expOrbPrefab;
 
-    public int CurrentHealth
-    {
-        get
-        {
-            return currentHealth;
-        }
-    }
+    public int CurrentHealth => currentHealth;
 
     protected Rigidbody2D enemyBody;
     private int currentDamage;
 
-    protected Transform PlayerTarget
-    {
-        get { return player; }
-    }
+    protected Transform PlayerTarget => player;
 
-    public virtual float HealthMultiplier
-    {
-        get { return 1f; }
-    }
+    public virtual float HealthMultiplier => 1f;
 
-    public int BaseHealth
-    {
-        get { return baseHealth; }
-    }
+    public int BaseHealth => baseHealth;
 
-    public int BaseDamage
-    {
-        get { return baseDamage; }
-    }
+    public int BaseDamage => baseDamage;
 
-    public int Damage
-    {
-        get { return currentDamage; }
-    }
+    public int Damage => currentDamage;
 
     protected virtual void Awake()
     {
         currentHealth = Mathf.Max(1, Mathf.CeilToInt(baseHealth * HealthMultiplier));
         currentDamage = baseDamage;
         enemyBody = GetComponent<Rigidbody2D>();
-        animator = GetComponent<Animator>();
-        spriteRenderer = GetComponent<SpriteRenderer>();
     }
 
     public void Initialize(Transform playerTarget, int health, int damage)
@@ -110,45 +86,11 @@ public abstract class Enemy : MonoBehaviour
         enemyBody.linearVelocity = Vector2.zero;
     }
 
-    private void LateUpdate()
-    {
-        UpdateFacingDirection();
-
-        if (animator != null)
-        {
-            bool isWalking = CurrentHealth > 0 && Time.timeScale > 0f
-                && enemyBody.linearVelocity.sqrMagnitude > 0.001f;
-            animator.SetBool("isWalk", isWalking);
-        }
-    }
-
-    private void UpdateFacingDirection()
-    {
-        if (spriteRenderer == null || CurrentHealth <= 0 || Time.timeScale <= 0f)
-        {
-            return;
-        }
-
-        float horizontalSpeed = enemyBody.linearVelocity.x;
-
-        if (horizontalSpeed > 0.01f)
-        {
-            spriteRenderer.flipX = !spriteFacesRight;
-        }
-        else if (horizontalSpeed < -0.01f)
-        {
-            spriteRenderer.flipX = spriteFacesRight;
-        }
-    }
-
     protected virtual void OnDisable()
     {
         enemyBody.linearVelocity = Vector2.zero;
 
-        if (animator != null)
-        {
-            animator.SetBool("isWalk", false);
-        }
+        MovementStopped?.Invoke();
     }
 
     protected void OnTriggerStay2D(Collider2D other)
@@ -175,24 +117,22 @@ public abstract class Enemy : MonoBehaviour
 
         currentHealth = Mathf.Max(0, currentHealth - damage);
 
-        if (animator != null && currentHealth > 0)
+        if (currentHealth > 0)
         {
-            animator.SetTrigger("isHurt");
+            Damaged?.Invoke();
         }
 
         if (currentHealth == 0)
         {
             enemyBody.linearVelocity = Vector2.zero;
+            MovementStopped?.Invoke();
 
             if (expOrbPrefab != null)
             {
                 Instantiate(expOrbPrefab, transform.position, Quaternion.identity);
             }
 
-            if (Killed != null)
-            {
-                Killed.Invoke();
-            }
+            Killed?.Invoke();
 
             Destroy(gameObject);
         }

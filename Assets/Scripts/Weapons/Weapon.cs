@@ -17,71 +17,21 @@ public abstract class Weapon : MonoBehaviour
 
     public abstract string DisplayName { get; }
 
-    public bool IsUnlocked
-    {
-        get { return weaponLevel > 0; }
-    }
+    public bool IsUnlocked => weaponLevel > 0;
 
-    protected virtual float AttackInterval
-    {
-        get { return 1f / Mathf.Max(0.01f, attackSpeed); }
-    }
+    protected virtual float AttackInterval => 1f / Mathf.Max(0.01f, attackSpeed);
 
-    protected virtual float AttackProgressSpeed
-    {
-        get { return player.AttackSpeedMultiplier; }
-    }
+    protected virtual float AttackProgressSpeed => player.AttackSpeedMultiplier;
 
-    public int WeaponLevel
-    {
-        get { return weaponLevel; }
-    }
+    public int WeaponLevel => weaponLevel;
 
-    public int MaxLevel
-    {
-        get { return Mathf.Max(1, maxLevel); }
-    }
+    public int MaxLevel => Mathf.Max(1, maxLevel);
 
-    public int Damage
-    {
-        get { return baseDamage; }
-    }
+    public int Damage => baseDamage;
 
-    public float AttackSpeed
-    {
-        get { return attackSpeed; }
-    }
+    public float AttackSpeed => attackSpeed;
 
-    public bool CanUpgrade
-    {
-        get { return weaponLevel < MaxLevel; }
-    }
-
-    public int NextDamage
-    {
-        get
-        {
-            if (!CanUpgrade || !IsUnlocked)
-            {
-                return baseDamage;
-            }
-
-            return baseDamage + Mathf.Max(0, damageIncreasePerLevel);
-        }
-    }
-
-    public float NextAttackSpeed
-    {
-        get
-        {
-            if (!CanUpgrade || !IsUnlocked)
-            {
-                return attackSpeed;
-            }
-
-            return attackSpeed + Mathf.Max(0f, attackSpeedIncreasePerLevel);
-        }
-    }
+    public bool CanUpgrade => weaponLevel < MaxLevel;
 
     protected void Awake()
     {
@@ -126,8 +76,8 @@ public abstract class Weapon : MonoBehaviour
             return true;
         }
 
-        baseDamage = NextDamage;
-        attackSpeed = NextAttackSpeed;
+        baseDamage += Mathf.Max(0, damageIncreasePerLevel);
+        attackSpeed += Mathf.Max(0f, attackSpeedIncreasePerLevel);
         weaponLevel++;
         attackTimer = Mathf.Min(attackTimer, AttackInterval);
         return true;

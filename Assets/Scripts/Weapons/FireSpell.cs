@@ -11,15 +11,31 @@ public class FireSpell : Weapon
     [SerializeField, Min(0f)] private float cooldownDecreasePerLevel = 0.5f;
     private readonly List<FireballOrbit> fireballs = new List<FireballOrbit>();
 
-    public override string DisplayName { get { return "Fire Spell"; } }
-    public int FireballCount { get { return Mathf.Max(1, WeaponLevel); } }
-    public bool IsPermanent { get { return IsUnlocked && WeaponLevel >= MaxLevel; } }
-    public float Duration { get { return duration + Mathf.Max(0, WeaponLevel - 1) * durationIncreasePerLevel; } }
-    public float Cooldown { get { return IsPermanent ? 0f : Mathf.Max(0.5f, cooldown - Mathf.Max(0, WeaponLevel - 1) * cooldownDecreasePerLevel); } }
-    protected override float AttackInterval { get { return IsPermanent ? 0.1f : Duration + Cooldown; } }
+    public override string DisplayName => "Fire Spell";
+    public int FireballCount => Mathf.Max(1, WeaponLevel);
+    public bool IsPermanent => IsUnlocked && WeaponLevel >= MaxLevel;
+    private int UpgradeCount => Mathf.Max(0, WeaponLevel - 1);
+    public float Duration => duration + UpgradeCount * durationIncreasePerLevel;
+    public float Cooldown
+    {
+        get
+        {
+            if (IsPermanent)
+            {
+                return 0f;
+            }
+
+            return Mathf.Max(0.5f, cooldown - UpgradeCount * cooldownDecreasePerLevel);
+        }
+    }
+    protected override float AttackInterval => IsPermanent ? 0.1f : Duration + Cooldown;
     protected override float AttackProgressSpeed
     {
-        get { return (Duration + Cooldown) / (Duration + Cooldown / player.AttackSpeedMultiplier); }
+        get
+        {
+            float boostedCooldown = Cooldown / player.AttackSpeedMultiplier;
+            return (Duration + Cooldown) / (Duration + boostedCooldown);
+        }
     }
 
     public override void Attack()

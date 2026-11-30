@@ -13,10 +13,7 @@ public class ItemPickup : MonoBehaviour
         }
     }
 
-    public bool IsCollected
-    {
-        get { return item != null && item.IsStored; }
-    }
+    public bool IsCollected => item != null && item.IsStored;
 
     public float WorldRadius
     {

@@ -32,13 +32,11 @@ public class StartScreenUI : MonoBehaviour
 
     public void StartGame()
     {
-
         if (hasStarted || gameManager.IsRunning)
         {
             return;
         }
 
-        //Sound เปลี่ยนเพลงจากหน้าเริ่มเกมไปหน้าเกมเพลย์
         if (AudioManager.Instance != null)
         {
             AudioManager.Instance.PlayGameMusic();

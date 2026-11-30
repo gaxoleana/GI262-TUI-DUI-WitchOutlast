@@ -13,31 +13,13 @@ public class GameManager : MonoBehaviour
     private bool isPaused;
     private float resumeTimeScale = 1f;
 
-    public bool IsRunning
-    {
-        get { return isRunning; }
-    }
+    public bool IsRunning => isRunning;
 
-    public bool IsPaused
-    {
-        get { return isPaused; }
-    }
+    public bool IsPaused => isPaused;
 
-    public float ElapsedTime
-    {
-        get
-        {
-            return elapsedTime;
-        }
-    }
+    public float ElapsedTime => elapsedTime;
 
-    public int KillCount
-    {
-        get
-        {
-            return killCount;
-        }
-    }
+    public int KillCount => killCount;
 
     private void OnEnable()
     {
@@ -82,10 +64,7 @@ public class GameManager : MonoBehaviour
         enemySpawner.ResetRun();
         enemySpawner.StartSpawning();
 
-        if (RunStarted != null)
-        {
-            RunStarted.Invoke();
-        }
+        RunStarted?.Invoke();
     }
 
     private void Update()
@@ -184,9 +163,6 @@ public class GameManager : MonoBehaviour
             projectile.enabled = false;
         }
 
-        if (RunEnded != null)
-        {
-            RunEnded.Invoke();
-        }
+        RunEnded?.Invoke();
     }
 }

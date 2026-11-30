@@ -19,21 +19,19 @@ public class LevelUpManager : MonoBehaviour
     [SerializeField] private Button acidSpitButton;
     [SerializeField] private TMP_Text acidSpitName;
 
+    private Weapon[] weapons;
+    private Button[] buttons;
     private int pendingUpgrades;
     private int pendingMaxUpgrades;
 
-    public int PendingUpgrades
-    {
-        get { return pendingUpgrades + pendingMaxUpgrades; }
-    }
+    public int PendingUpgrades => pendingUpgrades + pendingMaxUpgrades;
 
-    public bool IsChoosingUpgrade
-    {
-        get { return PendingUpgrades > 0 && upgradePanel.activeSelf; }
-    }
+    public bool IsChoosingUpgrade => PendingUpgrades > 0 && upgradePanel.activeSelf;
 
     private void Awake()
     {
+        weapons = new Weapon[] { staff, fireSpell, acidSpit };
+        buttons = new Button[] { staffButton, fireSpellButton, acidSpitButton };
         ResetChoices();
     }
 
@@ -91,17 +89,13 @@ public class LevelUpManager : MonoBehaviour
         RefreshChoice(acidSpit, acidSpitButton, acidSpitName);
         upgradePanel.SetActive(true);
 
-        if (staffButton.interactable)
+        foreach (Button button in buttons)
         {
-            staffButton.Select();
-        }
-        else if (fireSpellButton != null && fireSpellButton.interactable)
-        {
-            fireSpellButton.Select();
-        }
-        else if (acidSpitButton != null && acidSpitButton.interactable)
-        {
-            acidSpitButton.Select();
+            if (button != null && button.interactable)
+            {
+                button.Select();
+                break;
+            }
         }
     }
 
@@ -117,15 +111,7 @@ public class LevelUpManager : MonoBehaviour
             return false;
         }
 
-        int availableWeapons = 0;
-
-        foreach (Weapon weapon in new Weapon[] { staff, fireSpell, acidSpit })
-        {
-            if (weapon != null && weapon.CanUpgrade)
-            {
-                availableWeapons++;
-            }
-        }
+        int availableWeapons = CountAvailableUpgrades();
 
         if (pendingMaxUpgrades >= availableWeapons)
         {
@@ -149,9 +135,22 @@ public class LevelUpManager : MonoBehaviour
 
     private bool HasAvailableUpgrades()
     {
-        return (staff != null && staff.CanUpgrade)
-            || (fireSpell != null && fireSpell.CanUpgrade)
-            || (acidSpit != null && acidSpit.CanUpgrade);
+        return CountAvailableUpgrades() > 0;
+    }
+
+    private int CountAvailableUpgrades()
+    {
+        int count = 0;
+
+        foreach (Weapon weapon in weapons)
+        {
+            if (weapon != null && weapon.CanUpgrade)
+            {
+                count++;
+            }
+        }
+
+        return count;
     }
 
     private void RefreshChoice(Weapon weapon, Button button, TMP_Text title)

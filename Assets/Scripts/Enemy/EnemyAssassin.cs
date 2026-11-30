@@ -1,9 +1,6 @@
 public class EnemyAssassin : Enemy
 {
-    public override float HealthMultiplier
-    {
-        get { return 0.5f; }
-    }
+    public override float HealthMultiplier => 0.5f;
 
     private void FixedUpdate()
     {
