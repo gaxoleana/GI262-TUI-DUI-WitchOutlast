@@ -39,4 +39,10 @@ public class AudioManager : MonoBehaviour
             gameMusic.Play();
         }
     }
+    public void RestartGameMusic()
+    {
+        menuMusic.Stop();
+        gameMusic.Stop();
+        gameMusic.Play();
+    }
 }

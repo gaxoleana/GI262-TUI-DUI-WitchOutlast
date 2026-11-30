@@ -43,6 +43,12 @@ public class GameOverUI : MonoBehaviour
             startNextRun = false;
             yield return null;
             gameManager.StartRun();
+
+            // เล่นเพลง Gameplay เมื่อกด Retry
+            if (AudioManager.Instance != null)
+            {
+                AudioManager.Instance.PlayGameMusic();
+            }
         }
     }
 
