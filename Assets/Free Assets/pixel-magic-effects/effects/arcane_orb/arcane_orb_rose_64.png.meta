@@ -1,0 +1,975 @@
+fileFormatVersion: 2
+guid: 8554bc72726588b4dbb0942dd7544b5a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 23575456539469212
+    second: arcane_orb_rose_64_0
+  - first:
+      213: -1829676311547342665
+    second: arcane_orb_rose_64_1
+  - first:
+      213: -3801793890148424876
+    second: arcane_orb_rose_64_2
+  - first:
+      213: -6281526106576270962
+    second: arcane_orb_rose_64_3
+  - first:
+      213: 4432181187331265696
+    second: arcane_orb_rose_64_4
+  - first:
+      213: -673411697907869869
+    second: arcane_orb_rose_64_5
+  - first:
+      213: -2436666874866103886
+    second: arcane_orb_rose_64_6
+  - first:
+      213: -8275578571404824489
+    second: arcane_orb_rose_64_7
+  - first:
+      213: 8929454364707861030
+    second: arcane_orb_rose_64_8
+  - first:
+      213: 7440829937376345296
+    second: arcane_orb_rose_64_9
+  - first:
+      213: -2279994459445068363
+    second: arcane_orb_rose_64_10
+  - first:
+      213: 604736752375088561
+    second: arcane_orb_rose_64_11
+  - first:
+      213: -2182718046639705203
+    second: arcane_orb_rose_64_12
+  - first:
+      213: -2264672157961523004
+    second: arcane_orb_rose_64_13
+  - first:
+      213: 9061089979669344608
+    second: arcane_orb_rose_64_14
+  - first:
+      213: 8493447815553230862
+    second: arcane_orb_rose_64_15
+  - first:
+      213: -8737237858694115620
+    second: arcane_orb_rose_64_16
+  - first:
+      213: 4615472634475312630
+    second: arcane_orb_rose_64_17
+  - first:
+      213: 7012710366989694965
+    second: arcane_orb_rose_64_18
+  - first:
+      213: 517372370775093285
+    second: arcane_orb_rose_64_19
+  - first:
+      213: -6133468937348578662
+    second: arcane_orb_rose_64_20
+  - first:
+      213: 3387002401252599224
+    second: arcane_orb_rose_64_21
+  - first:
+      213: 41720363843332036
+    second: arcane_orb_rose_64_22
+  - first:
+      213: 9007554273690015120
+    second: arcane_orb_rose_64_23
+  - first:
+      213: 8883263680501921448
+    second: arcane_orb_rose_64_24
+  - first:
+      213: 577253289681744708
+    second: arcane_orb_rose_64_25
+  - first:
+      213: 3590754244218882210
+    second: arcane_orb_rose_64_26
+  - first:
+      213: 522360177948634418
+    second: arcane_orb_rose_64_27
+  - first:
+      213: 3648390546069892751
+    second: arcane_orb_rose_64_28
+  - first:
+      213: 3793574733402260490
+    second: arcane_orb_rose_64_29
+  - first:
+      213: -7333515920862592680
+    second: arcane_orb_rose_64_30
+  - first:
+      213: -8841474112372510031
+    second: arcane_orb_rose_64_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 15
+        width: 43
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95e378b0c1c35000800000000000000
+      internalID: 23575456539469212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_1
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 16
+        width: 41
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b01644b61fab96e0800000000000000
+      internalID: -1829676311547342665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_2
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 44
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 453e37489905d3bc0800000000000000
+      internalID: -3801793890148424876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_3
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 42
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e89cd2a794983d8a0800000000000000
+      internalID: -6281526106576270962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_4
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 16
+        width: 38
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a49c03ae45428d30800000000000000
+      internalID: 4432181187331265696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_5
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 45
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357db9ee0af87a6f0800000000000000
+      internalID: -673411697907869869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_6
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 40
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b905a723683f2ed0800000000000000
+      internalID: -2436666874866103886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_7
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 13
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 750b49c922d372d80800000000000000
+      internalID: -8275578571404824489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_8
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 37
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62239763f6bcbeb70800000000000000
+      internalID: 8929454364707861030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_9
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 13
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dcb863a763234760800000000000000
+      internalID: 7440829937376345296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_10
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 38
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bdfaea7e15db50e0800000000000000
+      internalID: -2279994459445068363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_11
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 13
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5c0fb4fd4746800800000000000000
+      internalID: 604736752375088561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_12
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 14
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d83b439408d65b1e0800000000000000
+      internalID: -2182718046639705203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_13
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 14
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c07cfbcba44290e0800000000000000
+      internalID: -2264672157961523004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_14
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 15
+        width: 40
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 061fa0c24557fbd70800000000000000
+      internalID: 9061089979669344608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_15
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 15
+        width: 44
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e082e5cb9c9ced570800000000000000
+      internalID: 8493447815553230862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_16
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 15
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde417a95781fb680800000000000000
+      internalID: -8737237858694115620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_17
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 15
+        width: 40
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5ff6048e37d0040800000000000000
+      internalID: 4615472634475312630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_18
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 24
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7be118ce6225160800000000000000
+      internalID: 7012710366989694965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_19
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 30
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520b6a81e631e2700800000000000000
+      internalID: 517372370775093285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_20
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 32
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92027c7f7a81eaa0800000000000000
+      internalID: -6133468937348578662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_21
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 20
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b56e042dbc010f20800000000000000
+      internalID: 3387002401252599224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_22
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 33
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c728ca2378349000800000000000000
+      internalID: 41720363843332036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_23
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 24
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095585a43e2410d70800000000000000
+      internalID: 9007554273690015120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_24
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 24
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a6327a7041b74b70800000000000000
+      internalID: 8883263680501921448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_25
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 20
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443f7ecfec0d20800800000000000000
+      internalID: 577253289681744708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_26
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 14
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a88462e5fbe4d130800000000000000
+      internalID: 3590754244218882210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_27
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 14
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d207370dbcf3700800000000000000
+      internalID: 522360177948634418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_28
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 15
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8ea3642fdfa1a230800000000000000
+      internalID: 3648390546069892751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_29
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 15
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a04c65dee1c75a430800000000000000
+      internalID: 3793574733402260490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_30
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 18
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8514056ef1e1a3a90800000000000000
+      internalID: -7333515920862592680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_rose_64_31
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 13
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b279319326cc4580800000000000000
+      internalID: -8841474112372510031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      arcane_orb_rose_64_0: 23575456539469212
+      arcane_orb_rose_64_1: -1829676311547342665
+      arcane_orb_rose_64_10: -2279994459445068363
+      arcane_orb_rose_64_11: 604736752375088561
+      arcane_orb_rose_64_12: -2182718046639705203
+      arcane_orb_rose_64_13: -2264672157961523004
+      arcane_orb_rose_64_14: 9061089979669344608
+      arcane_orb_rose_64_15: 8493447815553230862
+      arcane_orb_rose_64_16: -8737237858694115620
+      arcane_orb_rose_64_17: 4615472634475312630
+      arcane_orb_rose_64_18: 7012710366989694965
+      arcane_orb_rose_64_19: 517372370775093285
+      arcane_orb_rose_64_2: -3801793890148424876
+      arcane_orb_rose_64_20: -6133468937348578662
+      arcane_orb_rose_64_21: 3387002401252599224
+      arcane_orb_rose_64_22: 41720363843332036
+      arcane_orb_rose_64_23: 9007554273690015120
+      arcane_orb_rose_64_24: 8883263680501921448
+      arcane_orb_rose_64_25: 577253289681744708
+      arcane_orb_rose_64_26: 3590754244218882210
+      arcane_orb_rose_64_27: 522360177948634418
+      arcane_orb_rose_64_28: 3648390546069892751
+      arcane_orb_rose_64_29: 3793574733402260490
+      arcane_orb_rose_64_3: -6281526106576270962
+      arcane_orb_rose_64_30: -7333515920862592680
+      arcane_orb_rose_64_31: -8841474112372510031
+      arcane_orb_rose_64_4: 4432181187331265696
+      arcane_orb_rose_64_5: -673411697907869869
+      arcane_orb_rose_64_6: -2436666874866103886
+      arcane_orb_rose_64_7: -8275578571404824489
+      arcane_orb_rose_64_8: 8929454364707861030
+      arcane_orb_rose_64_9: 7440829937376345296
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,975 @@
+fileFormatVersion: 2
+guid: 951cfd666d5f71c4186abdec24a84937
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7728896170448172848
+    second: heal_sparkle_jade_64_0
+  - first:
+      213: 8915907993665939441
+    second: heal_sparkle_jade_64_1
+  - first:
+      213: -8337339293403439830
+    second: heal_sparkle_jade_64_2
+  - first:
+      213: -7561935809657512819
+    second: heal_sparkle_jade_64_3
+  - first:
+      213: 3987721806373352081
+    second: heal_sparkle_jade_64_4
+  - first:
+      213: 3201268365603395376
+    second: heal_sparkle_jade_64_5
+  - first:
+      213: 3371227497728984163
+    second: heal_sparkle_jade_64_6
+  - first:
+      213: 6668977450495952337
+    second: heal_sparkle_jade_64_7
+  - first:
+      213: -3337638786352352312
+    second: heal_sparkle_jade_64_8
+  - first:
+      213: -2914801700503386650
+    second: heal_sparkle_jade_64_9
+  - first:
+      213: -3194571459396197850
+    second: heal_sparkle_jade_64_10
+  - first:
+      213: -3442091999740875353
+    second: heal_sparkle_jade_64_11
+  - first:
+      213: -7160972720739778844
+    second: heal_sparkle_jade_64_12
+  - first:
+      213: 6650484144247503678
+    second: heal_sparkle_jade_64_13
+  - first:
+      213: -62425827636152854
+    second: heal_sparkle_jade_64_14
+  - first:
+      213: 5211716678440502166
+    second: heal_sparkle_jade_64_15
+  - first:
+      213: 2863266125271666145
+    second: heal_sparkle_jade_64_16
+  - first:
+      213: 3868139853891018202
+    second: heal_sparkle_jade_64_17
+  - first:
+      213: 2557329009751407625
+    second: heal_sparkle_jade_64_18
+  - first:
+      213: -6949497085555406819
+    second: heal_sparkle_jade_64_19
+  - first:
+      213: -1334277039387796265
+    second: heal_sparkle_jade_64_20
+  - first:
+      213: -5029612790066127978
+    second: heal_sparkle_jade_64_21
+  - first:
+      213: -2885807499597371904
+    second: heal_sparkle_jade_64_22
+  - first:
+      213: -344487375089528520
+    second: heal_sparkle_jade_64_23
+  - first:
+      213: -1534935306135108368
+    second: heal_sparkle_jade_64_24
+  - first:
+      213: 701035226126350029
+    second: heal_sparkle_jade_64_25
+  - first:
+      213: 3251548251036965400
+    second: heal_sparkle_jade_64_26
+  - first:
+      213: -7055033838848453118
+    second: heal_sparkle_jade_64_27
+  - first:
+      213: 8657374029898291229
+    second: heal_sparkle_jade_64_28
+  - first:
+      213: -5510447680971884194
+    second: heal_sparkle_jade_64_29
+  - first:
+      213: 2977811734908848335
+    second: heal_sparkle_jade_64_30
+  - first:
+      213: 2999682803044313970
+    second: heal_sparkle_jade_64_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_0
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 45
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 037b0791e1e824b60800000000000000
+      internalID: 7728896170448172848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_1
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 47
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f7268ce41babbb70800000000000000
+      internalID: 8915907993665939441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_2
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 34
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d18c4f512db4c80800000000000000
+      internalID: -8337339293403439830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_3
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 37
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8cde0b227b9e0790800000000000000
+      internalID: -7561935809657512819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_4
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 36
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19276f3eadb375730800000000000000
+      internalID: 3987721806373352081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_5
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 39
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0375c721e903d6c20800000000000000
+      internalID: 3201268365603395376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_6
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 40
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3644a233c8109ce20800000000000000
+      internalID: 3371227497728984163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_7
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 40
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5c6ef48a7fc8c50800000000000000
+      internalID: 6668977450495952337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_8
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 2
+        width: 141
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c3f6e615335ea1d0800000000000000
+      internalID: -3337638786352352312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_9
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 39
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e58ac2fb4b8c87d0800000000000000
+      internalID: -2914801700503386650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_10
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 32
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 622a619ee2a9aa3d0800000000000000
+      internalID: -3194571459396197850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_11
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 38
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad2b3f209b3b30d0800000000000000
+      internalID: -3442091999740875353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_12
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 28
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eefa0e304d1f9c90800000000000000
+      internalID: -7160972720739778844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_13
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 36
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b7d3ae7144b4c50800000000000000
+      internalID: 6650484144247503678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_14
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 0
+        width: 46
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae5ffee5a08322ff0800000000000000
+      internalID: -62425827636152854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_15
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 37
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693cc68c4bcb35840800000000000000
+      internalID: 5211716678440502166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_16
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 35
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed0a36ee5d5cb720800000000000000
+      internalID: 2863266125271666145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_17
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 30
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add94bce3b46ea530800000000000000
+      internalID: 3868139853891018202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_18
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 0
+        width: 96
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90cb8006f257d7320800000000000000
+      internalID: 2557329009751407625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_19
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 0
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d188bdf783d6e8f90800000000000000
+      internalID: -6949497085555406819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_20
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 22
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc945b1a12bb7de0800000000000000
+      internalID: -1334277039387796265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_21
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 0
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69bd852c0d9333ab0800000000000000
+      internalID: -5029612790066127978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_22
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 0
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00627586e5d83f7d0800000000000000
+      internalID: -2885807499597371904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_23
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 0
+        width: 46
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8319e2abe82283bf0800000000000000
+      internalID: -344487375089528520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_24
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 17
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f48c94b870d2bae0800000000000000
+      internalID: -1534935306135108368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_25
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 0
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc6fb4ce2d39ab900800000000000000
+      internalID: 701035226126350029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_26
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 0
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ad91928e1df1d20800000000000000
+      internalID: 3251548251036965400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_27
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 0
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 206d31d4a1c771e90800000000000000
+      internalID: -7055033838848453118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_28
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 20
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1897cbbfcb252870800000000000000
+      internalID: 8657374029898291229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_29
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 0
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e59bb4e9705f683b0800000000000000
+      internalID: -5510447680971884194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_30
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 0
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc84b3beeff435920800000000000000
+      internalID: 2977811734908848335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_jade_64_31
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 23
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27bed4acd9301a920800000000000000
+      internalID: 2999682803044313970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      heal_sparkle_jade_64_0: 7728896170448172848
+      heal_sparkle_jade_64_1: 8915907993665939441
+      heal_sparkle_jade_64_10: -3194571459396197850
+      heal_sparkle_jade_64_11: -3442091999740875353
+      heal_sparkle_jade_64_12: -7160972720739778844
+      heal_sparkle_jade_64_13: 6650484144247503678
+      heal_sparkle_jade_64_14: -62425827636152854
+      heal_sparkle_jade_64_15: 5211716678440502166
+      heal_sparkle_jade_64_16: 2863266125271666145
+      heal_sparkle_jade_64_17: 3868139853891018202
+      heal_sparkle_jade_64_18: 2557329009751407625
+      heal_sparkle_jade_64_19: -6949497085555406819
+      heal_sparkle_jade_64_2: -8337339293403439830
+      heal_sparkle_jade_64_20: -1334277039387796265
+      heal_sparkle_jade_64_21: -5029612790066127978
+      heal_sparkle_jade_64_22: -2885807499597371904
+      heal_sparkle_jade_64_23: -344487375089528520
+      heal_sparkle_jade_64_24: -1534935306135108368
+      heal_sparkle_jade_64_25: 701035226126350029
+      heal_sparkle_jade_64_26: 3251548251036965400
+      heal_sparkle_jade_64_27: -7055033838848453118
+      heal_sparkle_jade_64_28: 8657374029898291229
+      heal_sparkle_jade_64_29: -5510447680971884194
+      heal_sparkle_jade_64_3: -7561935809657512819
+      heal_sparkle_jade_64_30: 2977811734908848335
+      heal_sparkle_jade_64_31: 2999682803044313970
+      heal_sparkle_jade_64_4: 3987721806373352081
+      heal_sparkle_jade_64_5: 3201268365603395376
+      heal_sparkle_jade_64_6: 3371227497728984163
+      heal_sparkle_jade_64_7: 6668977450495952337
+      heal_sparkle_jade_64_8: -3337638786352352312
+      heal_sparkle_jade_64_9: -2914801700503386650
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1599 @@
+fileFormatVersion: 2
+guid: 81d612c70053d854cb0ac3e94f50a165
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3354728094553214622
+    second: charge_up_gold_32_0
+  - first:
+      213: 6585194678742532923
+    second: charge_up_gold_32_1
+  - first:
+      213: 4333667055812319346
+    second: charge_up_gold_32_2
+  - first:
+      213: -2644752496435387415
+    second: charge_up_gold_32_3
+  - first:
+      213: 2217134645375522188
+    second: charge_up_gold_32_4
+  - first:
+      213: -7653861426871516622
+    second: charge_up_gold_32_5
+  - first:
+      213: 2406145196178653946
+    second: charge_up_gold_32_6
+  - first:
+      213: 1686228296369034022
+    second: charge_up_gold_32_7
+  - first:
+      213: -4009497055635394812
+    second: charge_up_gold_32_8
+  - first:
+      213: -4691844666835531679
+    second: charge_up_gold_32_9
+  - first:
+      213: -3120074567793032661
+    second: charge_up_gold_32_10
+  - first:
+      213: -1123984624311725475
+    second: charge_up_gold_32_11
+  - first:
+      213: 2457707485102799120
+    second: charge_up_gold_32_12
+  - first:
+      213: 8602428461697340394
+    second: charge_up_gold_32_13
+  - first:
+      213: 175376649628793144
+    second: charge_up_gold_32_14
+  - first:
+      213: 3038421152769625004
+    second: charge_up_gold_32_15
+  - first:
+      213: -5860224503833420383
+    second: charge_up_gold_32_16
+  - first:
+      213: -1492090292336170322
+    second: charge_up_gold_32_17
+  - first:
+      213: 5039766682687899607
+    second: charge_up_gold_32_18
+  - first:
+      213: -5473694866124916305
+    second: charge_up_gold_32_19
+  - first:
+      213: -280737223943480573
+    second: charge_up_gold_32_20
+  - first:
+      213: -8359643733761494976
+    second: charge_up_gold_32_21
+  - first:
+      213: -838325159516298013
+    second: charge_up_gold_32_22
+  - first:
+      213: -274096783606895777
+    second: charge_up_gold_32_23
+  - first:
+      213: 4032770796076759980
+    second: charge_up_gold_32_24
+  - first:
+      213: 1689835310917050146
+    second: charge_up_gold_32_25
+  - first:
+      213: -458199915979030857
+    second: charge_up_gold_32_26
+  - first:
+      213: -7453614059116153462
+    second: charge_up_gold_32_27
+  - first:
+      213: -5639505686837174518
+    second: charge_up_gold_32_28
+  - first:
+      213: -791338044080977492
+    second: charge_up_gold_32_29
+  - first:
+      213: -3587368593413201494
+    second: charge_up_gold_32_30
+  - first:
+      213: -3319310414017402525
+    second: charge_up_gold_32_31
+  - first:
+      213: 20319720497449623
+    second: charge_up_gold_32_32
+  - first:
+      213: -5576087870520282481
+    second: charge_up_gold_32_33
+  - first:
+      213: 5514862741767453082
+    second: charge_up_gold_32_34
+  - first:
+      213: -8972917371931468238
+    second: charge_up_gold_32_35
+  - first:
+      213: 1425745467349437591
+    second: charge_up_gold_32_36
+  - first:
+      213: -9029495145586757041
+    second: charge_up_gold_32_37
+  - first:
+      213: 6660758102034371373
+    second: charge_up_gold_32_38
+  - first:
+      213: -7807372424824120222
+    second: charge_up_gold_32_39
+  - first:
+      213: 4355015122621959024
+    second: charge_up_gold_32_40
+  - first:
+      213: -4695533459894148589
+    second: charge_up_gold_32_41
+  - first:
+      213: -227381692525337224
+    second: charge_up_gold_32_42
+  - first:
+      213: -7133331478651297537
+    second: charge_up_gold_32_43
+  - first:
+      213: 6378180342981430646
+    second: charge_up_gold_32_44
+  - first:
+      213: -3973539680827817582
+    second: charge_up_gold_32_45
+  - first:
+      213: -3093964870770320781
+    second: charge_up_gold_32_46
+  - first:
+      213: 6236181174973732673
+    second: charge_up_gold_32_47
+  - first:
+      213: 4969784252835085221
+    second: charge_up_gold_32_48
+  - first:
+      213: 5704282611098977088
+    second: charge_up_gold_32_49
+  - first:
+      213: -8600545982443886337
+    second: charge_up_gold_32_50
+  - first:
+      213: -1237067589079303044
+    second: charge_up_gold_32_51
+  - first:
+      213: 8139500631890684113
+    second: charge_up_gold_32_52
+  - first:
+      213: -570431487878410063
+    second: charge_up_gold_32_53
+  - first:
+      213: -8106384178590988206
+    second: charge_up_gold_32_54
+  - first:
+      213: -1392543720177368619
+    second: charge_up_gold_32_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: charge_up_gold_32_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 8
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261f126729c9171d0800000000000000
+      internalID: -3354728094553214622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_1
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 22
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b33cd33abaf436b50800000000000000
+      internalID: 6585194678742532923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_2
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 12
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278918cf937442c30800000000000000
+      internalID: 4333667055812319346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_3
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 22
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e32423fd93fb4bd0800000000000000
+      internalID: -2644752496435387415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_4
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 12
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85d1dc8638d4ce10800000000000000
+      internalID: 2217134645375522188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_5
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 10
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232424b859508c590800000000000000
+      internalID: -7653861426871516622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_6
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 21
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af2cd30ce48546120800000000000000
+      internalID: 2406145196178653946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_7
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 19
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623d94793bfa66710800000000000000
+      internalID: 1686228296369034022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_8
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 6
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40fa0eecba76b58c0800000000000000
+      internalID: -4009497055635394812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_9
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 12
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16805fb422833eeb0800000000000000
+      internalID: -4691844666835531679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_10
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 20
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2247f126b443b4d0800000000000000
+      internalID: -3120074567793032661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_11
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 19
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5216e670fdc660f0800000000000000
+      internalID: -1123984624311725475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_12
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 7
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 019fe5bafe78b1220800000000000000
+      internalID: 2457707485102799120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_13
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 10
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae31e29bb17f16770800000000000000
+      internalID: 8602428461697340394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_14
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 8
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 839b50732201f6200800000000000000
+      internalID: 175376649628793144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_15
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 13
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cabcdd0b0f3aa2a20800000000000000
+      internalID: 3038421152769625004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_16
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 23
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ad18f0dcdc4caea0800000000000000
+      internalID: -5860224503833420383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_17
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 4
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa6e78d8c70b4be0800000000000000
+      internalID: -1492090292336170322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_18
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 0
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d706789819d0f540800000000000000
+      internalID: 5039766682687899607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_19
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 1
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9beb725878904b0800000000000000
+      internalID: -5473694866124916305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_20
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 8
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b9e937bfe9a1cf0800000000000000
+      internalID: -280737223943480573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_21
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 3
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0407350c0549cfb80800000000000000
+      internalID: -8359643733761494976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_22
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 22
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e422c485bbad54f0800000000000000
+      internalID: -838325159516298013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_23
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 12
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ba8037d66323cf0800000000000000
+      internalID: -274096783606895777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_24
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 8
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab79b82ca747f730800000000000000
+      internalID: 4032770796076759980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_25
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 22
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22f5f1c1340837710800000000000000
+      internalID: 1689835310917050146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_26
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 5
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7beb4f3aa9524a9f0800000000000000
+      internalID: -458199915979030857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_27
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 21
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a85368111817f8890800000000000000
+      internalID: -7453614059116153462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_28
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 10
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f564b05737cb1b0800000000000000
+      internalID: -5639505686837174518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_29
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 3
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca90d49dd3a9405f0800000000000000
+      internalID: -791338044080977492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_30
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 21
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa1a63f554b173ec0800000000000000
+      internalID: -3587368593413201494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_31
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 13
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369ec31d3c07fe1d0800000000000000
+      internalID: -3319310414017402525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_32
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 19
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79a8f2a9da0384000800000000000000
+      internalID: 20319720497449623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_33
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 12
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f82364900a1cd92b0800000000000000
+      internalID: -5576087870520282481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_34
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 19
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a99f514d17ab88c40800000000000000
+      internalID: 5514862741767453082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_35
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 7
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ed717d03bc97380800000000000000
+      internalID: -8972917371931468238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_36
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 10
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c8c79d2f349c310800000000000000
+      internalID: 1425745467349437591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_37
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 13
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f42ff22610ac0b280800000000000000
+      internalID: -9029495145586757041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_38
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 7
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d23509e1434cf6c50800000000000000
+      internalID: 6660758102034371373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_39
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 9
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c9d251524a6a390800000000000000
+      internalID: -7807372424824120222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_40
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 20
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b065f1e2f107c30800000000000000
+      internalID: 4355015122621959024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_41
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 3
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3126c0c323d16deb0800000000000000
+      internalID: -4695533459894148589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_42
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 14
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 875a99c2e8d28dcf0800000000000000
+      internalID: -227381692525337224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_43
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 6
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff0a0ed60d0510d90800000000000000
+      internalID: -7133331478651297537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_44
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 17
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d89c89a39d38850800000000000000
+      internalID: 6378180342981430646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_45
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 6
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 291c65786b62bd8c0800000000000000
+      internalID: -3973539680827817582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_46
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a9232b7570015d0800000000000000
+      internalID: -3093964870770320781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_47
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 3
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1479949ecbd5b8650800000000000000
+      internalID: 6236181174973732673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_48
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 3
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5abb098627838f440800000000000000
+      internalID: 4969784252835085221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_49
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 5
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0430efcefcea92f40800000000000000
+      internalID: 5704282611098977088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_50
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff8e4022ff8b4a880800000000000000
+      internalID: -8600545982443886337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_51
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 1
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c77cdf49d05dee0800000000000000
+      internalID: -1237067589079303044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_52
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 3
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d869e423b055f070800000000000000
+      internalID: 8139500631890684113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_53
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 5
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b05f44859b6518f0800000000000000
+      internalID: -570431487878410063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_54
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 1
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 258cc3ef986508f80800000000000000
+      internalID: -8106384178590988206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_gold_32_55
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 4
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d180a05dd0bcace0800000000000000
+      internalID: -1392543720177368619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      charge_up_gold_32_0: -3354728094553214622
+      charge_up_gold_32_1: 6585194678742532923
+      charge_up_gold_32_10: -3120074567793032661
+      charge_up_gold_32_11: -1123984624311725475
+      charge_up_gold_32_12: 2457707485102799120
+      charge_up_gold_32_13: 8602428461697340394
+      charge_up_gold_32_14: 175376649628793144
+      charge_up_gold_32_15: 3038421152769625004
+      charge_up_gold_32_16: -5860224503833420383
+      charge_up_gold_32_17: -1492090292336170322
+      charge_up_gold_32_18: 5039766682687899607
+      charge_up_gold_32_19: -5473694866124916305
+      charge_up_gold_32_2: 4333667055812319346
+      charge_up_gold_32_20: -280737223943480573
+      charge_up_gold_32_21: -8359643733761494976
+      charge_up_gold_32_22: -838325159516298013
+      charge_up_gold_32_23: -274096783606895777
+      charge_up_gold_32_24: 4032770796076759980
+      charge_up_gold_32_25: 1689835310917050146
+      charge_up_gold_32_26: -458199915979030857
+      charge_up_gold_32_27: -7453614059116153462
+      charge_up_gold_32_28: -5639505686837174518
+      charge_up_gold_32_29: -791338044080977492
+      charge_up_gold_32_3: -2644752496435387415
+      charge_up_gold_32_30: -3587368593413201494
+      charge_up_gold_32_31: -3319310414017402525
+      charge_up_gold_32_32: 20319720497449623
+      charge_up_gold_32_33: -5576087870520282481
+      charge_up_gold_32_34: 5514862741767453082
+      charge_up_gold_32_35: -8972917371931468238
+      charge_up_gold_32_36: 1425745467349437591
+      charge_up_gold_32_37: -9029495145586757041
+      charge_up_gold_32_38: 6660758102034371373
+      charge_up_gold_32_39: -7807372424824120222
+      charge_up_gold_32_4: 2217134645375522188
+      charge_up_gold_32_40: 4355015122621959024
+      charge_up_gold_32_41: -4695533459894148589
+      charge_up_gold_32_42: -227381692525337224
+      charge_up_gold_32_43: -7133331478651297537
+      charge_up_gold_32_44: 6378180342981430646
+      charge_up_gold_32_45: -3973539680827817582
+      charge_up_gold_32_46: -3093964870770320781
+      charge_up_gold_32_47: 6236181174973732673
+      charge_up_gold_32_48: 4969784252835085221
+      charge_up_gold_32_49: 5704282611098977088
+      charge_up_gold_32_5: -7653861426871516622
+      charge_up_gold_32_50: -8600545982443886337
+      charge_up_gold_32_51: -1237067589079303044
+      charge_up_gold_32_52: 8139500631890684113
+      charge_up_gold_32_53: -570431487878410063
+      charge_up_gold_32_54: -8106384178590988206
+      charge_up_gold_32_55: -1392543720177368619
+      charge_up_gold_32_6: 2406145196178653946
+      charge_up_gold_32_7: 1686228296369034022
+      charge_up_gold_32_8: -4009497055635394812
+      charge_up_gold_32_9: -4691844666835531679
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

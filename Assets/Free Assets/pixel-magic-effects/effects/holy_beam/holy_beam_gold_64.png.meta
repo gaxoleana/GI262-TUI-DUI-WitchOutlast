@@ -1,0 +1,845 @@
+fileFormatVersion: 2
+guid: 1dc89ae13a8e8ee47978f76b74b450ce
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6313595634924166281
+    second: holy_beam_gold_64_0
+  - first:
+      213: -3291734400095461146
+    second: holy_beam_gold_64_1
+  - first:
+      213: 6586603385160776311
+    second: holy_beam_gold_64_2
+  - first:
+      213: 1765833288532938467
+    second: holy_beam_gold_64_3
+  - first:
+      213: -6753798055330440501
+    second: holy_beam_gold_64_4
+  - first:
+      213: 8230280855068178802
+    second: holy_beam_gold_64_5
+  - first:
+      213: -526698799860181910
+    second: holy_beam_gold_64_6
+  - first:
+      213: 7183292611363310294
+    second: holy_beam_gold_64_7
+  - first:
+      213: -2005114079505877452
+    second: holy_beam_gold_64_8
+  - first:
+      213: 5037591492807096419
+    second: holy_beam_gold_64_9
+  - first:
+      213: -3289014626100812709
+    second: holy_beam_gold_64_10
+  - first:
+      213: -6437287157515536789
+    second: holy_beam_gold_64_11
+  - first:
+      213: -8521146233120284177
+    second: holy_beam_gold_64_12
+  - first:
+      213: -4109134957621967179
+    second: holy_beam_gold_64_13
+  - first:
+      213: 3971033295318214507
+    second: holy_beam_gold_64_14
+  - first:
+      213: 1395124641210229697
+    second: holy_beam_gold_64_15
+  - first:
+      213: 4925798980983635718
+    second: holy_beam_gold_64_16
+  - first:
+      213: 4632456427423371294
+    second: holy_beam_gold_64_17
+  - first:
+      213: -5330353873633617018
+    second: holy_beam_gold_64_18
+  - first:
+      213: -3496320739557935884
+    second: holy_beam_gold_64_19
+  - first:
+      213: 4226039707923917151
+    second: holy_beam_gold_64_20
+  - first:
+      213: -8714689688583386605
+    second: holy_beam_gold_64_21
+  - first:
+      213: 5407037915821887408
+    second: holy_beam_gold_64_22
+  - first:
+      213: -3245165645783289530
+    second: holy_beam_gold_64_23
+  - first:
+      213: 2058427935334546746
+    second: holy_beam_gold_64_24
+  - first:
+      213: -58825804736787126
+    second: holy_beam_gold_64_25
+  - first:
+      213: -2490550104181628612
+    second: holy_beam_gold_64_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: holy_beam_gold_64_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 55
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77363ec883a9168a0800000000000000
+      internalID: -6313595634924166281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_gold_64_1
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 3
+        width: 71
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e06063e0096152d0800000000000000
+      internalID: -3291734400095461146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_gold_64_2
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 1
+        width: 18
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ab4e8a1e0586b50800000000000000
+      internalID: 6586603385160776311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_gold_64_3
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 0
+        width: 30
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eec0972500818810800000000000000
+      internalID: 1765833288532938467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_gold_64_4
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 0
+        width: 40
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca1e4ba370b542a0800000000000000
+      internalID: -6753798055330440501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_gold_64_5
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 4
+        width: 24
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2797900f4d4d73270800000000000000
+      internalID: 8230280855068178802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_gold_64_6
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 4
+        width: 26
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6495ba6b3ac0b8f0800000000000000
+      internalID: -526698799860181910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_gold_64_7
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 4
+        width: 24
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da8ff1429e20b360800000000000000
+      internalID: 7183292611363310294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_gold_64_8
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 4
+        width: 32
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 436fae44e576c24e0800000000000000
+      internalID: -2005114079505877452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_gold_64_9
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 4
+        width: 32
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368fb4cb5ce19e540800000000000000
+      internalID: 5037591492807096419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_gold_64_10
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 0
+        width: 123
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b54623e9f921b52d0800000000000000
+      internalID: -3289014626100812709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_gold_64_11
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 32
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b663a1bbf692aa6a0800000000000000
+      internalID: -6437287157515536789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_gold_64_12
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 35
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe125bfd5aeceb980800000000000000
+      internalID: -8521146233120284177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_gold_64_13
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 38
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b68dc4f68b69f6c0800000000000000
+      internalID: -4109134957621967179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_gold_64_14
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 20
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67e0be1eb1fb1730800000000000000
+      internalID: 3971033295318214507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_gold_64_15
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 26
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c3eab0387a7c5310800000000000000
+      internalID: 1395124641210229697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_gold_64_16
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 26
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60fb2804314fb5440800000000000000
+      internalID: 4925798980983635718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_gold_64_17
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 28
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e109b02b39ac94040800000000000000
+      internalID: 4632456427423371294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_gold_64_18
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 0
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68bd0f2b467c606b0800000000000000
+      internalID: -5330353873633617018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_gold_64_19
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 0
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f471d9cfc29a7fc0800000000000000
+      internalID: -3496320739557935884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_gold_64_20
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 0
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f59208d49b8e5aa30800000000000000
+      internalID: 4226039707923917151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_gold_64_21
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 0
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a4a3096e33f0780800000000000000
+      internalID: -8714689688583386605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_gold_64_22
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 0
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bfc1a33658a90b40800000000000000
+      internalID: 5407037915821887408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_gold_64_23
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 0
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64139cde90bd6f2d0800000000000000
+      internalID: -3245165645783289530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_gold_64_24
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 0
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d3b591d41019c10800000000000000
+      internalID: 2058427935334546746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_gold_64_25
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 0
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d89050e320f2ff0800000000000000
+      internalID: -58825804736787126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_gold_64_26
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 0
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3121f030e9cf6dd0800000000000000
+      internalID: -2490550104181628612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      holy_beam_gold_64_0: -6313595634924166281
+      holy_beam_gold_64_1: -3291734400095461146
+      holy_beam_gold_64_10: -3289014626100812709
+      holy_beam_gold_64_11: -6437287157515536789
+      holy_beam_gold_64_12: -8521146233120284177
+      holy_beam_gold_64_13: -4109134957621967179
+      holy_beam_gold_64_14: 3971033295318214507
+      holy_beam_gold_64_15: 1395124641210229697
+      holy_beam_gold_64_16: 4925798980983635718
+      holy_beam_gold_64_17: 4632456427423371294
+      holy_beam_gold_64_18: -5330353873633617018
+      holy_beam_gold_64_19: -3496320739557935884
+      holy_beam_gold_64_2: 6586603385160776311
+      holy_beam_gold_64_20: 4226039707923917151
+      holy_beam_gold_64_21: -8714689688583386605
+      holy_beam_gold_64_22: 5407037915821887408
+      holy_beam_gold_64_23: -3245165645783289530
+      holy_beam_gold_64_24: 2058427935334546746
+      holy_beam_gold_64_25: -58825804736787126
+      holy_beam_gold_64_26: -2490550104181628612
+      holy_beam_gold_64_3: 1765833288532938467
+      holy_beam_gold_64_4: -6753798055330440501
+      holy_beam_gold_64_5: 8230280855068178802
+      holy_beam_gold_64_6: -526698799860181910
+      holy_beam_gold_64_7: 7183292611363310294
+      holy_beam_gold_64_8: -2005114079505877452
+      holy_beam_gold_64_9: 5037591492807096419
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

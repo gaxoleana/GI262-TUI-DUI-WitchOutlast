@@ -1,0 +1,1651 @@
+fileFormatVersion: 2
+guid: 74e36810c3403df46be6d3886176e351
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8376944284901766768
+    second: buff_aura_ember_64_0
+  - first:
+      213: -6310074065888198120
+    second: buff_aura_ember_64_1
+  - first:
+      213: 1871692866177290895
+    second: buff_aura_ember_64_2
+  - first:
+      213: -4721687874845375376
+    second: buff_aura_ember_64_3
+  - first:
+      213: 2941140160662118703
+    second: buff_aura_ember_64_4
+  - first:
+      213: -7986116422633040123
+    second: buff_aura_ember_64_5
+  - first:
+      213: -8467399106453806320
+    second: buff_aura_ember_64_6
+  - first:
+      213: -8758219249294925521
+    second: buff_aura_ember_64_7
+  - first:
+      213: -8589292264630526101
+    second: buff_aura_ember_64_8
+  - first:
+      213: -7880135531266175462
+    second: buff_aura_ember_64_9
+  - first:
+      213: -6930443607543862
+    second: buff_aura_ember_64_10
+  - first:
+      213: 760896925328879097
+    second: buff_aura_ember_64_11
+  - first:
+      213: -1767349120006324996
+    second: buff_aura_ember_64_12
+  - first:
+      213: 3052871304894550805
+    second: buff_aura_ember_64_13
+  - first:
+      213: -3444940270158513159
+    second: buff_aura_ember_64_14
+  - first:
+      213: 3906688077757945338
+    second: buff_aura_ember_64_15
+  - first:
+      213: -595105201934102272
+    second: buff_aura_ember_64_16
+  - first:
+      213: 4442402495204153823
+    second: buff_aura_ember_64_17
+  - first:
+      213: -7179327683430314305
+    second: buff_aura_ember_64_18
+  - first:
+      213: 6578024374217128959
+    second: buff_aura_ember_64_19
+  - first:
+      213: -1462073638322324551
+    second: buff_aura_ember_64_20
+  - first:
+      213: -6272634584316757021
+    second: buff_aura_ember_64_21
+  - first:
+      213: -8855751813011642644
+    second: buff_aura_ember_64_22
+  - first:
+      213: 3555945958608024337
+    second: buff_aura_ember_64_23
+  - first:
+      213: -3684274070964549556
+    second: buff_aura_ember_64_24
+  - first:
+      213: -3508014688385493037
+    second: buff_aura_ember_64_25
+  - first:
+      213: -462315625573460926
+    second: buff_aura_ember_64_26
+  - first:
+      213: 5576338625832213947
+    second: buff_aura_ember_64_27
+  - first:
+      213: 3285598683278334456
+    second: buff_aura_ember_64_28
+  - first:
+      213: -1297544835413568323
+    second: buff_aura_ember_64_29
+  - first:
+      213: 729934854280284482
+    second: buff_aura_ember_64_30
+  - first:
+      213: 2633679575881463514
+    second: buff_aura_ember_64_31
+  - first:
+      213: 707964221603335515
+    second: buff_aura_ember_64_32
+  - first:
+      213: 5970891063018576755
+    second: buff_aura_ember_64_33
+  - first:
+      213: -655888102917817112
+    second: buff_aura_ember_64_34
+  - first:
+      213: 8088803654527171848
+    second: buff_aura_ember_64_35
+  - first:
+      213: -3841409457128136753
+    second: buff_aura_ember_64_36
+  - first:
+      213: -1926210487809980297
+    second: buff_aura_ember_64_37
+  - first:
+      213: 3158985501706539372
+    second: buff_aura_ember_64_38
+  - first:
+      213: 3102327036205244988
+    second: buff_aura_ember_64_39
+  - first:
+      213: -4973711923697151819
+    second: buff_aura_ember_64_40
+  - first:
+      213: -7813075368520928806
+    second: buff_aura_ember_64_41
+  - first:
+      213: -864532066611634049
+    second: buff_aura_ember_64_42
+  - first:
+      213: -8824916284371748653
+    second: buff_aura_ember_64_43
+  - first:
+      213: 3327393272195401518
+    second: buff_aura_ember_64_44
+  - first:
+      213: 7865895365038574878
+    second: buff_aura_ember_64_45
+  - first:
+      213: -8378651130246655675
+    second: buff_aura_ember_64_46
+  - first:
+      213: -5040459590230903374
+    second: buff_aura_ember_64_47
+  - first:
+      213: -3736736395425118731
+    second: buff_aura_ember_64_48
+  - first:
+      213: -3856747000449549765
+    second: buff_aura_ember_64_49
+  - first:
+      213: 7569877429054986547
+    second: buff_aura_ember_64_50
+  - first:
+      213: 305826176826065418
+    second: buff_aura_ember_64_51
+  - first:
+      213: -7229398365756244533
+    second: buff_aura_ember_64_52
+  - first:
+      213: -5698208430542301458
+    second: buff_aura_ember_64_53
+  - first:
+      213: 6486137947387737593
+    second: buff_aura_ember_64_54
+  - first:
+      213: -8539605274632548680
+    second: buff_aura_ember_64_55
+  - first:
+      213: 6112494631987721790
+    second: buff_aura_ember_64_56
+  - first:
+      213: -2146334132060490176
+    second: buff_aura_ember_64_57
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: buff_aura_ember_64_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 17
+        width: 41
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 099013b4e8d1fbb80800000000000000
+      internalID: -8376944284901766768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_1
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 21
+        width: 41
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 812445cb11d1e68a0800000000000000
+      internalID: -6310074065888198120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_2
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 1
+        width: 41
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f825121ceb699f910800000000000000
+      internalID: 1871692866177290895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_3
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 21
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0748297f4e1397eb0800000000000000
+      internalID: -4721687874845375376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_4
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 25
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f21a6eea46701d820800000000000000
+      internalID: 2941140160662118703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_5
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 4
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5075b060d6d9b2190800000000000000
+      internalID: -7986116422633040123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_6
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 9
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0136c58ff51cd7a80800000000000000
+      internalID: -8467399106453806320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_7
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 1
+        width: 35
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f21a9cceefd847680800000000000000
+      internalID: -8758219249294925521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_8
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 23
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6fdfae7134bcc880800000000000000
+      internalID: -8589292264630526101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_9
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 5
+        width: 35
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e02fc2c7224a290800000000000000
+      internalID: -7880135531266175462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_10
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 9
+        width: 39
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acfe2aa5cc067eff0800000000000000
+      internalID: -6930443607543862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_11
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 3
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fd2ae0e8bf3f8a00800000000000000
+      internalID: 760896925328879097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_12
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 18
+        width: 41
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc7ce3d65d1977e0800000000000000
+      internalID: -1767349120006324996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_13
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 22
+        width: 41
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5131939e64afd5a20800000000000000
+      internalID: 3052871304894550805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_14
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 20
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb73cc831d1130d0800000000000000
+      internalID: -3444940270158513159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_15
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 26
+        width: 41
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af51403bb18573630800000000000000
+      internalID: 3906688077757945338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_16
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 23
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0011bbac8f2cdb7f0800000000000000
+      internalID: -595105201934102272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_17
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 0
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9d3f3588596ad30800000000000000
+      internalID: 4442402495204153823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_18
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 0
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbe02077287ed5c90800000000000000
+      internalID: -7179327683430314305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_19
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffbb2150156d94b50800000000000000
+      internalID: 6578024374217128959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_20
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 0
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bbb558b5cba5bbe0800000000000000
+      internalID: -1462073638322324551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_21
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 14
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb38f3541023f8a0800000000000000
+      internalID: -6272634584316757021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_22
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 10
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce66b6655ac0a1580800000000000000
+      internalID: -8855751813011642644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_23
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 17
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11331575202495130800000000000000
+      internalID: 3555945958608024337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_24
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 5
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48c9f8a044dedcc0800000000000000
+      internalID: -3684274070964549556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_25
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 11
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d71ee72a37015fc0800000000000000
+      internalID: -3508014688385493037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_26
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 0
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 244d49353668599f0800000000000000
+      internalID: -462315625573460926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_27
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 11
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbdd40c7f62236d40800000000000000
+      internalID: 5576338625832213947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_28
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 14
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9db47389ac89d20800000000000000
+      internalID: 3285598683278334456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_29
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 17
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4180dc8d13efde0800000000000000
+      internalID: -1297544835413568323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_30
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 11
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2498d82f1ef312a00800000000000000
+      internalID: 729934854280284482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_31
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 11
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6bd94de95bc8420800000000000000
+      internalID: 2633679575881463514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_32
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d4a5665b133d900800000000000000
+      internalID: 707964221603335515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_33
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 0
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37bd6c369cddcd250800000000000000
+      internalID: 5970891063018576755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_34
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 0
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ecbd25de31d5e6f0800000000000000
+      internalID: -655888102917817112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_35
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 5
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d39f54114314070800000000000000
+      internalID: 8088803654527171848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_36
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 0
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf1d0f837290bac0800000000000000
+      internalID: -3841409457128136753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_37
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 0
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 778447f44c9b445e0800000000000000
+      internalID: -1926210487809980297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_38
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61d3d7a398f6db20800000000000000
+      internalID: 3158985501706539372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_39
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 0
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c32aa1aa00ead0b20800000000000000
+      internalID: 3102327036205244988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_40
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 0
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b018e47b53d9fab0800000000000000
+      internalID: -4973711923697151819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_41
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 0
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad1b4f70951629390800000000000000
+      internalID: -7813075368520928806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_42
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 8
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70eda87aa09004f0800000000000000
+      internalID: -864532066611634049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_43
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 0
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d836715569978580800000000000000
+      internalID: -8824916284371748653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_44
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 0
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e274b314d864d2e20800000000000000
+      internalID: 3327393272195401518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_45
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 7
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d0481c826492d60800000000000000
+      internalID: 7865895365038574878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_46
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 0
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54119b4603d09bb80800000000000000
+      internalID: -8378651130246655675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_47
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 0
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b5739b45b0bc0ab0800000000000000
+      internalID: -5040459590230903374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_48
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 0
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f58963eb02742cc0800000000000000
+      internalID: -3736736395425118731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_49
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ab6a979051a7ac0800000000000000
+      internalID: -3856747000449549765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_50
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 0
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 339d1103a6b9d0960800000000000000
+      internalID: 7569877429054986547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_51
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 5
+        width: 26
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a02cbb899438e3400800000000000000
+      internalID: 305826176826065418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_52
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 0
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcd3f454d740cab90800000000000000
+      internalID: -7229398365756244533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_53
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 0
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6d3617f95ebe0b0800000000000000
+      internalID: -5698208430542301458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_54
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 9
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f53a3e1914630a50800000000000000
+      internalID: 6486137947387737593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_55
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 0
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be897b5f3a3d7980800000000000000
+      internalID: -8539605274632548680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_56
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 0
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e363c1f7b71f3d450800000000000000
+      internalID: 6112494631987721790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_ember_64_57
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 0
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046fc398a70b632e0800000000000000
+      internalID: -2146334132060490176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      buff_aura_ember_64_0: -8376944284901766768
+      buff_aura_ember_64_1: -6310074065888198120
+      buff_aura_ember_64_10: -6930443607543862
+      buff_aura_ember_64_11: 760896925328879097
+      buff_aura_ember_64_12: -1767349120006324996
+      buff_aura_ember_64_13: 3052871304894550805
+      buff_aura_ember_64_14: -3444940270158513159
+      buff_aura_ember_64_15: 3906688077757945338
+      buff_aura_ember_64_16: -595105201934102272
+      buff_aura_ember_64_17: 4442402495204153823
+      buff_aura_ember_64_18: -7179327683430314305
+      buff_aura_ember_64_19: 6578024374217128959
+      buff_aura_ember_64_2: 1871692866177290895
+      buff_aura_ember_64_20: -1462073638322324551
+      buff_aura_ember_64_21: -6272634584316757021
+      buff_aura_ember_64_22: -8855751813011642644
+      buff_aura_ember_64_23: 3555945958608024337
+      buff_aura_ember_64_24: -3684274070964549556
+      buff_aura_ember_64_25: -3508014688385493037
+      buff_aura_ember_64_26: -462315625573460926
+      buff_aura_ember_64_27: 5576338625832213947
+      buff_aura_ember_64_28: 3285598683278334456
+      buff_aura_ember_64_29: -1297544835413568323
+      buff_aura_ember_64_3: -4721687874845375376
+      buff_aura_ember_64_30: 729934854280284482
+      buff_aura_ember_64_31: 2633679575881463514
+      buff_aura_ember_64_32: 707964221603335515
+      buff_aura_ember_64_33: 5970891063018576755
+      buff_aura_ember_64_34: -655888102917817112
+      buff_aura_ember_64_35: 8088803654527171848
+      buff_aura_ember_64_36: -3841409457128136753
+      buff_aura_ember_64_37: -1926210487809980297
+      buff_aura_ember_64_38: 3158985501706539372
+      buff_aura_ember_64_39: 3102327036205244988
+      buff_aura_ember_64_4: 2941140160662118703
+      buff_aura_ember_64_40: -4973711923697151819
+      buff_aura_ember_64_41: -7813075368520928806
+      buff_aura_ember_64_42: -864532066611634049
+      buff_aura_ember_64_43: -8824916284371748653
+      buff_aura_ember_64_44: 3327393272195401518
+      buff_aura_ember_64_45: 7865895365038574878
+      buff_aura_ember_64_46: -8378651130246655675
+      buff_aura_ember_64_47: -5040459590230903374
+      buff_aura_ember_64_48: -3736736395425118731
+      buff_aura_ember_64_49: -3856747000449549765
+      buff_aura_ember_64_5: -7986116422633040123
+      buff_aura_ember_64_50: 7569877429054986547
+      buff_aura_ember_64_51: 305826176826065418
+      buff_aura_ember_64_52: -7229398365756244533
+      buff_aura_ember_64_53: -5698208430542301458
+      buff_aura_ember_64_54: 6486137947387737593
+      buff_aura_ember_64_55: -8539605274632548680
+      buff_aura_ember_64_56: 6112494631987721790
+      buff_aura_ember_64_57: -2146334132060490176
+      buff_aura_ember_64_6: -8467399106453806320
+      buff_aura_ember_64_7: -8758219249294925521
+      buff_aura_ember_64_8: -8589292264630526101
+      buff_aura_ember_64_9: -7880135531266175462
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

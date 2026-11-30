@@ -1,0 +1,559 @@
+fileFormatVersion: 2
+guid: 6208ecbca451aef439057fe08a94cfc6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6069113907863982064
+    second: poison_cloud_violet_64_0
+  - first:
+      213: 3599065525502760631
+    second: poison_cloud_violet_64_1
+  - first:
+      213: -5700793661902121463
+    second: poison_cloud_violet_64_2
+  - first:
+      213: 9126885313341596910
+    second: poison_cloud_violet_64_3
+  - first:
+      213: 4139068811094244313
+    second: poison_cloud_violet_64_4
+  - first:
+      213: 277936723969274131
+    second: poison_cloud_violet_64_5
+  - first:
+      213: -9025242131464478399
+    second: poison_cloud_violet_64_6
+  - first:
+      213: 4775355669788715828
+    second: poison_cloud_violet_64_7
+  - first:
+      213: -5920624296856206370
+    second: poison_cloud_violet_64_8
+  - first:
+      213: 247105573737208577
+    second: poison_cloud_violet_64_9
+  - first:
+      213: 5923635478892014909
+    second: poison_cloud_violet_64_10
+  - first:
+      213: -6075285681507860416
+    second: poison_cloud_violet_64_11
+  - first:
+      213: 2341643971376765607
+    second: poison_cloud_violet_64_12
+  - first:
+      213: 4324321149127908248
+    second: poison_cloud_violet_64_13
+  - first:
+      213: -6140774548557946313
+    second: poison_cloud_violet_64_14
+  - first:
+      213: 4196846264078470236
+    second: poison_cloud_violet_64_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: poison_cloud_violet_64_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 16
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 010726c6e0d26cba0800000000000000
+      internalID: -6069113907863982064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poison_cloud_violet_64_1
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 16
+        width: 47
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b652fad60372f130800000000000000
+      internalID: 3599065525502760631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poison_cloud_violet_64_2
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 15
+        width: 47
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 906968c5e56b2e0b0800000000000000
+      internalID: -5700793661902121463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poison_cloud_violet_64_3
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 14
+        width: 45
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4a47f06d539ae70800000000000000
+      internalID: 9126885313341596910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poison_cloud_violet_64_4
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 14
+        width: 43
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dbbb2a672de07930800000000000000
+      internalID: 4139068811094244313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poison_cloud_violet_64_5
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 14
+        width: 41
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31179365afd6bd300800000000000000
+      internalID: 277936723969274131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poison_cloud_violet_64_6
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 16
+        width: 43
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141ab266916efb280800000000000000
+      internalID: -9025242131464478399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poison_cloud_violet_64_7
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 18
+        width: 44
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b67e54ea8754240800000000000000
+      internalID: 4775355669788715828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poison_cloud_violet_64_8
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 17
+        width: 46
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed3c6512297b5dda0800000000000000
+      internalID: -5920624296856206370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poison_cloud_violet_64_9
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 17
+        width: 45
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b10a8c535ed6300800000000000000
+      internalID: 247105573737208577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poison_cloud_violet_64_10
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 17
+        width: 44
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d6242551bf43250800000000000000
+      internalID: 5923635478892014909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poison_cloud_violet_64_11
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 17
+        width: 44
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04005b46cdf30bba0800000000000000
+      internalID: -6075285681507860416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poison_cloud_violet_64_12
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 17
+        width: 42
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aad85019c03f7020800000000000000
+      internalID: 2341643971376765607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poison_cloud_violet_64_13
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 16
+        width: 41
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89b5a748c23130c30800000000000000
+      internalID: 4324321149127908248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poison_cloud_violet_64_14
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 16
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 732a173551697caa0800000000000000
+      internalID: -6140774548557946313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: poison_cloud_violet_64_15
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 16
+        width: 47
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c825bf0713e3a30800000000000000
+      internalID: 4196846264078470236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      poison_cloud_violet_64_0: -6069113907863982064
+      poison_cloud_violet_64_1: 3599065525502760631
+      poison_cloud_violet_64_10: 5923635478892014909
+      poison_cloud_violet_64_11: -6075285681507860416
+      poison_cloud_violet_64_12: 2341643971376765607
+      poison_cloud_violet_64_13: 4324321149127908248
+      poison_cloud_violet_64_14: -6140774548557946313
+      poison_cloud_violet_64_15: 4196846264078470236
+      poison_cloud_violet_64_2: -5700793661902121463
+      poison_cloud_violet_64_3: 9126885313341596910
+      poison_cloud_violet_64_4: 4139068811094244313
+      poison_cloud_violet_64_5: 277936723969274131
+      poison_cloud_violet_64_6: -9025242131464478399
+      poison_cloud_violet_64_7: 4775355669788715828
+      poison_cloud_violet_64_8: -5920624296856206370
+      poison_cloud_violet_64_9: 247105573737208577
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

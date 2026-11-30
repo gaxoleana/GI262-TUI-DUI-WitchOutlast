@@ -1,0 +1,871 @@
+fileFormatVersion: 2
+guid: 0446876800d507643a50b41e16368fb9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6253978220325188182
+    second: mana_burst_violet_48_0
+  - first:
+      213: 6749829454041017464
+    second: mana_burst_violet_48_1
+  - first:
+      213: -6473940890459183373
+    second: mana_burst_violet_48_2
+  - first:
+      213: -8342171719025359643
+    second: mana_burst_violet_48_3
+  - first:
+      213: -2852201542203750221
+    second: mana_burst_violet_48_4
+  - first:
+      213: 8176182566004313875
+    second: mana_burst_violet_48_5
+  - first:
+      213: -8874150539266350312
+    second: mana_burst_violet_48_6
+  - first:
+      213: 7406805222982756545
+    second: mana_burst_violet_48_7
+  - first:
+      213: 4572588939097511746
+    second: mana_burst_violet_48_8
+  - first:
+      213: -5988459809581585153
+    second: mana_burst_violet_48_9
+  - first:
+      213: 7814051709670765169
+    second: mana_burst_violet_48_10
+  - first:
+      213: -924381637535383783
+    second: mana_burst_violet_48_11
+  - first:
+      213: 1520814712802279018
+    second: mana_burst_violet_48_12
+  - first:
+      213: 1692910500952179264
+    second: mana_burst_violet_48_13
+  - first:
+      213: -7303866328216358162
+    second: mana_burst_violet_48_14
+  - first:
+      213: -5854520293413902207
+    second: mana_burst_violet_48_15
+  - first:
+      213: -1275525021855128952
+    second: mana_burst_violet_48_16
+  - first:
+      213: -2842422702205378033
+    second: mana_burst_violet_48_17
+  - first:
+      213: -6433152968152577755
+    second: mana_burst_violet_48_18
+  - first:
+      213: -4227117296753503787
+    second: mana_burst_violet_48_19
+  - first:
+      213: -701215044893515165
+    second: mana_burst_violet_48_20
+  - first:
+      213: -7864738859379046006
+    second: mana_burst_violet_48_21
+  - first:
+      213: 5248647637196975438
+    second: mana_burst_violet_48_22
+  - first:
+      213: -4168005318588705610
+    second: mana_burst_violet_48_23
+  - first:
+      213: 2113428416573906470
+    second: mana_burst_violet_48_24
+  - first:
+      213: -7767625378332381986
+    second: mana_burst_violet_48_25
+  - first:
+      213: -2043445145902332499
+    second: mana_burst_violet_48_26
+  - first:
+      213: -269655016985006333
+    second: mana_burst_violet_48_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mana_burst_violet_48_0
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 10
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652338f6e089ac650800000000000000
+      internalID: 6253978220325188182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_1
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 6
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87c659650263cad50800000000000000
+      internalID: 6749829454041017464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_2
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 4
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6ed4f7f01f726a0800000000000000
+      internalID: -6473940890459183373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_3
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 30
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e40f203507aa3c80800000000000000
+      internalID: -8342171719025359643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_4
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 7
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b8cf191fc1fa68d0800000000000000
+      internalID: -2852201542203750221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_5
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 39
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31fcd6979b2a77170800000000000000
+      internalID: 8176182566004313875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_6
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 20
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81320bf0a1fa8d480800000000000000
+      internalID: -8874150539266350312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_7
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 32
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c8256c7b124ac660800000000000000
+      internalID: 7406805222982756545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_8
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 26
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24799cad969157f30800000000000000
+      internalID: 4572588939097511746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_9
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 35
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffcaf2a0887b4eca0800000000000000
+      internalID: -5988459809581585153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_10
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 25
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172b57b11a6117c60800000000000000
+      internalID: 7814051709670765169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_11
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 25
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f3fc95ccfeb23f0800000000000000
+      internalID: -924381637535383783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_12
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e74c57ce40b1510800000000000000
+      internalID: 1520814712802279018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_13
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 34
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04288c5912d6e7710800000000000000
+      internalID: 1692910500952179264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_14
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 18
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee23ab3a54473aa90800000000000000
+      internalID: -7303866328216358162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_15
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 20
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188afbccfc090cea0800000000000000
+      internalID: -5854520293413902207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_16
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 15
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 882e33a20cc6c4ee0800000000000000
+      internalID: -1275525021855128952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_17
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 10
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f02ea85bc9fad88d0800000000000000
+      internalID: -2842422702205378033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_18
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 5
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5290483b579d8b6a0800000000000000
+      internalID: -6433152968152577755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_19
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 11
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1191ff6334655c0800000000000000
+      internalID: -4227117296753503787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_20
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 13
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36266f1c1a8c446f0800000000000000
+      internalID: -701215044893515165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_21
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 12
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8940833da5dad290800000000000000
+      internalID: -7864738859379046006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_22
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 13
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4da15ea731f6d840800000000000000
+      internalID: 5248647637196975438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_23
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 2
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b4d49bee354826c0800000000000000
+      internalID: -4168005318588705610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_24
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 1
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e9a1c82f7645d10800000000000000
+      internalID: 2113428416573906470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_25
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 7
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc60308fd9d33490800000000000000
+      internalID: -7767625378332381986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_26
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 5
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da5ce78677934a3e0800000000000000
+      internalID: -2043445145902332499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_violet_48_27
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 7
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30fe4b4d03ef14cf0800000000000000
+      internalID: -269655016985006333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mana_burst_violet_48_0: 6253978220325188182
+      mana_burst_violet_48_1: 6749829454041017464
+      mana_burst_violet_48_10: 7814051709670765169
+      mana_burst_violet_48_11: -924381637535383783
+      mana_burst_violet_48_12: 1520814712802279018
+      mana_burst_violet_48_13: 1692910500952179264
+      mana_burst_violet_48_14: -7303866328216358162
+      mana_burst_violet_48_15: -5854520293413902207
+      mana_burst_violet_48_16: -1275525021855128952
+      mana_burst_violet_48_17: -2842422702205378033
+      mana_burst_violet_48_18: -6433152968152577755
+      mana_burst_violet_48_19: -4227117296753503787
+      mana_burst_violet_48_2: -6473940890459183373
+      mana_burst_violet_48_20: -701215044893515165
+      mana_burst_violet_48_21: -7864738859379046006
+      mana_burst_violet_48_22: 5248647637196975438
+      mana_burst_violet_48_23: -4168005318588705610
+      mana_burst_violet_48_24: 2113428416573906470
+      mana_burst_violet_48_25: -7767625378332381986
+      mana_burst_violet_48_26: -2043445145902332499
+      mana_burst_violet_48_27: -269655016985006333
+      mana_burst_violet_48_3: -8342171719025359643
+      mana_burst_violet_48_4: -2852201542203750221
+      mana_burst_violet_48_5: 8176182566004313875
+      mana_burst_violet_48_6: -8874150539266350312
+      mana_burst_violet_48_7: 7406805222982756545
+      mana_burst_violet_48_8: 4572588939097511746
+      mana_burst_violet_48_9: -5988459809581585153
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

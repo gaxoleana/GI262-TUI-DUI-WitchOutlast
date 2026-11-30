@@ -1,0 +1,2743 @@
+fileFormatVersion: 2
+guid: ed8e3ffd292719e4cad267f2e1ee8ac0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1278995514680108495
+    second: charge_up_azure_48_0
+  - first:
+      213: 6998953923078374620
+    second: charge_up_azure_48_1
+  - first:
+      213: 6930098337028560470
+    second: charge_up_azure_48_2
+  - first:
+      213: 8002592192938523000
+    second: charge_up_azure_48_3
+  - first:
+      213: 3835483782232847646
+    second: charge_up_azure_48_4
+  - first:
+      213: 3513162360930610309
+    second: charge_up_azure_48_5
+  - first:
+      213: 894119870492510735
+    second: charge_up_azure_48_6
+  - first:
+      213: -2530876458507659913
+    second: charge_up_azure_48_7
+  - first:
+      213: -3514868056724254565
+    second: charge_up_azure_48_8
+  - first:
+      213: 8205140127343541268
+    second: charge_up_azure_48_9
+  - first:
+      213: 6129340279974262898
+    second: charge_up_azure_48_10
+  - first:
+      213: -165901481396297843
+    second: charge_up_azure_48_11
+  - first:
+      213: -5145480025218494655
+    second: charge_up_azure_48_12
+  - first:
+      213: 5516716107282444379
+    second: charge_up_azure_48_13
+  - first:
+      213: 4502202097610448646
+    second: charge_up_azure_48_14
+  - first:
+      213: 7866769323207040102
+    second: charge_up_azure_48_15
+  - first:
+      213: -675337950172906532
+    second: charge_up_azure_48_16
+  - first:
+      213: -2490865785807894564
+    second: charge_up_azure_48_17
+  - first:
+      213: 7156706741858530044
+    second: charge_up_azure_48_18
+  - first:
+      213: -7966358862470341887
+    second: charge_up_azure_48_19
+  - first:
+      213: 8687943435338111009
+    second: charge_up_azure_48_20
+  - first:
+      213: -2074841356454520882
+    second: charge_up_azure_48_21
+  - first:
+      213: 5209501010615931003
+    second: charge_up_azure_48_22
+  - first:
+      213: -4919743644362090449
+    second: charge_up_azure_48_23
+  - first:
+      213: -8191337845454045055
+    second: charge_up_azure_48_24
+  - first:
+      213: -7216740242668087153
+    second: charge_up_azure_48_25
+  - first:
+      213: 5629754754725820844
+    second: charge_up_azure_48_26
+  - first:
+      213: -7270357518229262822
+    second: charge_up_azure_48_27
+  - first:
+      213: 23150879120841882
+    second: charge_up_azure_48_28
+  - first:
+      213: 7104106152765379146
+    second: charge_up_azure_48_29
+  - first:
+      213: 2256620227943408978
+    second: charge_up_azure_48_30
+  - first:
+      213: 577822118633738831
+    second: charge_up_azure_48_31
+  - first:
+      213: -9171577187354900808
+    second: charge_up_azure_48_32
+  - first:
+      213: 789119734131614498
+    second: charge_up_azure_48_33
+  - first:
+      213: 5301507612307892049
+    second: charge_up_azure_48_34
+  - first:
+      213: -3436732539194611479
+    second: charge_up_azure_48_35
+  - first:
+      213: -987689407253420937
+    second: charge_up_azure_48_36
+  - first:
+      213: 1121421795360299480
+    second: charge_up_azure_48_37
+  - first:
+      213: -1373458897972891333
+    second: charge_up_azure_48_38
+  - first:
+      213: -4133105697001371575
+    second: charge_up_azure_48_39
+  - first:
+      213: -6058953560963888505
+    second: charge_up_azure_48_40
+  - first:
+      213: -2879465815178068065
+    second: charge_up_azure_48_41
+  - first:
+      213: 2161371433866622078
+    second: charge_up_azure_48_42
+  - first:
+      213: 8648575266524765013
+    second: charge_up_azure_48_43
+  - first:
+      213: 7408163957104998242
+    second: charge_up_azure_48_44
+  - first:
+      213: 6668417786126891106
+    second: charge_up_azure_48_45
+  - first:
+      213: -1657929903092044611
+    second: charge_up_azure_48_46
+  - first:
+      213: 193269525310487874
+    second: charge_up_azure_48_47
+  - first:
+      213: -5856054596950252439
+    second: charge_up_azure_48_48
+  - first:
+      213: -7821953119213592259
+    second: charge_up_azure_48_49
+  - first:
+      213: 2341000660767337395
+    second: charge_up_azure_48_50
+  - first:
+      213: -4137271134331911464
+    second: charge_up_azure_48_51
+  - first:
+      213: -7319487863355451558
+    second: charge_up_azure_48_52
+  - first:
+      213: -6805811829831926793
+    second: charge_up_azure_48_53
+  - first:
+      213: 135287996975978056
+    second: charge_up_azure_48_54
+  - first:
+      213: -7711277653674257448
+    second: charge_up_azure_48_55
+  - first:
+      213: -3962450822643510784
+    second: charge_up_azure_48_56
+  - first:
+      213: -8259905523642457101
+    second: charge_up_azure_48_57
+  - first:
+      213: 671966144143173158
+    second: charge_up_azure_48_58
+  - first:
+      213: 4935945696636090376
+    second: charge_up_azure_48_59
+  - first:
+      213: 7984962614927013685
+    second: charge_up_azure_48_60
+  - first:
+      213: 8823001778839252398
+    second: charge_up_azure_48_61
+  - first:
+      213: 1640636507606317548
+    second: charge_up_azure_48_62
+  - first:
+      213: -8482877205760518505
+    second: charge_up_azure_48_63
+  - first:
+      213: 4895810427803185046
+    second: charge_up_azure_48_64
+  - first:
+      213: -7262321021580046294
+    second: charge_up_azure_48_65
+  - first:
+      213: -416058648662523186
+    second: charge_up_azure_48_66
+  - first:
+      213: 2263438484800028222
+    second: charge_up_azure_48_67
+  - first:
+      213: -3463753045573820345
+    second: charge_up_azure_48_68
+  - first:
+      213: 2310308864251127130
+    second: charge_up_azure_48_69
+  - first:
+      213: -5505722481244098009
+    second: charge_up_azure_48_70
+  - first:
+      213: -6127061478247520150
+    second: charge_up_azure_48_71
+  - first:
+      213: 3604395401589548330
+    second: charge_up_azure_48_72
+  - first:
+      213: 315158150224278863
+    second: charge_up_azure_48_73
+  - first:
+      213: -4632620545322105406
+    second: charge_up_azure_48_74
+  - first:
+      213: -379464626958823072
+    second: charge_up_azure_48_75
+  - first:
+      213: -8568458694515182694
+    second: charge_up_azure_48_76
+  - first:
+      213: 8305660461354580232
+    second: charge_up_azure_48_77
+  - first:
+      213: 7766597588290534053
+    second: charge_up_azure_48_78
+  - first:
+      213: 7955721198850856708
+    second: charge_up_azure_48_79
+  - first:
+      213: 6686395193957242891
+    second: charge_up_azure_48_80
+  - first:
+      213: -6931467472079685735
+    second: charge_up_azure_48_81
+  - first:
+      213: 278678246612271949
+    second: charge_up_azure_48_82
+  - first:
+      213: 703456385545611078
+    second: charge_up_azure_48_83
+  - first:
+      213: 8539139466516611695
+    second: charge_up_azure_48_84
+  - first:
+      213: 1592581914672079814
+    second: charge_up_azure_48_85
+  - first:
+      213: -7796741603620456294
+    second: charge_up_azure_48_86
+  - first:
+      213: -3502749631759928849
+    second: charge_up_azure_48_87
+  - first:
+      213: -8940916267757458503
+    second: charge_up_azure_48_88
+  - first:
+      213: -4841878681822019888
+    second: charge_up_azure_48_89
+  - first:
+      213: -1148686532591463627
+    second: charge_up_azure_48_90
+  - first:
+      213: -3174450247076255292
+    second: charge_up_azure_48_91
+  - first:
+      213: -3033762357672909632
+    second: charge_up_azure_48_92
+  - first:
+      213: -5463227933385290478
+    second: charge_up_azure_48_93
+  - first:
+      213: 6840033997413278594
+    second: charge_up_azure_48_94
+  - first:
+      213: -8471973677481556185
+    second: charge_up_azure_48_95
+  - first:
+      213: 7351790440702563574
+    second: charge_up_azure_48_96
+  - first:
+      213: -2439696366427733997
+    second: charge_up_azure_48_97
+  - first:
+      213: 5718883339208095137
+    second: charge_up_azure_48_98
+  - first:
+      213: -8706912548655730499
+    second: charge_up_azure_48_99
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: charge_up_azure_48_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 32
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc563d9e4a7efb110800000000000000
+      internalID: 1278995514680108495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_1
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 33
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd4c960d287412160800000000000000
+      internalID: 6998953923078374620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_2
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 19
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656dc1568b7ac2060800000000000000
+      internalID: 6930098337028560470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_3
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 41
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8793a6e233bee0f60800000000000000
+      internalID: 8002592192938523000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_4
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 39
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e15b2cdbd206a3530800000000000000
+      internalID: 3835483782232847646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_5
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 35
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58caa81cd8241c030800000000000000
+      internalID: 3513162360930610309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_6
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 37
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a0353f84d886c00800000000000000
+      internalID: 894119870492510735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_7
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 32
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7759048254580ecd0800000000000000
+      internalID: -2530876458507659913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_8
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 33
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b90559eff1ea83fc0800000000000000
+      internalID: -3514868056724254565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_9
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 32
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c7d9e19738ed170800000000000000
+      internalID: 8205140127343541268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_10
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 42
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278fb5f828acf0550800000000000000
+      internalID: 6129340279974262898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_11
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 35
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8f99ad4b7992bdf0800000000000000
+      internalID: -165901481396297843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_12
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 38
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14fcbf1dd259798b0800000000000000
+      internalID: -5145480025218494655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_13
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 31
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50fe3d12105f8c40800000000000000
+      internalID: 5516716107282444379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_14
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 29
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60fd61f34f80b7e30800000000000000
+      internalID: 4502202097610448646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_15
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 32
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c12bff4016c2d60800000000000000
+      internalID: 7866769323207040102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_16
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 20
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdb7a9066b7b0a6f0800000000000000
+      internalID: -675337950172906532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_17
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 30
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd70fb5d3caae6dd0800000000000000
+      internalID: -2490865785807894564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_18
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 16
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf2fe162ddab15360800000000000000
+      internalID: 7156706741858530044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_19
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 28
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b9b2972dec17190800000000000000
+      internalID: -7966358862470341887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_20
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 29
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 128d3041686c19870800000000000000
+      internalID: 8687943435338111009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_21
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 28
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec71d3f77cea433e0800000000000000
+      internalID: -2074841356454520882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_22
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 30
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b701dca619ddb4840800000000000000
+      internalID: 5209501010615931003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_23
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 33
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f28dfcba83f89bbb0800000000000000
+      internalID: -4919743644362090449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_24
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 15
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1808f7e01a5825e80800000000000000
+      internalID: -8191337845454045055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_25
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 34
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8890873cfcf8db90800000000000000
+      internalID: -7216740242668087153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_26
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 31
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca9bff72f18e02e40800000000000000
+      internalID: 5629754754725820844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_27
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 22
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1eaadf6b508a1b90800000000000000
+      internalID: -7270357518229262822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_28
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 16
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c5c361a9f325000800000000000000
+      internalID: 23150879120841882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_29
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 32
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a425f3228ead69260800000000000000
+      internalID: 7104106152765379146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_30
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 30
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25527872420215f10800000000000000
+      internalID: 2256620227943408978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_31
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 30
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f42178cc726d40800800000000000000
+      internalID: 577822118633738831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_32
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 29
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b682a5242308b080800000000000000
+      internalID: -9171577187354900808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_33
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 28
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2236a2e973483fa00800000000000000
+      internalID: 789119734131614498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_34
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 28
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15724a5b51db29940800000000000000
+      internalID: 5301507612307892049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_35
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 30
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e86745d6f54e40d0800000000000000
+      internalID: -3436732539194611479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_36
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 33
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7746e3497b50b42f0800000000000000
+      internalID: -987689407253420937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_37
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 18
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d9d4db6e27109f00800000000000000
+      internalID: 1121421795360299480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_38
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 18
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b31f9b0c86e70fce0800000000000000
+      internalID: -1373458897972891333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_39
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 19
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9480717444244a6c0800000000000000
+      internalID: -4133105697001371575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_40
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 20
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ac82886d54aeba0800000000000000
+      internalID: -6058953560963888505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_41
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 18
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f3e6fd8151a08d0800000000000000
+      internalID: -2879465815178068065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_42
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 16
+        width: 28
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e74fb4f1edbbefd10800000000000000
+      internalID: 2161371433866622078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_43
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 19
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b107ef169e50870800000000000000
+      internalID: 8648575266524765013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_44
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 11
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267781d6ed51fc660800000000000000
+      internalID: 7408163957104998242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_45
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 20
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2687dfb45aafa8c50800000000000000
+      internalID: 6668417786126891106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_46
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 14
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc63b78989ddf8e0800000000000000
+      internalID: -1657929903092044611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_47
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 20
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d3a0afb91aea200800000000000000
+      internalID: 193269525310487874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_48
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 7
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 964ac7bee5d1bbea0800000000000000
+      internalID: -5856054596950252439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_49
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 21
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d31e38f9417d27390800000000000000
+      internalID: -7821953119213592259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_50
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 16
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bbedf3a2b7ec7020800000000000000
+      internalID: 2341000660767337395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_51
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 17
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d24ba2d2d57596c0800000000000000
+      internalID: -4137271134331911464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_52
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 19
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a575aee8194fb6a90800000000000000
+      internalID: -7319487863355451558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_53
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 19
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb77b21336ec81a0800000000000000
+      internalID: -6805811829831926793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_54
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 12
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 846902a67b3a0e100800000000000000
+      internalID: 135287996975978056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_55
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 17
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d3965084d90cf490800000000000000
+      internalID: -7711277653674257448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_56
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 27
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 002116488fb8209c0800000000000000
+      internalID: -3962450822643510784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_57
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 20
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f3210960bbee5d80800000000000000
+      internalID: -8259905523642457101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_58
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 2
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6262ebad5ad435900800000000000000
+      internalID: 671966144143173158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_59
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 19
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808bc969570008440800000000000000
+      internalID: 4935945696636090376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_60
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 9
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 537bf7f213940de60800000000000000
+      internalID: 7984962614927013685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_61
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 21
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead6a502f59917a70800000000000000
+      internalID: 8823001778839252398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_62
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 20
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce979611636b4c610800000000000000
+      internalID: 1640636507606317548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_63
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 19
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 796d2652024c64a80800000000000000
+      internalID: -8482877205760518505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_64
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 11
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69facdc15a961f340800000000000000
+      internalID: 4895810427803185046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_65
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 16
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a209edf128d073b90800000000000000
+      internalID: -7262321021580046294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_66
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 20
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec2cdb80ddcd93af0800000000000000
+      internalID: -416058648662523186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_67
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 12
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3e34794f49596f10800000000000000
+      internalID: 2263438484800028222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_68
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 20
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74025e0f4f64eefc0800000000000000
+      internalID: -3463753045573820345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_69
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 17
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a55ef17ebaddf0020800000000000000
+      internalID: 2310308864251127130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_70
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 13
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7223099e29eb793b0800000000000000
+      internalID: -5505722481244098009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_71
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 21
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a68a3105c0e48faa0800000000000000
+      internalID: -6127061478247520150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_72
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 19
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a25ebc55582650230800000000000000
+      internalID: 3604395401589548330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_73
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 21
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45ff28faaaaf5400800000000000000
+      internalID: 315158150224278863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_74
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 2
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c546e0a820a5bfb0800000000000000
+      internalID: -4632620545322105406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_75
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 12
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0611b49aeeedbbaf0800000000000000
+      internalID: -379464626958823072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_76
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 15
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a93b0d80738b61980800000000000000
+      internalID: -8568458694515182694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_77
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 5
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 809fb003f22a34370800000000000000
+      internalID: 8305660461354580232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_78
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 6
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa767b7b5f78cb60800000000000000
+      internalID: 7766597588290534053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_79
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 9
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407dc857746686e60800000000000000
+      internalID: 7955721198850856708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_80
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 9
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0853bbb009dacc50800000000000000
+      internalID: 6686395193957242891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_81
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 12
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 997f3820f0b7ecf90800000000000000
+      internalID: -6931467472079685735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_82
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 7
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4304f783601ed300800000000000000
+      internalID: 278678246612271949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_83
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 1
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6472d670bdd23c900800000000000000
+      internalID: 703456385545611078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_84
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 2
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62cd3d3a1e118670800000000000000
+      internalID: 8539139466516611695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_85
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 5
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3adb340dcf91610800000000000000
+      internalID: 1592581914672079814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_86
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 13
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9871b602d86cc390800000000000000
+      internalID: -7796741603620456294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_87
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 5
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1b1dda4cbb36fc0800000000000000
+      internalID: -3502749631759928849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_88
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 9
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb2ec5860c7be380800000000000000
+      internalID: -8940916267757458503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_89
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 11
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de36740ef03eccb0800000000000000
+      internalID: -4841878681822019888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_90
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 11
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5335c924fab0f00f0800000000000000
+      internalID: -1148686532591463627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_91
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 7
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c96ed9b15612f3d0800000000000000
+      internalID: -3174450247076255292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_92
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 7
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c464f19539e5e5d0800000000000000
+      internalID: -3033762357672909632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_93
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 6
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d0497d327be24b0800000000000000
+      internalID: -5463227933385290478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_94
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 9
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283e96b3eaeacee50800000000000000
+      internalID: 6840033997413278594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_95
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 12
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7278047a3d08d6a80800000000000000
+      internalID: -8471973677481556185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_96
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2
+        width: 25
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f45031547ec60660800000000000000
+      internalID: 7351790440702563574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_97
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 6
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 310834fa415742ed0800000000000000
+      internalID: -2439696366427733997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_98
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 8
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a5f569d81e8d5f40800000000000000
+      internalID: 5718883339208095137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_azure_48_99
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 2
+        width: 25
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db0fbfe0b25da2780800000000000000
+      internalID: -8706912548655730499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      charge_up_azure_48_0: 1278995514680108495
+      charge_up_azure_48_1: 6998953923078374620
+      charge_up_azure_48_10: 6129340279974262898
+      charge_up_azure_48_11: -165901481396297843
+      charge_up_azure_48_12: -5145480025218494655
+      charge_up_azure_48_13: 5516716107282444379
+      charge_up_azure_48_14: 4502202097610448646
+      charge_up_azure_48_15: 7866769323207040102
+      charge_up_azure_48_16: -675337950172906532
+      charge_up_azure_48_17: -2490865785807894564
+      charge_up_azure_48_18: 7156706741858530044
+      charge_up_azure_48_19: -7966358862470341887
+      charge_up_azure_48_2: 6930098337028560470
+      charge_up_azure_48_20: 8687943435338111009
+      charge_up_azure_48_21: -2074841356454520882
+      charge_up_azure_48_22: 5209501010615931003
+      charge_up_azure_48_23: -4919743644362090449
+      charge_up_azure_48_24: -8191337845454045055
+      charge_up_azure_48_25: -7216740242668087153
+      charge_up_azure_48_26: 5629754754725820844
+      charge_up_azure_48_27: -7270357518229262822
+      charge_up_azure_48_28: 23150879120841882
+      charge_up_azure_48_29: 7104106152765379146
+      charge_up_azure_48_3: 8002592192938523000
+      charge_up_azure_48_30: 2256620227943408978
+      charge_up_azure_48_31: 577822118633738831
+      charge_up_azure_48_32: -9171577187354900808
+      charge_up_azure_48_33: 789119734131614498
+      charge_up_azure_48_34: 5301507612307892049
+      charge_up_azure_48_35: -3436732539194611479
+      charge_up_azure_48_36: -987689407253420937
+      charge_up_azure_48_37: 1121421795360299480
+      charge_up_azure_48_38: -1373458897972891333
+      charge_up_azure_48_39: -4133105697001371575
+      charge_up_azure_48_4: 3835483782232847646
+      charge_up_azure_48_40: -6058953560963888505
+      charge_up_azure_48_41: -2879465815178068065
+      charge_up_azure_48_42: 2161371433866622078
+      charge_up_azure_48_43: 8648575266524765013
+      charge_up_azure_48_44: 7408163957104998242
+      charge_up_azure_48_45: 6668417786126891106
+      charge_up_azure_48_46: -1657929903092044611
+      charge_up_azure_48_47: 193269525310487874
+      charge_up_azure_48_48: -5856054596950252439
+      charge_up_azure_48_49: -7821953119213592259
+      charge_up_azure_48_5: 3513162360930610309
+      charge_up_azure_48_50: 2341000660767337395
+      charge_up_azure_48_51: -4137271134331911464
+      charge_up_azure_48_52: -7319487863355451558
+      charge_up_azure_48_53: -6805811829831926793
+      charge_up_azure_48_54: 135287996975978056
+      charge_up_azure_48_55: -7711277653674257448
+      charge_up_azure_48_56: -3962450822643510784
+      charge_up_azure_48_57: -8259905523642457101
+      charge_up_azure_48_58: 671966144143173158
+      charge_up_azure_48_59: 4935945696636090376
+      charge_up_azure_48_6: 894119870492510735
+      charge_up_azure_48_60: 7984962614927013685
+      charge_up_azure_48_61: 8823001778839252398
+      charge_up_azure_48_62: 1640636507606317548
+      charge_up_azure_48_63: -8482877205760518505
+      charge_up_azure_48_64: 4895810427803185046
+      charge_up_azure_48_65: -7262321021580046294
+      charge_up_azure_48_66: -416058648662523186
+      charge_up_azure_48_67: 2263438484800028222
+      charge_up_azure_48_68: -3463753045573820345
+      charge_up_azure_48_69: 2310308864251127130
+      charge_up_azure_48_7: -2530876458507659913
+      charge_up_azure_48_70: -5505722481244098009
+      charge_up_azure_48_71: -6127061478247520150
+      charge_up_azure_48_72: 3604395401589548330
+      charge_up_azure_48_73: 315158150224278863
+      charge_up_azure_48_74: -4632620545322105406
+      charge_up_azure_48_75: -379464626958823072
+      charge_up_azure_48_76: -8568458694515182694
+      charge_up_azure_48_77: 8305660461354580232
+      charge_up_azure_48_78: 7766597588290534053
+      charge_up_azure_48_79: 7955721198850856708
+      charge_up_azure_48_8: -3514868056724254565
+      charge_up_azure_48_80: 6686395193957242891
+      charge_up_azure_48_81: -6931467472079685735
+      charge_up_azure_48_82: 278678246612271949
+      charge_up_azure_48_83: 703456385545611078
+      charge_up_azure_48_84: 8539139466516611695
+      charge_up_azure_48_85: 1592581914672079814
+      charge_up_azure_48_86: -7796741603620456294
+      charge_up_azure_48_87: -3502749631759928849
+      charge_up_azure_48_88: -8940916267757458503
+      charge_up_azure_48_89: -4841878681822019888
+      charge_up_azure_48_9: 8205140127343541268
+      charge_up_azure_48_90: -1148686532591463627
+      charge_up_azure_48_91: -3174450247076255292
+      charge_up_azure_48_92: -3033762357672909632
+      charge_up_azure_48_93: -5463227933385290478
+      charge_up_azure_48_94: 6840033997413278594
+      charge_up_azure_48_95: -8471973677481556185
+      charge_up_azure_48_96: 7351790440702563574
+      charge_up_azure_48_97: -2439696366427733997
+      charge_up_azure_48_98: 5718883339208095137
+      charge_up_azure_48_99: -8706912548655730499
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

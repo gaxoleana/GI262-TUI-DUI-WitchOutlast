@@ -1,0 +1,871 @@
+fileFormatVersion: 2
+guid: c7c3dd3f67d696a4ba7ab20b0f148171
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4198660223524844519
+    second: mana_burst_rose_48_0
+  - first:
+      213: -340782886541479067
+    second: mana_burst_rose_48_1
+  - first:
+      213: 4822055531613742310
+    second: mana_burst_rose_48_2
+  - first:
+      213: -5800683755172243765
+    second: mana_burst_rose_48_3
+  - first:
+      213: 7068440444452256182
+    second: mana_burst_rose_48_4
+  - first:
+      213: 8852192263391915051
+    second: mana_burst_rose_48_5
+  - first:
+      213: 7443443997756050806
+    second: mana_burst_rose_48_6
+  - first:
+      213: 2354221489264133842
+    second: mana_burst_rose_48_7
+  - first:
+      213: 6048054502601081559
+    second: mana_burst_rose_48_8
+  - first:
+      213: -3341662263714500108
+    second: mana_burst_rose_48_9
+  - first:
+      213: 1084443171453802469
+    second: mana_burst_rose_48_10
+  - first:
+      213: -4038774160793666092
+    second: mana_burst_rose_48_11
+  - first:
+      213: 4947555968573289456
+    second: mana_burst_rose_48_12
+  - first:
+      213: 7249069965109650307
+    second: mana_burst_rose_48_13
+  - first:
+      213: -3350112395700620757
+    second: mana_burst_rose_48_14
+  - first:
+      213: 7008702189290402007
+    second: mana_burst_rose_48_15
+  - first:
+      213: -7486724525375702644
+    second: mana_burst_rose_48_16
+  - first:
+      213: 1970047129488651373
+    second: mana_burst_rose_48_17
+  - first:
+      213: 4230720109901164107
+    second: mana_burst_rose_48_18
+  - first:
+      213: -6318015804184727111
+    second: mana_burst_rose_48_19
+  - first:
+      213: 7490858546054611832
+    second: mana_burst_rose_48_20
+  - first:
+      213: 6174570793411887880
+    second: mana_burst_rose_48_21
+  - first:
+      213: -3344270118235507476
+    second: mana_burst_rose_48_22
+  - first:
+      213: 3650347476705207389
+    second: mana_burst_rose_48_23
+  - first:
+      213: 4371235941287505165
+    second: mana_burst_rose_48_24
+  - first:
+      213: 4889559858198163438
+    second: mana_burst_rose_48_25
+  - first:
+      213: 43915355514359247
+    second: mana_burst_rose_48_26
+  - first:
+      213: 544583484087684218
+    second: mana_burst_rose_48_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mana_burst_rose_48_0
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 10
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91c4d3ca5cc5bb5c0800000000000000
+      internalID: -4198660223524844519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_1
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 6
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563b92e25cb454bf0800000000000000
+      internalID: -340782886541479067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_2
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 4
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e46b0925f16be240800000000000000
+      internalID: 4822055531613742310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_3
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 30
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc65496abd4df7fa0800000000000000
+      internalID: -5800683755172243765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_4
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 7
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b9b49f4225281260800000000000000
+      internalID: 7068440444452256182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_5
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 39
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2cafee66fd49da70800000000000000
+      internalID: 8852192263391915051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_6
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 20
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d43cff0ec6c4760800000000000000
+      internalID: 7443443997756050806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_7
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 32
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d60e26a8ffdba020800000000000000
+      internalID: 2354221489264133842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_8
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 26
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d24db1b6810fe350800000000000000
+      internalID: 6048054502601081559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_9
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 35
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f138f340e700a1d0800000000000000
+      internalID: -3341662263714500108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_10
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 25
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e71a9d9157bc0f00800000000000000
+      internalID: 1084443171453802469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_11
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 25
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ddfdd19c4463f7c0800000000000000
+      internalID: -4038774160793666092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_12
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f3bc2da0ff39a440800000000000000
+      internalID: 4947555968573289456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_13
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 34
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 383605ed9bed99460800000000000000
+      internalID: 7249069965109650307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_14
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 18
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b22b1a896820281d0800000000000000
+      internalID: -3350112395700620757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_15
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 20
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d03829e189e34160800000000000000
+      internalID: 7008702189290402007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_16
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 15
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89b6c5e5bfc91890800000000000000
+      internalID: -7486724525375702644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_17
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 10
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64f2ff2d63075b10800000000000000
+      internalID: 1970047129488651373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_18
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 5
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ea2ce468986ba30800000000000000
+      internalID: 4230720109901164107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_19
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 11
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1f342b916e158a0800000000000000
+      internalID: -6318015804184727111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_20
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 13
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 873c84cc820e4f760800000000000000
+      internalID: 7490858546054611832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_21
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 12
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80341dd1c6b70b550800000000000000
+      internalID: 6174570793411887880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_22
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 13
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce47e91db04c691d0800000000000000
+      internalID: -3344270118235507476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_23
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 2
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d54e1cf80b3a8a230800000000000000
+      internalID: 3650347476705207389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_24
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 1
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0dacd5cdefb9ac30800000000000000
+      internalID: 4371235941287505165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_25
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 7
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef29e7f8c43bd340800000000000000
+      internalID: 4889559858198163438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_26
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 5
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd4e9d78c40c9000800000000000000
+      internalID: 43915355514359247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_rose_48_27
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 7
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c479f1bcfbe8700800000000000000
+      internalID: 544583484087684218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mana_burst_rose_48_0: -4198660223524844519
+      mana_burst_rose_48_1: -340782886541479067
+      mana_burst_rose_48_10: 1084443171453802469
+      mana_burst_rose_48_11: -4038774160793666092
+      mana_burst_rose_48_12: 4947555968573289456
+      mana_burst_rose_48_13: 7249069965109650307
+      mana_burst_rose_48_14: -3350112395700620757
+      mana_burst_rose_48_15: 7008702189290402007
+      mana_burst_rose_48_16: -7486724525375702644
+      mana_burst_rose_48_17: 1970047129488651373
+      mana_burst_rose_48_18: 4230720109901164107
+      mana_burst_rose_48_19: -6318015804184727111
+      mana_burst_rose_48_2: 4822055531613742310
+      mana_burst_rose_48_20: 7490858546054611832
+      mana_burst_rose_48_21: 6174570793411887880
+      mana_burst_rose_48_22: -3344270118235507476
+      mana_burst_rose_48_23: 3650347476705207389
+      mana_burst_rose_48_24: 4371235941287505165
+      mana_burst_rose_48_25: 4889559858198163438
+      mana_burst_rose_48_26: 43915355514359247
+      mana_burst_rose_48_27: 544583484087684218
+      mana_burst_rose_48_3: -5800683755172243765
+      mana_burst_rose_48_4: 7068440444452256182
+      mana_burst_rose_48_5: 8852192263391915051
+      mana_burst_rose_48_6: 7443443997756050806
+      mana_burst_rose_48_7: 2354221489264133842
+      mana_burst_rose_48_8: 6048054502601081559
+      mana_burst_rose_48_9: -3341662263714500108
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

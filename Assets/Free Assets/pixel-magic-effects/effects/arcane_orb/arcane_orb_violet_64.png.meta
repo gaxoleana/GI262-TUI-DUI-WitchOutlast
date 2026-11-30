@@ -1,0 +1,975 @@
+fileFormatVersion: 2
+guid: 5486c64540bfad341afee08878aa3b9f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1506684249122586041
+    second: arcane_orb_violet_64_0
+  - first:
+      213: 2505100329727989816
+    second: arcane_orb_violet_64_1
+  - first:
+      213: -7381948017390578342
+    second: arcane_orb_violet_64_2
+  - first:
+      213: 3671196842670310554
+    second: arcane_orb_violet_64_3
+  - first:
+      213: 7060493143514333479
+    second: arcane_orb_violet_64_4
+  - first:
+      213: -8293979724531583007
+    second: arcane_orb_violet_64_5
+  - first:
+      213: -552415646770928039
+    second: arcane_orb_violet_64_6
+  - first:
+      213: -8234960050944724000
+    second: arcane_orb_violet_64_7
+  - first:
+      213: 4388763626538093449
+    second: arcane_orb_violet_64_8
+  - first:
+      213: 1057276183071678321
+    second: arcane_orb_violet_64_9
+  - first:
+      213: 6777460929261109822
+    second: arcane_orb_violet_64_10
+  - first:
+      213: -1768128918259383035
+    second: arcane_orb_violet_64_11
+  - first:
+      213: -7785659449228624319
+    second: arcane_orb_violet_64_12
+  - first:
+      213: 8636135517569670365
+    second: arcane_orb_violet_64_13
+  - first:
+      213: 2428407296611792264
+    second: arcane_orb_violet_64_14
+  - first:
+      213: 5435764682590606616
+    second: arcane_orb_violet_64_15
+  - first:
+      213: 3626838109926128254
+    second: arcane_orb_violet_64_16
+  - first:
+      213: -9020164652378753311
+    second: arcane_orb_violet_64_17
+  - first:
+      213: -689828021748691401
+    second: arcane_orb_violet_64_18
+  - first:
+      213: -1560304218979669644
+    second: arcane_orb_violet_64_19
+  - first:
+      213: 9146026921117609937
+    second: arcane_orb_violet_64_20
+  - first:
+      213: -4368882114257192638
+    second: arcane_orb_violet_64_21
+  - first:
+      213: 6321246942286188805
+    second: arcane_orb_violet_64_22
+  - first:
+      213: -4921186653365510324
+    second: arcane_orb_violet_64_23
+  - first:
+      213: 3759180374989136516
+    second: arcane_orb_violet_64_24
+  - first:
+      213: 2437014542123594710
+    second: arcane_orb_violet_64_25
+  - first:
+      213: 7022801257818633649
+    second: arcane_orb_violet_64_26
+  - first:
+      213: 7755629746057564183
+    second: arcane_orb_violet_64_27
+  - first:
+      213: -6149343784158450176
+    second: arcane_orb_violet_64_28
+  - first:
+      213: 8537676287471855222
+    second: arcane_orb_violet_64_29
+  - first:
+      213: -4805558095464311717
+    second: arcane_orb_violet_64_30
+  - first:
+      213: 2223261211537644850
+    second: arcane_orb_violet_64_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 15
+        width: 43
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bdb0a18751d8e410800000000000000
+      internalID: 1506684249122586041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_1
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 16
+        width: 41
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83896203a77e3c220800000000000000
+      internalID: 2505100329727989816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_2
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 44
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a551901b36d0e8990800000000000000
+      internalID: -7381948017390578342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_3
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 42
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9446ebd316b2f230800000000000000
+      internalID: 3671196842670310554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_4
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 16
+        width: 38
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 721c04e1b19ebf160800000000000000
+      internalID: 7060493143514333479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_5
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 45
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7b009426dd5ec80800000000000000
+      internalID: -8293979724531583007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_6
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 40
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956e9d565ec6558f0800000000000000
+      internalID: -552415646770928039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_7
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 13
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e338efd67b87bd80800000000000000
+      internalID: -8234960050944724000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_8
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 37
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b45f2044508ec30800000000000000
+      internalID: 4388763626538093449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_9
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 13
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17fd77936133cae00800000000000000
+      internalID: 1057276183071678321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_10
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 38
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3282bf7ec06e0e50800000000000000
+      internalID: 6777460929261109822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_11
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 13
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505cd06ed185677e0800000000000000
+      internalID: -1768128918259383035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_12
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 14
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e709a2bf7c3f390800000000000000
+      internalID: -7785659449228624319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_13
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 14
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddcdfdc3f77b9d770800000000000000
+      internalID: 8636135517569670365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_14
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 15
+        width: 40
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885338ce19f63b120800000000000000
+      internalID: 2428407296611792264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_15
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 15
+        width: 44
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8155d6ccd27bf6b40800000000000000
+      internalID: 5435764682590606616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_16
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 15
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7afeff8b0e155230800000000000000
+      internalID: 3626838109926128254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_17
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 15
+        width: 40
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e6fd6f1a00f1d280800000000000000
+      internalID: -9020164652378753311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_18
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 24
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e0f8fa11d3d66f0800000000000000
+      internalID: -689828021748691401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_19
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 30
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4796c26649fa85ae0800000000000000
+      internalID: -1560304218979669644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_20
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 32
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dfef5be6073dee70800000000000000
+      internalID: 9146026921117609937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_21
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 20
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 249742a4ddc9e53c0800000000000000
+      internalID: -4368882114257192638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_22
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 33
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5011e744a9499b750800000000000000
+      internalID: 6321246942286188805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_23
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 24
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f51c4ffce64bbb0800000000000000
+      internalID: -4921186653365510324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_24
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 24
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482e8d152aa4b2430800000000000000
+      internalID: 3759180374989136516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_25
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 20
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3fcbf60d302d120800000000000000
+      internalID: 2437014542123594710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_26
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 14
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5327c1980067160800000000000000
+      internalID: 7022801257818633649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_27
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 14
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 710d637b92881ab60800000000000000
+      internalID: 7755629746057564183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_28
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 15
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00eaa7fa86429aaa0800000000000000
+      internalID: -6149343784158450176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_29
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 15
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6762902595beb7670800000000000000
+      internalID: 8537676287471855222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_30
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 18
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b54d8548f5a3f4db0800000000000000
+      internalID: -4805558095464311717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcane_orb_violet_64_31
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 13
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d1b94ea4c9ade10800000000000000
+      internalID: 2223261211537644850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      arcane_orb_violet_64_0: 1506684249122586041
+      arcane_orb_violet_64_1: 2505100329727989816
+      arcane_orb_violet_64_10: 6777460929261109822
+      arcane_orb_violet_64_11: -1768128918259383035
+      arcane_orb_violet_64_12: -7785659449228624319
+      arcane_orb_violet_64_13: 8636135517569670365
+      arcane_orb_violet_64_14: 2428407296611792264
+      arcane_orb_violet_64_15: 5435764682590606616
+      arcane_orb_violet_64_16: 3626838109926128254
+      arcane_orb_violet_64_17: -9020164652378753311
+      arcane_orb_violet_64_18: -689828021748691401
+      arcane_orb_violet_64_19: -1560304218979669644
+      arcane_orb_violet_64_2: -7381948017390578342
+      arcane_orb_violet_64_20: 9146026921117609937
+      arcane_orb_violet_64_21: -4368882114257192638
+      arcane_orb_violet_64_22: 6321246942286188805
+      arcane_orb_violet_64_23: -4921186653365510324
+      arcane_orb_violet_64_24: 3759180374989136516
+      arcane_orb_violet_64_25: 2437014542123594710
+      arcane_orb_violet_64_26: 7022801257818633649
+      arcane_orb_violet_64_27: 7755629746057564183
+      arcane_orb_violet_64_28: -6149343784158450176
+      arcane_orb_violet_64_29: 8537676287471855222
+      arcane_orb_violet_64_3: 3671196842670310554
+      arcane_orb_violet_64_30: -4805558095464311717
+      arcane_orb_violet_64_31: 2223261211537644850
+      arcane_orb_violet_64_4: 7060493143514333479
+      arcane_orb_violet_64_5: -8293979724531583007
+      arcane_orb_violet_64_6: -552415646770928039
+      arcane_orb_violet_64_7: -8234960050944724000
+      arcane_orb_violet_64_8: 4388763626538093449
+      arcane_orb_violet_64_9: 1057276183071678321
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

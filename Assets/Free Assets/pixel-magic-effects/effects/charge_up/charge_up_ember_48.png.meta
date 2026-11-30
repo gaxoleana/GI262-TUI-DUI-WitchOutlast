@@ -1,0 +1,2743 @@
+fileFormatVersion: 2
+guid: cee11dc764701e641ac11880125bf4d1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7534043472443582874
+    second: charge_up_ember_48_0
+  - first:
+      213: 4427922254933464042
+    second: charge_up_ember_48_1
+  - first:
+      213: 4944045172049550933
+    second: charge_up_ember_48_2
+  - first:
+      213: 7669860558408288414
+    second: charge_up_ember_48_3
+  - first:
+      213: -3849755873245904642
+    second: charge_up_ember_48_4
+  - first:
+      213: -3440558427089499440
+    second: charge_up_ember_48_5
+  - first:
+      213: 8054187393342627675
+    second: charge_up_ember_48_6
+  - first:
+      213: -6575111640666361206
+    second: charge_up_ember_48_7
+  - first:
+      213: -666574365474965665
+    second: charge_up_ember_48_8
+  - first:
+      213: 4087753980223316289
+    second: charge_up_ember_48_9
+  - first:
+      213: 2655768218216180299
+    second: charge_up_ember_48_10
+  - first:
+      213: -531305240436633573
+    second: charge_up_ember_48_11
+  - first:
+      213: -8341550291087222858
+    second: charge_up_ember_48_12
+  - first:
+      213: -7952359951880145895
+    second: charge_up_ember_48_13
+  - first:
+      213: 7294322934509024705
+    second: charge_up_ember_48_14
+  - first:
+      213: 7381477207796654660
+    second: charge_up_ember_48_15
+  - first:
+      213: -1659074741012364294
+    second: charge_up_ember_48_16
+  - first:
+      213: 5732398448987710064
+    second: charge_up_ember_48_17
+  - first:
+      213: 1121067239845069099
+    second: charge_up_ember_48_18
+  - first:
+      213: -272938048640281282
+    second: charge_up_ember_48_19
+  - first:
+      213: -6336572384760612162
+    second: charge_up_ember_48_20
+  - first:
+      213: -3343656471964375773
+    second: charge_up_ember_48_21
+  - first:
+      213: -565532527827896142
+    second: charge_up_ember_48_22
+  - first:
+      213: 4039268846601695062
+    second: charge_up_ember_48_23
+  - first:
+      213: 5281829900919248222
+    second: charge_up_ember_48_24
+  - first:
+      213: 1591192175426732385
+    second: charge_up_ember_48_25
+  - first:
+      213: -1376196330566496828
+    second: charge_up_ember_48_26
+  - first:
+      213: 7235776442844466861
+    second: charge_up_ember_48_27
+  - first:
+      213: 8849398445174687331
+    second: charge_up_ember_48_28
+  - first:
+      213: -5699793151190907763
+    second: charge_up_ember_48_29
+  - first:
+      213: 3858144427545048460
+    second: charge_up_ember_48_30
+  - first:
+      213: -1605189963910601243
+    second: charge_up_ember_48_31
+  - first:
+      213: 6857301119008074527
+    second: charge_up_ember_48_32
+  - first:
+      213: -8020689280050384328
+    second: charge_up_ember_48_33
+  - first:
+      213: -6614561877488476531
+    second: charge_up_ember_48_34
+  - first:
+      213: 3488274119091755847
+    second: charge_up_ember_48_35
+  - first:
+      213: -206385974775599036
+    second: charge_up_ember_48_36
+  - first:
+      213: 3281564828677082747
+    second: charge_up_ember_48_37
+  - first:
+      213: -3788015577758342372
+    second: charge_up_ember_48_38
+  - first:
+      213: -1561989449953940043
+    second: charge_up_ember_48_39
+  - first:
+      213: -2655568408365117227
+    second: charge_up_ember_48_40
+  - first:
+      213: 5524078115664606410
+    second: charge_up_ember_48_41
+  - first:
+      213: 8096663094549531847
+    second: charge_up_ember_48_42
+  - first:
+      213: 5597733020122778724
+    second: charge_up_ember_48_43
+  - first:
+      213: 5463315780800218468
+    second: charge_up_ember_48_44
+  - first:
+      213: -4893506256248088385
+    second: charge_up_ember_48_45
+  - first:
+      213: -1275974609585273458
+    second: charge_up_ember_48_46
+  - first:
+      213: 2799506377843649083
+    second: charge_up_ember_48_47
+  - first:
+      213: 4143050002918698506
+    second: charge_up_ember_48_48
+  - first:
+      213: -2185225684630640976
+    second: charge_up_ember_48_49
+  - first:
+      213: -7276207575207251210
+    second: charge_up_ember_48_50
+  - first:
+      213: -1046397389982745377
+    second: charge_up_ember_48_51
+  - first:
+      213: 4647964932318397430
+    second: charge_up_ember_48_52
+  - first:
+      213: -824892668480635036
+    second: charge_up_ember_48_53
+  - first:
+      213: 7473621280900636289
+    second: charge_up_ember_48_54
+  - first:
+      213: 7186948196602808136
+    second: charge_up_ember_48_55
+  - first:
+      213: -217101735283159261
+    second: charge_up_ember_48_56
+  - first:
+      213: -2050835667794831759
+    second: charge_up_ember_48_57
+  - first:
+      213: 8752656470600809294
+    second: charge_up_ember_48_58
+  - first:
+      213: 967164271933176423
+    second: charge_up_ember_48_59
+  - first:
+      213: 5433855164219743600
+    second: charge_up_ember_48_60
+  - first:
+      213: -2536866883619482124
+    second: charge_up_ember_48_61
+  - first:
+      213: 8676993893479145919
+    second: charge_up_ember_48_62
+  - first:
+      213: 2251276480875385590
+    second: charge_up_ember_48_63
+  - first:
+      213: 7045738491727172274
+    second: charge_up_ember_48_64
+  - first:
+      213: 5097506609900450536
+    second: charge_up_ember_48_65
+  - first:
+      213: -8067389390508662518
+    second: charge_up_ember_48_66
+  - first:
+      213: 5472946339459328965
+    second: charge_up_ember_48_67
+  - first:
+      213: 8477614358526211300
+    second: charge_up_ember_48_68
+  - first:
+      213: 628751131972476519
+    second: charge_up_ember_48_69
+  - first:
+      213: -4639214582516926523
+    second: charge_up_ember_48_70
+  - first:
+      213: 3510768009499331226
+    second: charge_up_ember_48_71
+  - first:
+      213: -8784154982485030479
+    second: charge_up_ember_48_72
+  - first:
+      213: 7451656348945344271
+    second: charge_up_ember_48_73
+  - first:
+      213: 373195102203843787
+    second: charge_up_ember_48_74
+  - first:
+      213: -1752233124101683945
+    second: charge_up_ember_48_75
+  - first:
+      213: 3675021252771538884
+    second: charge_up_ember_48_76
+  - first:
+      213: 7768874591079494572
+    second: charge_up_ember_48_77
+  - first:
+      213: 110954577465879345
+    second: charge_up_ember_48_78
+  - first:
+      213: -6537066699080536641
+    second: charge_up_ember_48_79
+  - first:
+      213: 5484306646472980550
+    second: charge_up_ember_48_80
+  - first:
+      213: 4565847876219563071
+    second: charge_up_ember_48_81
+  - first:
+      213: 7027999557401024861
+    second: charge_up_ember_48_82
+  - first:
+      213: -5807263070028649959
+    second: charge_up_ember_48_83
+  - first:
+      213: -7396301124496957063
+    second: charge_up_ember_48_84
+  - first:
+      213: 6941748058520247128
+    second: charge_up_ember_48_85
+  - first:
+      213: 1706777314328770673
+    second: charge_up_ember_48_86
+  - first:
+      213: 6496127396560214809
+    second: charge_up_ember_48_87
+  - first:
+      213: -6739571223623245171
+    second: charge_up_ember_48_88
+  - first:
+      213: 973265089732199278
+    second: charge_up_ember_48_89
+  - first:
+      213: -6241438642392957489
+    second: charge_up_ember_48_90
+  - first:
+      213: -3115422933181738283
+    second: charge_up_ember_48_91
+  - first:
+      213: 455565344239622956
+    second: charge_up_ember_48_92
+  - first:
+      213: 9086997573308465365
+    second: charge_up_ember_48_93
+  - first:
+      213: -1260607374809935314
+    second: charge_up_ember_48_94
+  - first:
+      213: 5222152313688855311
+    second: charge_up_ember_48_95
+  - first:
+      213: -4828136664016282041
+    second: charge_up_ember_48_96
+  - first:
+      213: 826648559437142067
+    second: charge_up_ember_48_97
+  - first:
+      213: -9025430576622322063
+    second: charge_up_ember_48_98
+  - first:
+      213: 8659428258730897705
+    second: charge_up_ember_48_99
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: charge_up_ember_48_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 32
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66656aef063b17790800000000000000
+      internalID: -7534043472443582874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_1
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 33
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae31b5aa4d3237d30800000000000000
+      internalID: 4427922254933464042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_2
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 19
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e9f79a3e6cc9440800000000000000
+      internalID: 4944045172049550933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_3
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 41
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9884bc8a81d07a60800000000000000
+      internalID: 7669860558408288414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_4
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 39
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef0443f1e6be29ac0800000000000000
+      internalID: -3849755873245904642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_5
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 35
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0da8a54e65ea040d0800000000000000
+      internalID: -3440558427089499440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_6
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 37
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5fdd96e2c836cf60800000000000000
+      internalID: 8054187393342627675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_7
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 32
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a82bb8b9cc280c4a0800000000000000
+      internalID: -6575111640666361206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_8
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 33
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f57bb71752adfb6f0800000000000000
+      internalID: -666574365474965665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_9
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 32
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1416660569e9ab830800000000000000
+      internalID: 4087753980223316289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_10
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 42
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a2c84af1f2bd420800000000000000
+      internalID: 2655768218216180299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_11
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 35
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b109874e2bc60a8f0800000000000000
+      internalID: -531305240436633573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_12
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 38
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b790b7a43cdc3c80800000000000000
+      internalID: -8341550291087222858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_13
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 31
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9143426d1ca83a190800000000000000
+      internalID: -7952359951880145895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_14
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 29
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c5356cdf04aa3560800000000000000
+      internalID: 7294322934509024705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_15
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 32
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442ac586966407660800000000000000
+      internalID: 7381477207796654660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_16
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 20
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af3822e2058c9f8e0800000000000000
+      internalID: -1659074741012364294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_17
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 30
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 072a9ee84029d8f40800000000000000
+      internalID: 5732398448987710064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_18
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 16
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b210b4807b4de8f00800000000000000
+      internalID: 1121067239845069099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_19
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 28
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e359b157a44563cf0800000000000000
+      internalID: -272938048640281282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_20
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 29
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba3bc81df8ff08a0800000000000000
+      internalID: -6336572384760612162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_21
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 28
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 325a0a97722f891d0800000000000000
+      internalID: -3343656471964375773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_22
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 30
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b8b3e98923d628f0800000000000000
+      internalID: -565532527827896142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_23
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 33
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65feef17d9d5e0830800000000000000
+      internalID: 4039268846601695062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_24
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 15
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5514508f44dc4940800000000000000
+      internalID: 5281829900919248222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_25
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 34
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16101b16adc051610800000000000000
+      internalID: 1591192175426732385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_26
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 31
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cd436f8ab4c6ece0800000000000000
+      internalID: -1376196330566496828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_27
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 22
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae42e58654aa6460800000000000000
+      internalID: 7235776442844466861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_28
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 16
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3660880fff06fca70800000000000000
+      internalID: 8849398445174687331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_29
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 32
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d84cf0ae35446e0b0800000000000000
+      internalID: -5699793151190907763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_30
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 30
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85b9ff5ae1ea8530800000000000000
+      internalID: 3858144427545048460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_31
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 30
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e526148b3839b9e0800000000000000
+      internalID: -1605189963910601243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_32
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 29
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b6d5449070a2f50800000000000000
+      internalID: 6857301119008074527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_33
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 28
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83230d06899c0b090800000000000000
+      internalID: -8020689280050384328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_34
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 28
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e5573940b5434a0800000000000000
+      internalID: -6614561877488476531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_35
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 30
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b17a364d6d86030800000000000000
+      internalID: 3488274119091755847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_36
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 33
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440b0e6ac05c22df0800000000000000
+      internalID: -206385974775599036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_37
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 18
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7e86b043d57a8d20800000000000000
+      internalID: 3281564828677082747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_38
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 18
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c13611cd6e34e6bc0800000000000000
+      internalID: -3788015577758342372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_39
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 19
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd669cfed2b25ae0800000000000000
+      internalID: -1561989449953940043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_40
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 20
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0d5a63a96852bd0800000000000000
+      internalID: -2655568408365117227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_41
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 18
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac4b2b347c779ac40800000000000000
+      internalID: 5524078115664606410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_42
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 16
+        width: 28
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ccc3a0cf202d5070800000000000000
+      internalID: 8096663094549531847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_43
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 19
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c84e316842fad40800000000000000
+      internalID: 5597733020122778724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_44
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 11
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465026ab1c891db40800000000000000
+      internalID: 5463315780800218468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_45
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 20
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb85e22acf5c61cb0800000000000000
+      internalID: -4893506256248088385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_46
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 14
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e85804d5ad3da4ee0800000000000000
+      internalID: -1275974609585273458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_47
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 20
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3aafcdd738d9d620800000000000000
+      internalID: 2799506377843649083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_48
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 7
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e66aed6021f7930800000000000000
+      internalID: 4143050002918698506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_49
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 21
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6e78151d48ca1e0800000000000000
+      internalID: -2185225684630640976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_50
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 16
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f2f3c7e2c7b50b90800000000000000
+      internalID: -7276207575207251210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_51
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 17
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdcbe2c2e137a71f0800000000000000
+      internalID: -1046397389982745377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_52
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 19
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f38f4fda73e08040800000000000000
+      internalID: 4647964932318397430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_53
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 19
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f336d0d746d84f0800000000000000
+      internalID: -824892668480635036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_54
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 12
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ed1e145f2a7b760800000000000000
+      internalID: 7473621280900636289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_55
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 17
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84705a58e4b2db360800000000000000
+      internalID: 7186948196602808136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_56
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 27
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f835c3f13bcfcf0800000000000000
+      internalID: -217101735283159261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_57
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 20
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 176536073d7f983e0800000000000000
+      internalID: -2050835667794831759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_58
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 2
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b7f2bbfaea77970800000000000000
+      internalID: 8752656470600809294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_59
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 19
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76ab604f7ce0c6d00800000000000000
+      internalID: 967164271933176423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_60
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 9
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d5d386b7ee86b40800000000000000
+      internalID: 5433855164219743600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_61
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 21
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f5986f920d3bccd0800000000000000
+      internalID: -2536866883619482124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_62
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 20
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1ee0339ffda6870800000000000000
+      internalID: 8676993893479145919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_63
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 19
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f2d4c518042e3f10800000000000000
+      internalID: 2251276480875385590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_64
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 11
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b2d1bb04dd77c160800000000000000
+      internalID: 7045738491727172274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_65
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 16
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e27253014bfdb640800000000000000
+      internalID: 5097506609900450536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_66
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 20
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a01e9f99710ea0090800000000000000
+      internalID: -8067389390508662518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_67
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 12
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb6f36e2bfc3fb40800000000000000
+      internalID: 5472946339459328965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_68
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 20
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e4b4beb75986a570800000000000000
+      internalID: 8477614358526211300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_69
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 17
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e1851c2d5c9b800800000000000000
+      internalID: 628751131972476519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_70
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 13
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c73444bae23e9fb0800000000000000
+      internalID: -4639214582516926523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_71
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 21
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a430f57e0c8b030800000000000000
+      internalID: 3510768009499331226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_72
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 19
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b980097599681680800000000000000
+      internalID: -8784154982485030479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_73
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 21
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07eb2308f9996760800000000000000
+      internalID: 7451656348945344271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_74
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 2
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc496cad7fadd2500800000000000000
+      internalID: 373195102203843787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_75
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 12
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7150f32e141dea7e0800000000000000
+      internalID: -1752233124101683945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_76
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 15
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c76579bb5c400330800000000000000
+      internalID: 3675021252771538884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_77
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 5
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3f9d1874690db60800000000000000
+      internalID: 7768874591079494572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_78
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 6
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13bae00b9903a8100800000000000000
+      internalID: 110954577465879345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_79
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 9
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbde448d87ca745a0800000000000000
+      internalID: -6537066699080536641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_80
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 9
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648f55e76db2c1c40800000000000000
+      internalID: 5484306646472980550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_81
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 12
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3ce988d3762d5f30800000000000000
+      internalID: 4565847876219563071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_82
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 7
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d599d7c8c58788160800000000000000
+      internalID: 7027999557401024861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_83
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 1
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91aa2b98105786fa0800000000000000
+      internalID: -5807263070028649959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_84
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 2
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9716986805f0b5990800000000000000
+      internalID: -7396301124496957063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_85
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 5
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b5b5c841b065060800000000000000
+      internalID: 6941748058520247128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_86
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 13
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 178f24bace0bfa710800000000000000
+      internalID: 1706777314328770673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_87
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 5
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b97aff271e62a50800000000000000
+      internalID: 6496127396560214809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_88
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 9
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82ed7d0eab3872a0800000000000000
+      internalID: -6739571223623245171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_89
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 11
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e63c6c9417bb18d00800000000000000
+      internalID: 973265089732199278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_90
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 11
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd75c09f94f169a0800000000000000
+      internalID: -6241438642392957489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_91
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 7
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2d896395bc3c4d0800000000000000
+      internalID: -3115422933181738283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_92
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 7
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b9163544e725600800000000000000
+      internalID: 455565344239622956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_93
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 6
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d043efd5208b1e70800000000000000
+      internalID: 9086997573308465365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_94
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 9
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e225737854c618ee0800000000000000
+      internalID: -1260607374809935314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_95
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 12
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0398647cdfc87840800000000000000
+      internalID: 5222152313688855311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_96
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2
+        width: 25
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e154ed8430ffcb0800000000000000
+      internalID: -4828136664016282041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_97
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 6
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 338d65b2c78d87b00800000000000000
+      internalID: 826648559437142067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_98
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 8
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e3a7795ba3fb280800000000000000
+      internalID: -9025430576622322063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charge_up_ember_48_99
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 2
+        width: 25
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92172a72f187c2870800000000000000
+      internalID: 8659428258730897705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      charge_up_ember_48_0: -7534043472443582874
+      charge_up_ember_48_1: 4427922254933464042
+      charge_up_ember_48_10: 2655768218216180299
+      charge_up_ember_48_11: -531305240436633573
+      charge_up_ember_48_12: -8341550291087222858
+      charge_up_ember_48_13: -7952359951880145895
+      charge_up_ember_48_14: 7294322934509024705
+      charge_up_ember_48_15: 7381477207796654660
+      charge_up_ember_48_16: -1659074741012364294
+      charge_up_ember_48_17: 5732398448987710064
+      charge_up_ember_48_18: 1121067239845069099
+      charge_up_ember_48_19: -272938048640281282
+      charge_up_ember_48_2: 4944045172049550933
+      charge_up_ember_48_20: -6336572384760612162
+      charge_up_ember_48_21: -3343656471964375773
+      charge_up_ember_48_22: -565532527827896142
+      charge_up_ember_48_23: 4039268846601695062
+      charge_up_ember_48_24: 5281829900919248222
+      charge_up_ember_48_25: 1591192175426732385
+      charge_up_ember_48_26: -1376196330566496828
+      charge_up_ember_48_27: 7235776442844466861
+      charge_up_ember_48_28: 8849398445174687331
+      charge_up_ember_48_29: -5699793151190907763
+      charge_up_ember_48_3: 7669860558408288414
+      charge_up_ember_48_30: 3858144427545048460
+      charge_up_ember_48_31: -1605189963910601243
+      charge_up_ember_48_32: 6857301119008074527
+      charge_up_ember_48_33: -8020689280050384328
+      charge_up_ember_48_34: -6614561877488476531
+      charge_up_ember_48_35: 3488274119091755847
+      charge_up_ember_48_36: -206385974775599036
+      charge_up_ember_48_37: 3281564828677082747
+      charge_up_ember_48_38: -3788015577758342372
+      charge_up_ember_48_39: -1561989449953940043
+      charge_up_ember_48_4: -3849755873245904642
+      charge_up_ember_48_40: -2655568408365117227
+      charge_up_ember_48_41: 5524078115664606410
+      charge_up_ember_48_42: 8096663094549531847
+      charge_up_ember_48_43: 5597733020122778724
+      charge_up_ember_48_44: 5463315780800218468
+      charge_up_ember_48_45: -4893506256248088385
+      charge_up_ember_48_46: -1275974609585273458
+      charge_up_ember_48_47: 2799506377843649083
+      charge_up_ember_48_48: 4143050002918698506
+      charge_up_ember_48_49: -2185225684630640976
+      charge_up_ember_48_5: -3440558427089499440
+      charge_up_ember_48_50: -7276207575207251210
+      charge_up_ember_48_51: -1046397389982745377
+      charge_up_ember_48_52: 4647964932318397430
+      charge_up_ember_48_53: -824892668480635036
+      charge_up_ember_48_54: 7473621280900636289
+      charge_up_ember_48_55: 7186948196602808136
+      charge_up_ember_48_56: -217101735283159261
+      charge_up_ember_48_57: -2050835667794831759
+      charge_up_ember_48_58: 8752656470600809294
+      charge_up_ember_48_59: 967164271933176423
+      charge_up_ember_48_6: 8054187393342627675
+      charge_up_ember_48_60: 5433855164219743600
+      charge_up_ember_48_61: -2536866883619482124
+      charge_up_ember_48_62: 8676993893479145919
+      charge_up_ember_48_63: 2251276480875385590
+      charge_up_ember_48_64: 7045738491727172274
+      charge_up_ember_48_65: 5097506609900450536
+      charge_up_ember_48_66: -8067389390508662518
+      charge_up_ember_48_67: 5472946339459328965
+      charge_up_ember_48_68: 8477614358526211300
+      charge_up_ember_48_69: 628751131972476519
+      charge_up_ember_48_7: -6575111640666361206
+      charge_up_ember_48_70: -4639214582516926523
+      charge_up_ember_48_71: 3510768009499331226
+      charge_up_ember_48_72: -8784154982485030479
+      charge_up_ember_48_73: 7451656348945344271
+      charge_up_ember_48_74: 373195102203843787
+      charge_up_ember_48_75: -1752233124101683945
+      charge_up_ember_48_76: 3675021252771538884
+      charge_up_ember_48_77: 7768874591079494572
+      charge_up_ember_48_78: 110954577465879345
+      charge_up_ember_48_79: -6537066699080536641
+      charge_up_ember_48_8: -666574365474965665
+      charge_up_ember_48_80: 5484306646472980550
+      charge_up_ember_48_81: 4565847876219563071
+      charge_up_ember_48_82: 7027999557401024861
+      charge_up_ember_48_83: -5807263070028649959
+      charge_up_ember_48_84: -7396301124496957063
+      charge_up_ember_48_85: 6941748058520247128
+      charge_up_ember_48_86: 1706777314328770673
+      charge_up_ember_48_87: 6496127396560214809
+      charge_up_ember_48_88: -6739571223623245171
+      charge_up_ember_48_89: 973265089732199278
+      charge_up_ember_48_9: 4087753980223316289
+      charge_up_ember_48_90: -6241438642392957489
+      charge_up_ember_48_91: -3115422933181738283
+      charge_up_ember_48_92: 455565344239622956
+      charge_up_ember_48_93: 9086997573308465365
+      charge_up_ember_48_94: -1260607374809935314
+      charge_up_ember_48_95: 5222152313688855311
+      charge_up_ember_48_96: -4828136664016282041
+      charge_up_ember_48_97: 826648559437142067
+      charge_up_ember_48_98: -9025430576622322063
+      charge_up_ember_48_99: 8659428258730897705
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

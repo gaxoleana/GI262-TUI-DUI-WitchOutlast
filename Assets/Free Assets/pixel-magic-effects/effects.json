@@ -1,0 +1,472 @@
+{
+ "pack": "Pixel Magic Effects",
+ "effects": [
+  {
+   "name": "fire_bolt",
+   "title": "Fire bolt",
+   "play": "loop",
+   "frames": 8,
+   "fps": 12,
+   "sizes": [
+    32,
+    48,
+    64
+   ],
+   "variants": [
+    "fire",
+    "azure",
+    "venom"
+   ],
+   "pivot": "center",
+   "facing": "right",
+   "description": "flame projectile, loops in place",
+   "folder": "effects/fire_bolt"
+  },
+  {
+   "name": "frost_shard",
+   "title": "Frost shard",
+   "play": "loop",
+   "frames": 8,
+   "fps": 12,
+   "sizes": [
+    32,
+    48,
+    64
+   ],
+   "variants": [
+    "frost",
+    "teal",
+    "rose"
+   ],
+   "pivot": "center",
+   "facing": "right",
+   "description": "ice spear projectile with a running glint",
+   "folder": "effects/frost_shard"
+  },
+  {
+   "name": "lightning_arc",
+   "title": "Lightning arc",
+   "play": "loop",
+   "frames": 8,
+   "fps": 16,
+   "sizes": [
+    32,
+    48,
+    64
+   ],
+   "variants": [
+    "volt",
+    "azure",
+    "violet"
+   ],
+   "pivot": "center",
+   "facing": "right",
+   "description": "arc between two points, re-strikes every frame",
+   "folder": "effects/lightning_arc"
+  },
+  {
+   "name": "magic_trail",
+   "title": "Magic trail",
+   "play": "loop",
+   "frames": 8,
+   "fps": 12,
+   "sizes": [
+    32,
+    48,
+    64
+   ],
+   "variants": [
+    "violet",
+    "azure",
+    "gold",
+    "fire"
+   ],
+   "pivot": "center",
+   "facing": "right",
+   "description": "sparkle trail to put behind any projectile",
+   "folder": "effects/magic_trail"
+  },
+  {
+   "name": "arcane_orb",
+   "title": "Arcane orb",
+   "play": "loop",
+   "frames": 12,
+   "fps": 12,
+   "sizes": [
+    32,
+    48,
+    64
+   ],
+   "variants": [
+    "violet",
+    "teal",
+    "rose"
+   ],
+   "pivot": "center",
+   "facing": null,
+   "description": "swirling orb with orbiting motes, works as a projectile or a pickup",
+   "folder": "effects/arcane_orb"
+  },
+  {
+   "name": "charge_up",
+   "title": "Charge up",
+   "play": "loop",
+   "frames": 12,
+   "fps": 12,
+   "sizes": [
+    32,
+    48,
+    64
+   ],
+   "variants": [
+    "azure",
+    "gold",
+    "ember"
+   ],
+   "pivot": "center",
+   "facing": null,
+   "description": "energy gathering into a point, loop it while a spell charges",
+   "folder": "effects/charge_up"
+  },
+  {
+   "name": "shield_bubble",
+   "title": "Shield bubble",
+   "play": "loop",
+   "frames": 12,
+   "fps": 12,
+   "sizes": [
+    32,
+    48,
+    64
+   ],
+   "variants": [
+    "azure",
+    "gold",
+    "jade"
+   ],
+   "pivot": "center",
+   "facing": null,
+   "description": "barrier bubble with a moving sheen, sized to wrap a character",
+   "folder": "effects/shield_bubble"
+  },
+  {
+   "name": "buff_aura",
+   "title": "Buff aura",
+   "play": "loop",
+   "frames": 12,
+   "fps": 12,
+   "sizes": [
+    32,
+    48,
+    64
+   ],
+   "variants": [
+    "ember",
+    "gold",
+    "azure"
+   ],
+   "pivot": "bottom",
+   "facing": null,
+   "description": "power-up aura at a character's feet",
+   "folder": "effects/buff_aura"
+  },
+  {
+   "name": "debuff",
+   "title": "Debuff",
+   "play": "loop",
+   "frames": 12,
+   "fps": 12,
+   "sizes": [
+    32,
+    48,
+    64
+   ],
+   "variants": [
+    "shadow",
+    "venom",
+    "ash"
+   ],
+   "pivot": "bottom",
+   "facing": null,
+   "description": "curse knot above the head, sinking marks",
+   "folder": "effects/debuff"
+  },
+  {
+   "name": "poison_cloud",
+   "title": "Poison cloud",
+   "play": "loop",
+   "frames": 16,
+   "fps": 10,
+   "sizes": [
+    32,
+    48,
+    64
+   ],
+   "variants": [
+    "venom",
+    "violet",
+    "ash"
+   ],
+   "pivot": "center",
+   "facing": null,
+   "description": "lingering cloud with rising bubbles",
+   "folder": "effects/poison_cloud"
+  },
+  {
+   "name": "summon_circle",
+   "title": "Summon circle",
+   "play": "loop",
+   "frames": 16,
+   "fps": 12,
+   "sizes": [
+    32,
+    48,
+    64
+   ],
+   "variants": [
+    "violet",
+    "gold",
+    "ember"
+   ],
+   "pivot": "center",
+   "facing": null,
+   "description": "ground circle in perspective, turning marks and rising motes",
+   "folder": "effects/summon_circle"
+  },
+  {
+   "name": "fire_impact",
+   "title": "Fire impact",
+   "play": "once",
+   "frames": 10,
+   "fps": 14,
+   "sizes": [
+    32,
+    48,
+    64
+   ],
+   "variants": [
+    "fire",
+    "azure",
+    "venom"
+   ],
+   "pivot": "center",
+   "facing": null,
+   "description": "flame burst for a fire bolt hit",
+   "folder": "effects/fire_impact"
+  },
+  {
+   "name": "frost_impact",
+   "title": "Frost impact",
+   "play": "once",
+   "frames": 10,
+   "fps": 14,
+   "sizes": [
+    32,
+    48,
+    64
+   ],
+   "variants": [
+    "frost",
+    "teal",
+    "violet"
+   ],
+   "pivot": "center",
+   "facing": null,
+   "description": "shatter with flying shards",
+   "folder": "effects/frost_impact"
+  },
+  {
+   "name": "elemental_hit",
+   "title": "Elemental hit",
+   "play": "once",
+   "frames": 8,
+   "fps": 16,
+   "sizes": [
+    32,
+    48,
+    64
+   ],
+   "variants": [
+    "fire",
+    "frost",
+    "shock",
+    "arcane",
+    "poison",
+    "holy",
+    "shadow"
+   ],
+   "pivot": "center",
+   "facing": null,
+   "description": "small fast hit spark in seven element colours",
+   "folder": "effects/elemental_hit"
+  },
+  {
+   "name": "mana_burst",
+   "title": "Mana burst",
+   "play": "once",
+   "frames": 10,
+   "fps": 14,
+   "sizes": [
+    32,
+    48,
+    64
+   ],
+   "variants": [
+    "azure",
+    "violet",
+    "rose"
+   ],
+   "pivot": "center",
+   "facing": null,
+   "description": "spark gathers, flashes and throws out two rings",
+   "folder": "effects/mana_burst"
+  },
+  {
+   "name": "lightning_strike",
+   "title": "Lightning strike",
+   "play": "once",
+   "frames": 10,
+   "fps": 14,
+   "sizes": [
+    32,
+    48,
+    64
+   ],
+   "variants": [
+    "volt",
+    "azure",
+    "violet"
+   ],
+   "pivot": "bottom",
+   "facing": null,
+   "description": "bolt from above to a ground point",
+   "folder": "effects/lightning_strike"
+  },
+  {
+   "name": "heal_sparkle",
+   "title": "Heal",
+   "play": "once",
+   "frames": 12,
+   "fps": 12,
+   "sizes": [
+    32,
+    48,
+    64
+   ],
+   "variants": [
+    "jade",
+    "gold",
+    "azure"
+   ],
+   "pivot": "bottom",
+   "facing": null,
+   "description": "ring, rising crosses and twinkles",
+   "folder": "effects/heal_sparkle"
+  },
+  {
+   "name": "teleport",
+   "title": "Teleport",
+   "play": "once",
+   "frames": 14,
+   "fps": 14,
+   "sizes": [
+    32,
+    48,
+    64
+   ],
+   "variants": [
+    "azure",
+    "violet",
+    "gold"
+   ],
+   "pivot": "bottom",
+   "facing": null,
+   "description": "gathering motes, a column of light, sparkles",
+   "folder": "effects/teleport"
+  },
+  {
+   "name": "holy_beam",
+   "title": "Light beam",
+   "play": "once",
+   "frames": 14,
+   "fps": 14,
+   "sizes": [
+    32,
+    48,
+    64
+   ],
+   "variants": [
+    "gold",
+    "azure",
+    "rose"
+   ],
+   "pivot": "bottom",
+   "facing": null,
+   "description": "beam from above with a ground ring",
+   "folder": "effects/holy_beam"
+  },
+  {
+   "name": "shadow_tendril",
+   "title": "Shadow tendrils",
+   "play": "once",
+   "frames": 12,
+   "fps": 12,
+   "sizes": [
+    32,
+    48,
+    64
+   ],
+   "variants": [
+    "shadow",
+    "ember",
+    "venom"
+   ],
+   "pivot": "bottom",
+   "facing": null,
+   "description": "tendrils rise from a pool, sway and sink",
+   "folder": "effects/shadow_tendril"
+  },
+  {
+   "name": "wind_slash",
+   "title": "Wind slash",
+   "play": "once",
+   "frames": 8,
+   "fps": 16,
+   "sizes": [
+    32,
+    48,
+    64
+   ],
+   "variants": [
+    "gale",
+    "ash",
+    "ember"
+   ],
+   "pivot": "center",
+   "facing": "right",
+   "description": "crescent cut that frays into streaks",
+   "folder": "effects/wind_slash"
+  },
+  {
+   "name": "earth_spike",
+   "title": "Earth spikes",
+   "play": "once",
+   "frames": 12,
+   "fps": 14,
+   "sizes": [
+    32,
+    48,
+    64
+   ],
+   "variants": [
+    "earth",
+    "stone",
+    "crystal"
+   ],
+   "pivot": "bottom",
+   "facing": null,
+   "description": "rock spikes burst from the ground and crumble",
+   "folder": "effects/earth_spike"
+  }
+ ]
+}

@@ -1,0 +1,871 @@
+fileFormatVersion: 2
+guid: 29d764d4234e37b4497156b53f41b67e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4516462351803514831
+    second: heal_sparkle_gold_48_0
+  - first:
+      213: 6164456684808229815
+    second: heal_sparkle_gold_48_1
+  - first:
+      213: 5759313736384662775
+    second: heal_sparkle_gold_48_2
+  - first:
+      213: -6517150788224435783
+    second: heal_sparkle_gold_48_3
+  - first:
+      213: -5693281049722418975
+    second: heal_sparkle_gold_48_4
+  - first:
+      213: -1462626474856977720
+    second: heal_sparkle_gold_48_5
+  - first:
+      213: 1274030967947730645
+    second: heal_sparkle_gold_48_6
+  - first:
+      213: 6595888966696954298
+    second: heal_sparkle_gold_48_7
+  - first:
+      213: 4192475514639108031
+    second: heal_sparkle_gold_48_8
+  - first:
+      213: 4459294719901143898
+    second: heal_sparkle_gold_48_9
+  - first:
+      213: -6291672544308910054
+    second: heal_sparkle_gold_48_10
+  - first:
+      213: -1412166589013555443
+    second: heal_sparkle_gold_48_11
+  - first:
+      213: -2138327647328829377
+    second: heal_sparkle_gold_48_12
+  - first:
+      213: 8394434848438292414
+    second: heal_sparkle_gold_48_13
+  - first:
+      213: -9189612571738213159
+    second: heal_sparkle_gold_48_14
+  - first:
+      213: -6375670065586491939
+    second: heal_sparkle_gold_48_15
+  - first:
+      213: 4381581985732496309
+    second: heal_sparkle_gold_48_16
+  - first:
+      213: 4692461650031916461
+    second: heal_sparkle_gold_48_17
+  - first:
+      213: 3401737621336159224
+    second: heal_sparkle_gold_48_18
+  - first:
+      213: 8318819132087572158
+    second: heal_sparkle_gold_48_19
+  - first:
+      213: -4503628945670926613
+    second: heal_sparkle_gold_48_20
+  - first:
+      213: -701068909072191994
+    second: heal_sparkle_gold_48_21
+  - first:
+      213: 3056165702186656643
+    second: heal_sparkle_gold_48_22
+  - first:
+      213: -2754417159056424411
+    second: heal_sparkle_gold_48_23
+  - first:
+      213: -5658530083499208728
+    second: heal_sparkle_gold_48_24
+  - first:
+      213: -2691156172988283238
+    second: heal_sparkle_gold_48_25
+  - first:
+      213: -7840148123865462323
+    second: heal_sparkle_gold_48_26
+  - first:
+      213: -4964134265918820050
+    second: heal_sparkle_gold_48_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_0
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 33
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13083579b6d4251c0800000000000000
+      internalID: -4516462351803514831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_1
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 28
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b3d643b1bc8c8550800000000000000
+      internalID: 6164456684808229815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_2
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 20
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc4c3f34513def40800000000000000
+      internalID: 5759313736384662775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_3
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 26
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9b93033ed6e85a0800000000000000
+      internalID: -6517150788224435783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_4
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 27
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e805d0bc076df0b0800000000000000
+      internalID: -5693281049722418975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_5
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 26
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ca611f68f4b3bbe0800000000000000
+      internalID: -1462626474856977720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_6
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 0
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de1f5d4a644ea110800000000000000
+      internalID: 1274030967947730645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_7
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 29
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab9e3e5911e498b50800000000000000
+      internalID: 6595888966696954298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_8
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 22
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb74693944aae2a30800000000000000
+      internalID: 4192475514639108031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_9
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 29
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a539b70ebe892ed30800000000000000
+      internalID: 4459294719901143898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_10
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 1
+        width: 107
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18a369d72d7fa8a0800000000000000
+      internalID: -6291672544308910054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_11
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 28
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d070c2228f9f66ce0800000000000000
+      internalID: -1412166589013555443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_12
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 0
+        width: 73
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30819785522352e0800000000000000
+      internalID: -2138327647328829377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_13
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 0
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf035fd4060f7470800000000000000
+      internalID: 8394434848438292414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_14
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 16
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4741efd00f77080800000000000000
+      internalID: -9189612571738213159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_15
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 0
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd20a7ead11587a0800000000000000
+      internalID: -6375670065586491939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_16
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bb06d5f9918ecc30800000000000000
+      internalID: 4381581985732496309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_17
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 23
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da5bb4c4209fe1140800000000000000
+      internalID: 4692461650031916461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_18
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 7
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f3f2dae756653f20800000000000000
+      internalID: 3401737621336159224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_19
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 0
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb69dc6fce1627370800000000000000
+      internalID: 8318819132087572158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_20
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 0
+        width: 36
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee0e1dc555ef71c0800000000000000
+      internalID: -4503628945670926613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_21
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 0
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e6ea7aa8d4546f0800000000000000
+      internalID: -701068909072191994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_22
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 0
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 383619d838ea96a20800000000000000
+      internalID: 3056165702186656643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_23
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 0
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5228337ff2856c9d0800000000000000
+      internalID: -2754417159056424411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_24
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 15
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ef0b268edcd871b0800000000000000
+      internalID: -5658530083499208728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_25
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 0
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a960fe118b717aad0800000000000000
+      internalID: -2691156172988283238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_26
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 0
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9cd8af1d2323390800000000000000
+      internalID: -7840148123865462323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_gold_48_27
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 0
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e21709eaf2adb1bb0800000000000000
+      internalID: -4964134265918820050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      heal_sparkle_gold_48_0: -4516462351803514831
+      heal_sparkle_gold_48_1: 6164456684808229815
+      heal_sparkle_gold_48_10: -6291672544308910054
+      heal_sparkle_gold_48_11: -1412166589013555443
+      heal_sparkle_gold_48_12: -2138327647328829377
+      heal_sparkle_gold_48_13: 8394434848438292414
+      heal_sparkle_gold_48_14: -9189612571738213159
+      heal_sparkle_gold_48_15: -6375670065586491939
+      heal_sparkle_gold_48_16: 4381581985732496309
+      heal_sparkle_gold_48_17: 4692461650031916461
+      heal_sparkle_gold_48_18: 3401737621336159224
+      heal_sparkle_gold_48_19: 8318819132087572158
+      heal_sparkle_gold_48_2: 5759313736384662775
+      heal_sparkle_gold_48_20: -4503628945670926613
+      heal_sparkle_gold_48_21: -701068909072191994
+      heal_sparkle_gold_48_22: 3056165702186656643
+      heal_sparkle_gold_48_23: -2754417159056424411
+      heal_sparkle_gold_48_24: -5658530083499208728
+      heal_sparkle_gold_48_25: -2691156172988283238
+      heal_sparkle_gold_48_26: -7840148123865462323
+      heal_sparkle_gold_48_27: -4964134265918820050
+      heal_sparkle_gold_48_3: -6517150788224435783
+      heal_sparkle_gold_48_4: -5693281049722418975
+      heal_sparkle_gold_48_5: -1462626474856977720
+      heal_sparkle_gold_48_6: 1274030967947730645
+      heal_sparkle_gold_48_7: 6595888966696954298
+      heal_sparkle_gold_48_8: 4192475514639108031
+      heal_sparkle_gold_48_9: 4459294719901143898
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

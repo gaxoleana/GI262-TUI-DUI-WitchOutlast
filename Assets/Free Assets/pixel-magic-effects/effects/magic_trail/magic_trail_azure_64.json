@@ -1,0 +1,93 @@
+{
+ "name": "magic_trail",
+ "effect": "magic_trail",
+ "title": "Magic trail",
+ "variant": "azure",
+ "size": 64,
+ "image": "magic_trail_azure_64.png",
+ "image_size": [
+  512,
+  64
+ ],
+ "frame_width": 64,
+ "frame_height": 64,
+ "frames": 8,
+ "columns": 8,
+ "rows": 1,
+ "fps": 12,
+ "frame_duration_ms": 83,
+ "loop": true,
+ "play": "loop",
+ "pivot": [
+  32,
+  32
+ ],
+ "pivot_note": "centre of the effect",
+ "palette": [
+  "#1a2260",
+  "#2854b6",
+  "#4298e8",
+  "#92d8ff",
+  "#eefcff"
+ ],
+ "frame_rects": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "duration_ms": 83
+  },
+  {
+   "x": 64,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "duration_ms": 83
+  },
+  {
+   "x": 128,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "duration_ms": 83
+  },
+  {
+   "x": 192,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "duration_ms": 83
+  },
+  {
+   "x": 256,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "duration_ms": 83
+  },
+  {
+   "x": 320,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "duration_ms": 83
+  },
+  {
+   "x": 384,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "duration_ms": 83
+  },
+  {
+   "x": 448,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "duration_ms": 83
+  }
+ ],
+ "facing": "right",
+ "facing_note": "drawn travelling right; flip or rotate the sprite for other directions"
+}

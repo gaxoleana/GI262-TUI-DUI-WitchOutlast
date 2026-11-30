@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: a149c6ee12769c04c89195beae5af0b2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2233564584893560763
+    second: summon_circle_violet_64_0
+  - first:
+      213: 2093987302747081006
+    second: summon_circle_violet_64_1
+  - first:
+      213: 6127210907366495776
+    second: summon_circle_violet_64_2
+  - first:
+      213: 5418258883580195580
+    second: summon_circle_violet_64_3
+  - first:
+      213: -2395562950062708238
+    second: summon_circle_violet_64_4
+  - first:
+      213: 6083630286212466562
+    second: summon_circle_violet_64_5
+  - first:
+      213: 3937061745356253544
+    second: summon_circle_violet_64_6
+  - first:
+      213: -1698867313899895315
+    second: summon_circle_violet_64_7
+  - first:
+      213: 7560463821936679711
+    second: summon_circle_violet_64_8
+  - first:
+      213: 1872750474959506083
+    second: summon_circle_violet_64_9
+  - first:
+      213: 2736809417864745270
+    second: summon_circle_violet_64_10
+  - first:
+      213: -2535448945797379220
+    second: summon_circle_violet_64_11
+  - first:
+      213: 8625750547700715632
+    second: summon_circle_violet_64_12
+  - first:
+      213: 3727064585168447315
+    second: summon_circle_violet_64_13
+  - first:
+      213: 9041711755591075780
+    second: summon_circle_violet_64_14
+  - first:
+      213: -5813454573725473928
+    second: summon_circle_violet_64_15
+  - first:
+      213: -7406473382092714610
+    second: summon_circle_violet_64_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: summon_circle_violet_64_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 10
+        width: 60
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb73971f7273ffe10800000000000000
+      internalID: 2233564584893560763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_violet_64_1
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 10
+        width: 60
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e290b608b565f0d10800000000000000
+      internalID: 2093987302747081006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_violet_64_2
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 10
+        width: 60
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0269a7d5bd9380550800000000000000
+      internalID: 6127210907366495776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_violet_64_3
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 10
+        width: 60
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf2f6e85fb5813b40800000000000000
+      internalID: 5418258883580195580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_violet_64_4
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 10
+        width: 60
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9ec6c603041ced0800000000000000
+      internalID: -2395562950062708238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_violet_64_5
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 10
+        width: 60
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 287808a43856d6450800000000000000
+      internalID: 6083630286212466562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_violet_64_6
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 10
+        width: 60
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8692db64cc043a630800000000000000
+      internalID: 3937061745356253544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_violet_64_7
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 10
+        width: 68
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de58972dd296c68e0800000000000000
+      internalID: -1698867313899895315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_violet_64_8
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 10
+        width: 60
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b5abbf9c92ce860800000000000000
+      internalID: 7560463821936679711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_violet_64_9
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 10
+        width: 60
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aac7ec72a85df910800000000000000
+      internalID: 1872750474959506083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_violet_64_10
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 10
+        width: 60
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63195c15aa91bf520800000000000000
+      internalID: 2736809417864745270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_violet_64_11
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 10
+        width: 60
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6bcb9ffd9640dcd0800000000000000
+      internalID: -2535448945797379220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_violet_64_12
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 10
+        width: 60
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07015d40c62d4b770800000000000000
+      internalID: 8625750547700715632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_violet_64_13
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 11
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35767ed4e7139b330800000000000000
+      internalID: 3727064585168447315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_violet_64_14
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 10
+        width: 55
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7ca79cfec9a7d70800000000000000
+      internalID: 9041711755591075780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_violet_64_15
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 10
+        width: 60
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 873293fbdd5725fa0800000000000000
+      internalID: -5813454573725473928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_violet_64_16
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 10
+        width: 60
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8d4afd33bbe63990800000000000000
+      internalID: -7406473382092714610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      summon_circle_violet_64_0: 2233564584893560763
+      summon_circle_violet_64_1: 2093987302747081006
+      summon_circle_violet_64_10: 2736809417864745270
+      summon_circle_violet_64_11: -2535448945797379220
+      summon_circle_violet_64_12: 8625750547700715632
+      summon_circle_violet_64_13: 3727064585168447315
+      summon_circle_violet_64_14: 9041711755591075780
+      summon_circle_violet_64_15: -5813454573725473928
+      summon_circle_violet_64_16: -7406473382092714610
+      summon_circle_violet_64_2: 6127210907366495776
+      summon_circle_violet_64_3: 5418258883580195580
+      summon_circle_violet_64_4: -2395562950062708238
+      summon_circle_violet_64_5: 6083630286212466562
+      summon_circle_violet_64_6: 3937061745356253544
+      summon_circle_violet_64_7: -1698867313899895315
+      summon_circle_violet_64_8: 7560463821936679711
+      summon_circle_violet_64_9: 1872750474959506083
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

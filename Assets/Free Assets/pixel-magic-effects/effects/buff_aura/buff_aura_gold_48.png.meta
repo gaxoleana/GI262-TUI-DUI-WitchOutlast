@@ -1,0 +1,1079 @@
+fileFormatVersion: 2
+guid: 5c6fc9924d5ee2e49a378eb85346ff55
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8559595074160868117
+    second: buff_aura_gold_48_0
+  - first:
+      213: 3965877009627133043
+    second: buff_aura_gold_48_1
+  - first:
+      213: 4565679163145480680
+    second: buff_aura_gold_48_2
+  - first:
+      213: -5115530220090895159
+    second: buff_aura_gold_48_3
+  - first:
+      213: 3694048334493423882
+    second: buff_aura_gold_48_4
+  - first:
+      213: -5361023135086533872
+    second: buff_aura_gold_48_5
+  - first:
+      213: -311611084536033006
+    second: buff_aura_gold_48_6
+  - first:
+      213: 6774082001136993498
+    second: buff_aura_gold_48_7
+  - first:
+      213: 5150956147077372720
+    second: buff_aura_gold_48_8
+  - first:
+      213: -7522094545054598051
+    second: buff_aura_gold_48_9
+  - first:
+      213: -2012204645913907280
+    second: buff_aura_gold_48_10
+  - first:
+      213: -4645290609801687010
+    second: buff_aura_gold_48_11
+  - first:
+      213: 3510289773155477609
+    second: buff_aura_gold_48_12
+  - first:
+      213: 8420711237468489361
+    second: buff_aura_gold_48_13
+  - first:
+      213: 3787671201688453047
+    second: buff_aura_gold_48_14
+  - first:
+      213: 5669113669756558783
+    second: buff_aura_gold_48_15
+  - first:
+      213: 3444241556098317489
+    second: buff_aura_gold_48_16
+  - first:
+      213: 9180856259417804155
+    second: buff_aura_gold_48_17
+  - first:
+      213: -4101343592057120880
+    second: buff_aura_gold_48_18
+  - first:
+      213: 2578238359728001417
+    second: buff_aura_gold_48_19
+  - first:
+      213: 2259191545945204804
+    second: buff_aura_gold_48_20
+  - first:
+      213: -8858770520847289690
+    second: buff_aura_gold_48_21
+  - first:
+      213: 8327112499866158954
+    second: buff_aura_gold_48_22
+  - first:
+      213: 5139157808064746355
+    second: buff_aura_gold_48_23
+  - first:
+      213: 374852398555984090
+    second: buff_aura_gold_48_24
+  - first:
+      213: -1990888288423004117
+    second: buff_aura_gold_48_25
+  - first:
+      213: 8390736886711602876
+    second: buff_aura_gold_48_26
+  - first:
+      213: -9032455248250982779
+    second: buff_aura_gold_48_27
+  - first:
+      213: -8236988090756974755
+    second: buff_aura_gold_48_28
+  - first:
+      213: -525512885589492481
+    second: buff_aura_gold_48_29
+  - first:
+      213: -642796753488452089
+    second: buff_aura_gold_48_30
+  - first:
+      213: -8564431043542174660
+    second: buff_aura_gold_48_31
+  - first:
+      213: -5006503415674958368
+    second: buff_aura_gold_48_32
+  - first:
+      213: -174167582319489182
+    second: buff_aura_gold_48_33
+  - first:
+      213: -855736539784987776
+    second: buff_aura_gold_48_34
+  - first:
+      213: 7979105826141379603
+    second: buff_aura_gold_48_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: buff_aura_gold_48_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 14
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51bba888e5ac9c670800000000000000
+      internalID: 8559595074160868117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_1
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 19
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374b6bdc020a90730800000000000000
+      internalID: 3965877009627133043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_2
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 0
+        width: 14
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e960b5420d8c5f30800000000000000
+      internalID: 4565679163145480680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_3
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 16
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c4d4b93e5cf109b0800000000000000
+      internalID: -5115530220090895159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_4
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 12
+        width: 10
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a099a986365e34330800000000000000
+      internalID: 3694048334493423882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_5
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 0
+        width: 22
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0132480dcd1d995b0800000000000000
+      internalID: -5361023135086533872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_6
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 0
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 211d72e9e5fecabf0800000000000000
+      internalID: -311611084536033006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_7
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 0
+        width: 38
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4432d70bf520e50800000000000000
+      internalID: 6774082001136993498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_8
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 8
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03b5928235fdb7740800000000000000
+      internalID: 5150956147077372720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_9
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 13
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5cfd137dd62c9790800000000000000
+      internalID: -7522094545054598051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_10
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 13
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bf29e029863314e0800000000000000
+      internalID: -2012204645913907280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_11
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 0
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10105c5dcc988fb0800000000000000
+      internalID: -4645290609801687010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_12
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 13
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9686e9b43fd07b030800000000000000
+      internalID: 3510289773155477609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_13
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 0
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196037171406cd470800000000000000
+      internalID: 8420711237468489361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_14
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 16
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bffd96d3e2809430800000000000000
+      internalID: 3787671201688453047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_15
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 0
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd962da8dcbcae40800000000000000
+      internalID: 5669113669756558783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_16
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 19
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bcf0e762776ccf20800000000000000
+      internalID: 3444241556098317489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_17
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 0
+        width: 14
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d058c2024f86f70800000000000000
+      internalID: 9180856259417804155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_18
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 22
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0975c9d9bb91517c0800000000000000
+      internalID: -4101343592057120880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_19
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 0
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9819fd9c02eb7c320800000000000000
+      internalID: 2578238359728001417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_20
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 0
+        width: 38
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44821a7cdb24a5f10800000000000000
+      internalID: 2259191545945204804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_21
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 0
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2f136a5235f0580800000000000000
+      internalID: -8858770520847289690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_22
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 0
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a67cc3f13b8df8370800000000000000
+      internalID: 8327112499866158954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_23
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 7
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 373df5a4cc4f15740800000000000000
+      internalID: 5139157808064746355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_24
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 8
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0f12b354eb33500800000000000000
+      internalID: 374852398555984090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_25
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 0
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b28bf0d56a1fe54e0800000000000000
+      internalID: -1990888288423004117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_26
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 0
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe46301eb2e17470800000000000000
+      internalID: 8390736886711602876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_27
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 0
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58e2366cec546a280800000000000000
+      internalID: -9032455248250982779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_28
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 4
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d57be4f09f650bd80800000000000000
+      internalID: -8236988090756974755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_29
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 0
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc3c8990d005b8f0800000000000000
+      internalID: -525512885589492481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_30
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 0
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 706eb8522c35417f0800000000000000
+      internalID: -642796753488452089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_31
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 7
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34375a9757052980800000000000000
+      internalID: -8564431043542174660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_32
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 0
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed0ae54ba3558ab0800000000000000
+      internalID: -5006503415674958368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_33
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 0
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f4574b18b359df0800000000000000
+      internalID: -174167582319489182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_34
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 0
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b3bc4a620df14f0800000000000000
+      internalID: -855736539784987776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buff_aura_gold_48_35
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 0
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31c1868497a7bbe60800000000000000
+      internalID: 7979105826141379603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      buff_aura_gold_48_0: 8559595074160868117
+      buff_aura_gold_48_1: 3965877009627133043
+      buff_aura_gold_48_10: -2012204645913907280
+      buff_aura_gold_48_11: -4645290609801687010
+      buff_aura_gold_48_12: 3510289773155477609
+      buff_aura_gold_48_13: 8420711237468489361
+      buff_aura_gold_48_14: 3787671201688453047
+      buff_aura_gold_48_15: 5669113669756558783
+      buff_aura_gold_48_16: 3444241556098317489
+      buff_aura_gold_48_17: 9180856259417804155
+      buff_aura_gold_48_18: -4101343592057120880
+      buff_aura_gold_48_19: 2578238359728001417
+      buff_aura_gold_48_2: 4565679163145480680
+      buff_aura_gold_48_20: 2259191545945204804
+      buff_aura_gold_48_21: -8858770520847289690
+      buff_aura_gold_48_22: 8327112499866158954
+      buff_aura_gold_48_23: 5139157808064746355
+      buff_aura_gold_48_24: 374852398555984090
+      buff_aura_gold_48_25: -1990888288423004117
+      buff_aura_gold_48_26: 8390736886711602876
+      buff_aura_gold_48_27: -9032455248250982779
+      buff_aura_gold_48_28: -8236988090756974755
+      buff_aura_gold_48_29: -525512885589492481
+      buff_aura_gold_48_3: -5115530220090895159
+      buff_aura_gold_48_30: -642796753488452089
+      buff_aura_gold_48_31: -8564431043542174660
+      buff_aura_gold_48_32: -5006503415674958368
+      buff_aura_gold_48_33: -174167582319489182
+      buff_aura_gold_48_34: -855736539784987776
+      buff_aura_gold_48_35: 7979105826141379603
+      buff_aura_gold_48_4: 3694048334493423882
+      buff_aura_gold_48_5: -5361023135086533872
+      buff_aura_gold_48_6: -311611084536033006
+      buff_aura_gold_48_7: 6774082001136993498
+      buff_aura_gold_48_8: 5150956147077372720
+      buff_aura_gold_48_9: -7522094545054598051
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

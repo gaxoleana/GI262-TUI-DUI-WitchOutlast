@@ -1,0 +1,1131 @@
+fileFormatVersion: 2
+guid: c494a38eb683a424eba4cb0b47af871c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7717277771374373087
+    second: debuff_ash_64_0
+  - first:
+      213: -9167307846469620005
+    second: debuff_ash_64_1
+  - first:
+      213: 6290618273653956122
+    second: debuff_ash_64_2
+  - first:
+      213: 8204745486775292307
+    second: debuff_ash_64_3
+  - first:
+      213: -2293530381772141172
+    second: debuff_ash_64_4
+  - first:
+      213: -7606684713718789857
+    second: debuff_ash_64_5
+  - first:
+      213: -5991145220728058807
+    second: debuff_ash_64_6
+  - first:
+      213: -6864929064173248238
+    second: debuff_ash_64_7
+  - first:
+      213: -1495319854127871917
+    second: debuff_ash_64_8
+  - first:
+      213: -7169641397726650706
+    second: debuff_ash_64_9
+  - first:
+      213: 8175558593807952057
+    second: debuff_ash_64_10
+  - first:
+      213: 6854075579530100072
+    second: debuff_ash_64_11
+  - first:
+      213: 5349138356217281595
+    second: debuff_ash_64_12
+  - first:
+      213: 4470733696833363229
+    second: debuff_ash_64_13
+  - first:
+      213: -1220636112428692143
+    second: debuff_ash_64_14
+  - first:
+      213: -5036261518205319527
+    second: debuff_ash_64_15
+  - first:
+      213: 240772897626753469
+    second: debuff_ash_64_16
+  - first:
+      213: -7571826121112879370
+    second: debuff_ash_64_17
+  - first:
+      213: 7490567275505089729
+    second: debuff_ash_64_18
+  - first:
+      213: 7493477950048692028
+    second: debuff_ash_64_19
+  - first:
+      213: 4192869630286355261
+    second: debuff_ash_64_20
+  - first:
+      213: -952473781395797895
+    second: debuff_ash_64_21
+  - first:
+      213: 825760846814927464
+    second: debuff_ash_64_22
+  - first:
+      213: -5788613910945795255
+    second: debuff_ash_64_23
+  - first:
+      213: -9186433289795981850
+    second: debuff_ash_64_24
+  - first:
+      213: 7874013102690764536
+    second: debuff_ash_64_25
+  - first:
+      213: -7805489833492242528
+    second: debuff_ash_64_26
+  - first:
+      213: 7456722036272219978
+    second: debuff_ash_64_27
+  - first:
+      213: -1138615031282320983
+    second: debuff_ash_64_28
+  - first:
+      213: -6964764720728247969
+    second: debuff_ash_64_29
+  - first:
+      213: -5369936923321154811
+    second: debuff_ash_64_30
+  - first:
+      213: 6750615383080800615
+    second: debuff_ash_64_31
+  - first:
+      213: 6289245181390616363
+    second: debuff_ash_64_32
+  - first:
+      213: 5397372196806765191
+    second: debuff_ash_64_33
+  - first:
+      213: -6593544604821545470
+    second: debuff_ash_64_34
+  - first:
+      213: 2480896826903510151
+    second: debuff_ash_64_35
+  - first:
+      213: -5637745061236830666
+    second: debuff_ash_64_36
+  - first:
+      213: 988759356348204169
+    second: debuff_ash_64_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: debuff_ash_64_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 0
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd8a9c3ce37491b60800000000000000
+      internalID: 7717277771374373087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 17
+        width: 32
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdee688851e27c080800000000000000
+      internalID: -9167307846469620005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_2
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 0
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e99b2adf3cc4750800000000000000
+      internalID: 6290618273653956122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_3
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 0
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3911bb3bc8c1dd170800000000000000
+      internalID: 8204745486775292307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_4
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 9
+        width: 32
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8dc7e8f44ebb20e0800000000000000
+      internalID: -2293530381772141172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_5
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 0
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f19c5680e80af6690800000000000000
+      internalID: -7606684713718789857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_6
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 0
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c89b80a2d2bdca0800000000000000
+      internalID: -5991145220728058807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_7
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 9
+        width: 32
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 211e2b9536fdab0a0800000000000000
+      internalID: -6864929064173248238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_8
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 0
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3588e15e38e8f3be0800000000000000
+      internalID: -1495319854127871917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_9
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 0
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae51999221508c90800000000000000
+      internalID: -7169641397726650706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_10
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 9
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b8a050a93b657170800000000000000
+      internalID: 8175558593807952057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_11
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 0
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d3295dc619e1f50800000000000000
+      internalID: 6854075579530100072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_12
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 0
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c7fb87ef4fb3a40800000000000000
+      internalID: 5349138356217281595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_13
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 9
+        width: 32
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1d1f1d3c9c3b0e30800000000000000
+      internalID: 4470733696833363229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_14
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 0
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d8ca64ced6f0fe0800000000000000
+      internalID: -1220636112428692143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_15
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 0
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 996076b15da9b1ab0800000000000000
+      internalID: -5036261518205319527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_16
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 9
+        width: 32
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9859abca5675300800000000000000
+      internalID: 240772897626753469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_17
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 0
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fefa0692487be690800000000000000
+      internalID: -7571826121112879370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_18
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 0
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc75a61047d3f760800000000000000
+      internalID: 7490567275505089729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_19
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 9
+        width: 32
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37efd05e7e2ef760800000000000000
+      internalID: 7493477950048692028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_20
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 0
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3bddb6c6b0103a30800000000000000
+      internalID: 4192869630286355261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_21
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 0
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 978c70a642228c2f0800000000000000
+      internalID: -952473781395797895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_22
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 9
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a54d77d11b57b00800000000000000
+      internalID: 825760846814927464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_23
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 0
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 943f0304156baafa0800000000000000
+      internalID: -5788613910945795255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_24
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 0
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed23e0489b338080800000000000000
+      internalID: -9186433289795981850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_25
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 9
+        width: 32
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f687a6d23d164d60800000000000000
+      internalID: 7874013102690764536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_26
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 0
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af95c80a545da390800000000000000
+      internalID: -7805489833492242528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_27
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 0
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4745d04f299b7760800000000000000
+      internalID: 7456722036272219978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_28
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 9
+        width: 32
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a93f7469a3d230f0800000000000000
+      internalID: -1138615031282320983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_29
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 18
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f51f1dc236f285f90800000000000000
+      internalID: -6964764720728247969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_30
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 0
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5034033c1d62a75b0800000000000000
+      internalID: -5369936923321154811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_31
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 0
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76191d3bce00fad50800000000000000
+      internalID: 6750615383080800615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_32
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 9
+        width: 32
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27ff1eab23e74750800000000000000
+      internalID: 6289245181390616363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_33
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 15
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78aac3f9a6157ea40800000000000000
+      internalID: 5397372196806765191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_34
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 0
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e1be2bd160f74a0800000000000000
+      internalID: -6593544604821545470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_35
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 0
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c3afb058aed6220800000000000000
+      internalID: 2480896826903510151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_36
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 9
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63e04c2acb4b2c1b0800000000000000
+      internalID: -5637745061236830666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_ash_64_37
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 0
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9848a7b5567c8bd00800000000000000
+      internalID: 988759356348204169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      debuff_ash_64_0: 7717277771374373087
+      debuff_ash_64_1: -9167307846469620005
+      debuff_ash_64_10: 8175558593807952057
+      debuff_ash_64_11: 6854075579530100072
+      debuff_ash_64_12: 5349138356217281595
+      debuff_ash_64_13: 4470733696833363229
+      debuff_ash_64_14: -1220636112428692143
+      debuff_ash_64_15: -5036261518205319527
+      debuff_ash_64_16: 240772897626753469
+      debuff_ash_64_17: -7571826121112879370
+      debuff_ash_64_18: 7490567275505089729
+      debuff_ash_64_19: 7493477950048692028
+      debuff_ash_64_2: 6290618273653956122
+      debuff_ash_64_20: 4192869630286355261
+      debuff_ash_64_21: -952473781395797895
+      debuff_ash_64_22: 825760846814927464
+      debuff_ash_64_23: -5788613910945795255
+      debuff_ash_64_24: -9186433289795981850
+      debuff_ash_64_25: 7874013102690764536
+      debuff_ash_64_26: -7805489833492242528
+      debuff_ash_64_27: 7456722036272219978
+      debuff_ash_64_28: -1138615031282320983
+      debuff_ash_64_29: -6964764720728247969
+      debuff_ash_64_3: 8204745486775292307
+      debuff_ash_64_30: -5369936923321154811
+      debuff_ash_64_31: 6750615383080800615
+      debuff_ash_64_32: 6289245181390616363
+      debuff_ash_64_33: 5397372196806765191
+      debuff_ash_64_34: -6593544604821545470
+      debuff_ash_64_35: 2480896826903510151
+      debuff_ash_64_36: -5637745061236830666
+      debuff_ash_64_37: 988759356348204169
+      debuff_ash_64_4: -2293530381772141172
+      debuff_ash_64_5: -7606684713718789857
+      debuff_ash_64_6: -5991145220728058807
+      debuff_ash_64_7: -6864929064173248238
+      debuff_ash_64_8: -1495319854127871917
+      debuff_ash_64_9: -7169641397726650706
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

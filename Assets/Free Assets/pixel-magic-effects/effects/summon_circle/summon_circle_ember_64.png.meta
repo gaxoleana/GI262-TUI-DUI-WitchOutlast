@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: fe73411355c79674bac7f4e4c6d9163b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5759560968898953872
+    second: summon_circle_ember_64_0
+  - first:
+      213: -1719947467365852560
+    second: summon_circle_ember_64_1
+  - first:
+      213: -7707487316039898350
+    second: summon_circle_ember_64_2
+  - first:
+      213: -328179453263521198
+    second: summon_circle_ember_64_3
+  - first:
+      213: 2573458404760694544
+    second: summon_circle_ember_64_4
+  - first:
+      213: -7126423674801129384
+    second: summon_circle_ember_64_5
+  - first:
+      213: 4090260881056832114
+    second: summon_circle_ember_64_6
+  - first:
+      213: -2918047995646968964
+    second: summon_circle_ember_64_7
+  - first:
+      213: -2042455350823384656
+    second: summon_circle_ember_64_8
+  - first:
+      213: 4882649995649829097
+    second: summon_circle_ember_64_9
+  - first:
+      213: -4824166475050709703
+    second: summon_circle_ember_64_10
+  - first:
+      213: 5691486527206757645
+    second: summon_circle_ember_64_11
+  - first:
+      213: 2620676323342313046
+    second: summon_circle_ember_64_12
+  - first:
+      213: -8459124860202790782
+    second: summon_circle_ember_64_13
+  - first:
+      213: 4819121002665089498
+    second: summon_circle_ember_64_14
+  - first:
+      213: -8373519861302622434
+    second: summon_circle_ember_64_15
+  - first:
+      213: -3581379569671649650
+    second: summon_circle_ember_64_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: summon_circle_ember_64_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 10
+        width: 60
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07db29270dde110b0800000000000000
+      internalID: -5759560968898953872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_ember_64_1
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 10
+        width: 60
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a535f14e48128e0800000000000000
+      internalID: -1719947467365852560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_ember_64_2
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 10
+        width: 60
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21bec904f11890590800000000000000
+      internalID: -7707487316039898350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_ember_64_3
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 10
+        width: 60
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a55a9a682127bf0800000000000000
+      internalID: -328179453263521198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_ember_64_4
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 10
+        width: 60
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f210cc8c2c6b320800000000000000
+      internalID: 2573458404760694544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_ember_64_5
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 10
+        width: 60
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8587b88dc6bd91d90800000000000000
+      internalID: -7126423674801129384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_ember_64_6
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 10
+        width: 60
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a9116a99683c830800000000000000
+      internalID: 4090260881056832114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_ember_64_7
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 10
+        width: 68
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7bfbe5fec20187d0800000000000000
+      internalID: -2918047995646968964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_ember_64_8
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 10
+        width: 60
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b983980eadb7a3e0800000000000000
+      internalID: -2042455350823384656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_ember_64_9
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 10
+        width: 60
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e845493d48a2c340800000000000000
+      internalID: 4882649995649829097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_ember_64_10
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 10
+        width: 60
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d0145862e1d0db0800000000000000
+      internalID: -4824166475050709703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_ember_64_11
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 10
+        width: 60
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05941a77d83cfe40800000000000000
+      internalID: 5691486527206757645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_ember_64_12
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 10
+        width: 60
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656681c2b338e5420800000000000000
+      internalID: 2620676323342313046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_ember_64_13
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 11
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280dfec02c62b9a80800000000000000
+      internalID: -8459124860202790782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_ember_64_14
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 10
+        width: 55
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad91a75e405f0e240800000000000000
+      internalID: 4819121002665089498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_ember_64_15
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 10
+        width: 60
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e17016b0d084bcb80800000000000000
+      internalID: -8373519861302622434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_ember_64_16
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 10
+        width: 60
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8641ef91426c4ec0800000000000000
+      internalID: -3581379569671649650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      summon_circle_ember_64_0: -5759560968898953872
+      summon_circle_ember_64_1: -1719947467365852560
+      summon_circle_ember_64_10: -4824166475050709703
+      summon_circle_ember_64_11: 5691486527206757645
+      summon_circle_ember_64_12: 2620676323342313046
+      summon_circle_ember_64_13: -8459124860202790782
+      summon_circle_ember_64_14: 4819121002665089498
+      summon_circle_ember_64_15: -8373519861302622434
+      summon_circle_ember_64_16: -3581379569671649650
+      summon_circle_ember_64_2: -7707487316039898350
+      summon_circle_ember_64_3: -328179453263521198
+      summon_circle_ember_64_4: 2573458404760694544
+      summon_circle_ember_64_5: -7126423674801129384
+      summon_circle_ember_64_6: 4090260881056832114
+      summon_circle_ember_64_7: -2918047995646968964
+      summon_circle_ember_64_8: -2042455350823384656
+      summon_circle_ember_64_9: 4882649995649829097
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: d60f600fc83d57644a5a93bdffebd7d8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2943619061265975547
+    second: frost_impact_teal_48_0
+  - first:
+      213: -1472858492140442371
+    second: frost_impact_teal_48_1
+  - first:
+      213: 1186572906157535554
+    second: frost_impact_teal_48_2
+  - first:
+      213: -4842210450278509546
+    second: frost_impact_teal_48_3
+  - first:
+      213: -8753980311936923686
+    second: frost_impact_teal_48_4
+  - first:
+      213: 1176336268806493218
+    second: frost_impact_teal_48_5
+  - first:
+      213: 6890011043998059112
+    second: frost_impact_teal_48_6
+  - first:
+      213: 9034035860185400427
+    second: frost_impact_teal_48_7
+  - first:
+      213: 7416452568101104138
+    second: frost_impact_teal_48_8
+  - first:
+      213: -6273227057833061565
+    second: frost_impact_teal_48_9
+  - first:
+      213: 8523431152633055697
+    second: frost_impact_teal_48_10
+  - first:
+      213: 1410799682544152282
+    second: frost_impact_teal_48_11
+  - first:
+      213: 7698188399171034840
+    second: frost_impact_teal_48_12
+  - first:
+      213: 7352269190028222017
+    second: frost_impact_teal_48_13
+  - first:
+      213: -4425427946455322223
+    second: frost_impact_teal_48_14
+  - first:
+      213: 8177240471356543628
+    second: frost_impact_teal_48_15
+  - first:
+      213: -7365323274940441517
+    second: frost_impact_teal_48_16
+  - first:
+      213: -3531974602746547206
+    second: frost_impact_teal_48_17
+  - first:
+      213: 4255644709088992993
+    second: frost_impact_teal_48_18
+  - first:
+      213: 7347189758753271223
+    second: frost_impact_teal_48_19
+  - first:
+      213: 7242991479772481624
+    second: frost_impact_teal_48_20
+  - first:
+      213: -7956274830313571450
+    second: frost_impact_teal_48_21
+  - first:
+      213: -6548121612353468127
+    second: frost_impact_teal_48_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: frost_impact_teal_48_0
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 20
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8c3d4b0f5d9d820800000000000000
+      internalID: 2943619061265975547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_impact_teal_48_1
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 17
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc2d83410b5f8be0800000000000000
+      internalID: -1472858492140442371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_impact_teal_48_2
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 11
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2417f9b75cd877010800000000000000
+      internalID: 1186572906157535554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_impact_teal_48_3
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 28
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 614177720430dccb0800000000000000
+      internalID: -4842210450278509546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_impact_teal_48_4
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 25
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad78c30794d938680800000000000000
+      internalID: -8753980311936923686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_impact_teal_48_5
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 14
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2249e9e9a9f235010800000000000000
+      internalID: 1176336268806493218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_impact_teal_48_6
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 30
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ac5082a8c3e9f50800000000000000
+      internalID: 6890011043998059112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_impact_teal_48_7
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 16
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64cd7e10c75f5d70800000000000000
+      internalID: 9034035860185400427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_impact_teal_48_8
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 8
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a233f01588ce660800000000000000
+      internalID: 7416452568101104138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_impact_teal_48_9
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 12
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343dd765a3501f8a0800000000000000
+      internalID: -6273227057833061565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_impact_teal_48_10
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 18
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d90138697f494670800000000000000
+      internalID: 8523431152633055697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_impact_teal_48_11
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 26
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade274726da249310800000000000000
+      internalID: 1410799682544152282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_impact_teal_48_12
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 13
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de5f92ff8575da60800000000000000
+      internalID: 7698188399171034840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_impact_teal_48_13
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 31
+        width: 19
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e5ea4dfd1880660800000000000000
+      internalID: 7352269190028222017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_impact_teal_48_14
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 5
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 191b178cab8b592c0800000000000000
+      internalID: -4425427946455322223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_impact_teal_48_15
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 17
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82972242e46b7170800000000000000
+      internalID: 8177240471356543628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_impact_teal_48_16
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 10
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c124d218d19c990800000000000000
+      internalID: -7365323274940441517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_impact_teal_48_17
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 12
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af3379fdfc7ebfec0800000000000000
+      internalID: -3531974602746547206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_impact_teal_48_18
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 2
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee1587c0561f0b30800000000000000
+      internalID: 4255644709088992993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_impact_teal_48_19
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 9
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd60e3982676f560800000000000000
+      internalID: 7347189758753271223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_impact_teal_48_20
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 16
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85805073066448460800000000000000
+      internalID: 7242991479772481624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_impact_teal_48_21
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 0
+        width: 101
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b37cb2232a59190800000000000000
+      internalID: -7956274830313571450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_impact_teal_48_22
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 0
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1290d9546166025a0800000000000000
+      internalID: -6548121612353468127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      frost_impact_teal_48_0: 2943619061265975547
+      frost_impact_teal_48_1: -1472858492140442371
+      frost_impact_teal_48_10: 8523431152633055697
+      frost_impact_teal_48_11: 1410799682544152282
+      frost_impact_teal_48_12: 7698188399171034840
+      frost_impact_teal_48_13: 7352269190028222017
+      frost_impact_teal_48_14: -4425427946455322223
+      frost_impact_teal_48_15: 8177240471356543628
+      frost_impact_teal_48_16: -7365323274940441517
+      frost_impact_teal_48_17: -3531974602746547206
+      frost_impact_teal_48_18: 4255644709088992993
+      frost_impact_teal_48_19: 7347189758753271223
+      frost_impact_teal_48_2: 1186572906157535554
+      frost_impact_teal_48_20: 7242991479772481624
+      frost_impact_teal_48_21: -7956274830313571450
+      frost_impact_teal_48_22: -6548121612353468127
+      frost_impact_teal_48_3: -4842210450278509546
+      frost_impact_teal_48_4: -8753980311936923686
+      frost_impact_teal_48_5: 1176336268806493218
+      frost_impact_teal_48_6: 6890011043998059112
+      frost_impact_teal_48_7: 9034035860185400427
+      frost_impact_teal_48_8: 7416452568101104138
+      frost_impact_teal_48_9: -6273227057833061565
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

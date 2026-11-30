@@ -1,0 +1,107 @@
+{
+ "name": "wind_slash",
+ "effect": "wind_slash",
+ "title": "Wind slash",
+ "variant": "ash",
+ "size": 32,
+ "image": "wind_slash_ash_32.png",
+ "image_size": [
+  256,
+  32
+ ],
+ "frame_width": 32,
+ "frame_height": 32,
+ "frames": 8,
+ "columns": 8,
+ "rows": 1,
+ "fps": 16,
+ "frame_duration_ms": 62,
+ "loop": false,
+ "play": "once, then remove",
+ "pivot": [
+  16,
+  16
+ ],
+ "pivot_note": "centre of the effect",
+ "palette": [
+  "#282832",
+  "#4c4c5a",
+  "#767684",
+  "#aaaab6",
+  "#e2e2ea"
+ ],
+ "frame_rects": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "duration_ms": 62
+  },
+  {
+   "x": 32,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "duration_ms": 62
+  },
+  {
+   "x": 64,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "duration_ms": 62
+  },
+  {
+   "x": 96,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "duration_ms": 62
+  },
+  {
+   "x": 128,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "duration_ms": 62
+  },
+  {
+   "x": 160,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "duration_ms": 62
+  },
+  {
+   "x": 192,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "duration_ms": 62
+  },
+  {
+   "x": 224,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "duration_ms": 62
+  }
+ ],
+ "facing": "right",
+ "facing_note": "drawn travelling right; flip or rotate the sprite for other directions",
+ "phases": {
+  "anticipation": [
+   0,
+   1
+  ],
+  "peak": [
+   2,
+   3
+  ],
+  "dissipation": [
+   4,
+   7
+  ]
+ }
+}

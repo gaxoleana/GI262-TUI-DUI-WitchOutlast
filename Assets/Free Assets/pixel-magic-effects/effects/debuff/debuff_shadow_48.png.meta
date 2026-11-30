@@ -1,0 +1,1183 @@
+fileFormatVersion: 2
+guid: fe4991e31c4fcbb4aa14697425e2a2bd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7194482292219878371
+    second: debuff_shadow_48_0
+  - first:
+      213: 6919773203510657812
+    second: debuff_shadow_48_1
+  - first:
+      213: 2318352809160743811
+    second: debuff_shadow_48_2
+  - first:
+      213: -176608084586872231
+    second: debuff_shadow_48_3
+  - first:
+      213: -7857211385584147747
+    second: debuff_shadow_48_4
+  - first:
+      213: 1247529406128475606
+    second: debuff_shadow_48_5
+  - first:
+      213: 1864427991124255304
+    second: debuff_shadow_48_6
+  - first:
+      213: -7094048669738401687
+    second: debuff_shadow_48_7
+  - first:
+      213: 8927329679755627571
+    second: debuff_shadow_48_8
+  - first:
+      213: 8616737670052006473
+    second: debuff_shadow_48_9
+  - first:
+      213: 4530199195625323175
+    second: debuff_shadow_48_10
+  - first:
+      213: 2105833680253149848
+    second: debuff_shadow_48_11
+  - first:
+      213: -3475810851864940998
+    second: debuff_shadow_48_12
+  - first:
+      213: -7578212531223133223
+    second: debuff_shadow_48_13
+  - first:
+      213: -3495850217026838202
+    second: debuff_shadow_48_14
+  - first:
+      213: 3179336681099855733
+    second: debuff_shadow_48_15
+  - first:
+      213: 3752698517118544005
+    second: debuff_shadow_48_16
+  - first:
+      213: -7362901066552904144
+    second: debuff_shadow_48_17
+  - first:
+      213: 4825599639522011439
+    second: debuff_shadow_48_18
+  - first:
+      213: -4601766013526589447
+    second: debuff_shadow_48_19
+  - first:
+      213: -6170331613713249563
+    second: debuff_shadow_48_20
+  - first:
+      213: -4024274046956665478
+    second: debuff_shadow_48_21
+  - first:
+      213: -6773182990526640244
+    second: debuff_shadow_48_22
+  - first:
+      213: -2628880619776628162
+    second: debuff_shadow_48_23
+  - first:
+      213: 2372604604646887850
+    second: debuff_shadow_48_24
+  - first:
+      213: 2282054458097912455
+    second: debuff_shadow_48_25
+  - first:
+      213: -7207186803992008520
+    second: debuff_shadow_48_26
+  - first:
+      213: -1579280023665212996
+    second: debuff_shadow_48_27
+  - first:
+      213: 3584400493684828379
+    second: debuff_shadow_48_28
+  - first:
+      213: -837797800640449786
+    second: debuff_shadow_48_29
+  - first:
+      213: 2671321756759303984
+    second: debuff_shadow_48_30
+  - first:
+      213: 2105627392186259419
+    second: debuff_shadow_48_31
+  - first:
+      213: 3568229522695536362
+    second: debuff_shadow_48_32
+  - first:
+      213: -5944974452029717306
+    second: debuff_shadow_48_33
+  - first:
+      213: -1150055632712569885
+    second: debuff_shadow_48_34
+  - first:
+      213: -3783453946675850097
+    second: debuff_shadow_48_35
+  - first:
+      213: -8196391028682168490
+    second: debuff_shadow_48_36
+  - first:
+      213: 8114264277895605402
+    second: debuff_shadow_48_37
+  - first:
+      213: -3428378356311286938
+    second: debuff_shadow_48_38
+  - first:
+      213: -640367238559612831
+    second: debuff_shadow_48_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: debuff_shadow_48_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1465652970182c90800000000000000
+      internalID: -7194482292219878371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_1
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 12
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4130589e019f70060800000000000000
+      internalID: 6919773203510657812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_2
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38b1e06c8917c2020800000000000000
+      internalID: 2318352809160743811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_3
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952ccbdf1ef8c8df0800000000000000
+      internalID: -176608084586872231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_4
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 10
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd22a15cfd395f290800000000000000
+      internalID: -7857211385584147747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_5
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd442b926d105110800000000000000
+      internalID: 1247529406128475606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_6
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842a1483167cfd910800000000000000
+      internalID: 1864427991124255304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_7
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 12
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96009ec1250ec8d90800000000000000
+      internalID: -7094048669738401687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_8
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 0
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33cc2a27b0f34eb70800000000000000
+      internalID: 8927329679755627571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_9
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a4d2ae14dc49770800000000000000
+      internalID: 8616737670052006473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_10
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 10
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aaf1099a208ede30800000000000000
+      internalID: 4530199195625323175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_11
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 892ea83339c693d10800000000000000
+      internalID: 2105833680253149848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_12
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 0
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e6424227073cfc0800000000000000
+      internalID: -3475810851864940998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_13
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 12
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d3080c9ad7c4d690800000000000000
+      internalID: -7578212531223133223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_14
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 641a42adfbe3c7fc0800000000000000
+      internalID: -3495850217026838202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_15
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577835addd54f1c20800000000000000
+      internalID: 3179336681099855733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_16
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 11
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5886cfd2b63441430800000000000000
+      internalID: 3752698517118544005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_17
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036f4c38d78b1d990800000000000000
+      internalID: -7362901066552904144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_18
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2966f51e49f7f240800000000000000
+      internalID: 4825599639522011439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_19
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 11
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff3840213e3320c0800000000000000
+      internalID: -4601766013526589447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_20
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea4242d6149e5aa0800000000000000
+      internalID: -6170331613713249563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_21
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 19
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7503586318e628c0800000000000000
+      internalID: -4024274046956665478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_22
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 0
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f01fab4f1d002a0800000000000000
+      internalID: -6773182990526640244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_23
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 13
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a2e453107548bd0800000000000000
+      internalID: -2628880619776628162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_24
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa11f6c315f2de020800000000000000
+      internalID: 2372604604646887850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_25
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 17
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ac505507c7baf10800000000000000
+      internalID: 2282054458097912455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_26
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b86c2e79cdeafb90800000000000000
+      internalID: -7207186803992008520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_27
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 11
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb180949f25451ae0800000000000000
+      internalID: -1579280023665212996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_28
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd8a1de02495eb130800000000000000
+      internalID: 3584400493684828379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_29
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 0
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603f833d65b8f54f0800000000000000
+      internalID: -837797800640449786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_30
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 7
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03729680cf0721520800000000000000
+      internalID: 2671321756759303984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_31
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 13
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7189405f0b83d10800000000000000
+      internalID: 2105627392186259419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_32
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 0
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee345978d5e48130800000000000000
+      internalID: 3568229522695536362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_33
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 0
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c40ff3db353f7da0800000000000000
+      internalID: -5944974452029717306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_34
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 7
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ebea3cce7e2a00f0800000000000000
+      internalID: -1150055632712569885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_35
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 11
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84165c5ea87e7bc0800000000000000
+      internalID: -3783453946675850097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_36
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 0
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657633729c1904e80800000000000000
+      internalID: -8196391028682168490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_37
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 0
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ceb999e58ab9070800000000000000
+      internalID: 8114264277895605402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_38
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 7
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66b9d6c9c04fb60d0800000000000000
+      internalID: -3428378356311286938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_shadow_48_39
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 0
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1604bdba365fc17f0800000000000000
+      internalID: -640367238559612831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      debuff_shadow_48_0: -7194482292219878371
+      debuff_shadow_48_1: 6919773203510657812
+      debuff_shadow_48_10: 4530199195625323175
+      debuff_shadow_48_11: 2105833680253149848
+      debuff_shadow_48_12: -3475810851864940998
+      debuff_shadow_48_13: -7578212531223133223
+      debuff_shadow_48_14: -3495850217026838202
+      debuff_shadow_48_15: 3179336681099855733
+      debuff_shadow_48_16: 3752698517118544005
+      debuff_shadow_48_17: -7362901066552904144
+      debuff_shadow_48_18: 4825599639522011439
+      debuff_shadow_48_19: -4601766013526589447
+      debuff_shadow_48_2: 2318352809160743811
+      debuff_shadow_48_20: -6170331613713249563
+      debuff_shadow_48_21: -4024274046956665478
+      debuff_shadow_48_22: -6773182990526640244
+      debuff_shadow_48_23: -2628880619776628162
+      debuff_shadow_48_24: 2372604604646887850
+      debuff_shadow_48_25: 2282054458097912455
+      debuff_shadow_48_26: -7207186803992008520
+      debuff_shadow_48_27: -1579280023665212996
+      debuff_shadow_48_28: 3584400493684828379
+      debuff_shadow_48_29: -837797800640449786
+      debuff_shadow_48_3: -176608084586872231
+      debuff_shadow_48_30: 2671321756759303984
+      debuff_shadow_48_31: 2105627392186259419
+      debuff_shadow_48_32: 3568229522695536362
+      debuff_shadow_48_33: -5944974452029717306
+      debuff_shadow_48_34: -1150055632712569885
+      debuff_shadow_48_35: -3783453946675850097
+      debuff_shadow_48_36: -8196391028682168490
+      debuff_shadow_48_37: 8114264277895605402
+      debuff_shadow_48_38: -3428378356311286938
+      debuff_shadow_48_39: -640367238559612831
+      debuff_shadow_48_4: -7857211385584147747
+      debuff_shadow_48_5: 1247529406128475606
+      debuff_shadow_48_6: 1864427991124255304
+      debuff_shadow_48_7: -7094048669738401687
+      debuff_shadow_48_8: 8927329679755627571
+      debuff_shadow_48_9: 8616737670052006473
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

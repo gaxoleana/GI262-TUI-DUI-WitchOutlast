@@ -1,0 +1,975 @@
+fileFormatVersion: 2
+guid: a9a9e941a88972a4d992495979d927b2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1339467957732189259
+    second: mana_burst_azure_64_0
+  - first:
+      213: -3032882284668872778
+    second: mana_burst_azure_64_1
+  - first:
+      213: -2302490853336685527
+    second: mana_burst_azure_64_2
+  - first:
+      213: -6268652409311671951
+    second: mana_burst_azure_64_3
+  - first:
+      213: -85602741774751348
+    second: mana_burst_azure_64_4
+  - first:
+      213: -3459632100950800634
+    second: mana_burst_azure_64_5
+  - first:
+      213: 7535595295084790767
+    second: mana_burst_azure_64_6
+  - first:
+      213: -3617175299348439398
+    second: mana_burst_azure_64_7
+  - first:
+      213: -6391585458641821410
+    second: mana_burst_azure_64_8
+  - first:
+      213: 3012550737614289351
+    second: mana_burst_azure_64_9
+  - first:
+      213: -1332191899366795785
+    second: mana_burst_azure_64_10
+  - first:
+      213: -5371279790763124810
+    second: mana_burst_azure_64_11
+  - first:
+      213: -6882665562575719686
+    second: mana_burst_azure_64_12
+  - first:
+      213: -3218873363222840901
+    second: mana_burst_azure_64_13
+  - first:
+      213: -6974972334338301173
+    second: mana_burst_azure_64_14
+  - first:
+      213: -780700778810350252
+    second: mana_burst_azure_64_15
+  - first:
+      213: 3948744190332718445
+    second: mana_burst_azure_64_16
+  - first:
+      213: -5076874927860796665
+    second: mana_burst_azure_64_17
+  - first:
+      213: 9075439503804122954
+    second: mana_burst_azure_64_18
+  - first:
+      213: 248450470001113015
+    second: mana_burst_azure_64_19
+  - first:
+      213: 4295941489100455453
+    second: mana_burst_azure_64_20
+  - first:
+      213: -1236669422085833616
+    second: mana_burst_azure_64_21
+  - first:
+      213: -2189556953432651862
+    second: mana_burst_azure_64_22
+  - first:
+      213: -8884135566171960864
+    second: mana_burst_azure_64_23
+  - first:
+      213: 3274722548652884463
+    second: mana_burst_azure_64_24
+  - first:
+      213: -5794654229135866634
+    second: mana_burst_azure_64_25
+  - first:
+      213: -4343978956832043225
+    second: mana_burst_azure_64_26
+  - first:
+      213: -1525165104596733148
+    second: mana_burst_azure_64_27
+  - first:
+      213: 7889381212945554813
+    second: mana_burst_azure_64_28
+  - first:
+      213: 5035975013145131194
+    second: mana_burst_azure_64_29
+  - first:
+      213: -2714791155725572499
+    second: mana_burst_azure_64_30
+  - first:
+      213: -5045299648591396112
+    second: mana_burst_azure_64_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mana_burst_azure_64_0
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 14
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbda5f3df0496de0800000000000000
+      internalID: -1339467957732189259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_1
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 9
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b79cb881a909e5d0800000000000000
+      internalID: -3032882284668872778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_2
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 5
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 924e74c94c8eb00e0800000000000000
+      internalID: -2302490853336685527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_3
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 40
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 179c492b8d54109a0800000000000000
+      internalID: -6268652409311671951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_4
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 9
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8967b882c0efcef0800000000000000
+      internalID: -85602741774751348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_5
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 53
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6070a412feaecffc0800000000000000
+      internalID: -3459632100950800634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_6
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 30
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe342aedeffc39860800000000000000
+      internalID: 7535595295084790767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_7
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 43
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ed408da363dcdc0800000000000000
+      internalID: -3617175299348439398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_8
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 35
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e112a12b3e68c47a0800000000000000
+      internalID: -6391585458641821410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_9
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 48
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c937574feabec920800000000000000
+      internalID: 3012550737614289351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_10
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 28
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f5d699968a138de0800000000000000
+      internalID: -1332191899366795785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_11
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 46
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b754521d716575b0800000000000000
+      internalID: -5371279790763124810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_12
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 37
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af23cd2032cdb70a0800000000000000
+      internalID: -6882665562575719686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_13
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 24
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9b2200bb34453d0800000000000000
+      internalID: -3218873363222840901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_14
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 27
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b03a69ded9be33f90800000000000000
+      internalID: -6974972334338301173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_15
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 21
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 455632b27c46a25f0800000000000000
+      internalID: -780700778810350252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_16
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 34
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d4ba57be1ccc630800000000000000
+      internalID: 3948744190332718445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_17
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 37
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70335cbc6215b89b0800000000000000
+      internalID: -5076874927860796665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_18
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 36
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47cacc152072fd70800000000000000
+      internalID: 9075439503804122954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_19
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 13
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b7f1b8d26ca27300800000000000000
+      internalID: 248450470001113015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_20
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 26
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1ef1b106004e9b30800000000000000
+      internalID: 4295941489100455453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_21
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 15
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c7cf776b776dee0800000000000000
+      internalID: -1236669422085833616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_22
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 17
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa709273d812d91e0800000000000000
+      internalID: -2189556953432651862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_23
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 10
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e908e1d5c535b480800000000000000
+      internalID: -8884135566171960864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_24
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 18
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1ca6acec6227d20800000000000000
+      internalID: 3274722548652884463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_25
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 19
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f444241ea0459fa0800000000000000
+      internalID: -5794654229135866634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_26
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 18
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f0146772617b3c0800000000000000
+      internalID: -4343978956832043225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_27
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 3
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 423b0b40b6685dae0800000000000000
+      internalID: -1525165104596733148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_28
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 7
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d9247d966bc7d60800000000000000
+      internalID: 7889381212945554813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_29
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 2
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8324cb79063e540800000000000000
+      internalID: 5035975013145131194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_30
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 8
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d66ea93d3df135ad0800000000000000
+      internalID: -2714791155725572499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mana_burst_azure_64_31
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 2
+        width: 35
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f28e4463be7bf9b0800000000000000
+      internalID: -5045299648591396112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mana_burst_azure_64_0: -1339467957732189259
+      mana_burst_azure_64_1: -3032882284668872778
+      mana_burst_azure_64_10: -1332191899366795785
+      mana_burst_azure_64_11: -5371279790763124810
+      mana_burst_azure_64_12: -6882665562575719686
+      mana_burst_azure_64_13: -3218873363222840901
+      mana_burst_azure_64_14: -6974972334338301173
+      mana_burst_azure_64_15: -780700778810350252
+      mana_burst_azure_64_16: 3948744190332718445
+      mana_burst_azure_64_17: -5076874927860796665
+      mana_burst_azure_64_18: 9075439503804122954
+      mana_burst_azure_64_19: 248450470001113015
+      mana_burst_azure_64_2: -2302490853336685527
+      mana_burst_azure_64_20: 4295941489100455453
+      mana_burst_azure_64_21: -1236669422085833616
+      mana_burst_azure_64_22: -2189556953432651862
+      mana_burst_azure_64_23: -8884135566171960864
+      mana_burst_azure_64_24: 3274722548652884463
+      mana_burst_azure_64_25: -5794654229135866634
+      mana_burst_azure_64_26: -4343978956832043225
+      mana_burst_azure_64_27: -1525165104596733148
+      mana_burst_azure_64_28: 7889381212945554813
+      mana_burst_azure_64_29: 5035975013145131194
+      mana_burst_azure_64_3: -6268652409311671951
+      mana_burst_azure_64_30: -2714791155725572499
+      mana_burst_azure_64_31: -5045299648591396112
+      mana_burst_azure_64_4: -85602741774751348
+      mana_burst_azure_64_5: -3459632100950800634
+      mana_burst_azure_64_6: 7535595295084790767
+      mana_burst_azure_64_7: -3617175299348439398
+      mana_burst_azure_64_8: -6391585458641821410
+      mana_burst_azure_64_9: 3012550737614289351
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

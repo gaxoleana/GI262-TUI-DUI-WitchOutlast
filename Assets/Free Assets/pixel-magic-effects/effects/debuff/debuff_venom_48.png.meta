@@ -1,0 +1,1183 @@
+fileFormatVersion: 2
+guid: 7a83b8d5bb2ff314a9f1f2b07647fdaa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2363580305725674565
+    second: debuff_venom_48_0
+  - first:
+      213: -5616481367698795308
+    second: debuff_venom_48_1
+  - first:
+      213: 3477604273016406072
+    second: debuff_venom_48_2
+  - first:
+      213: -1472318109276117006
+    second: debuff_venom_48_3
+  - first:
+      213: 3388709698892891255
+    second: debuff_venom_48_4
+  - first:
+      213: -9070287991640885845
+    second: debuff_venom_48_5
+  - first:
+      213: 9127303021226717989
+    second: debuff_venom_48_6
+  - first:
+      213: 6624530188953615956
+    second: debuff_venom_48_7
+  - first:
+      213: 5240813014566727190
+    second: debuff_venom_48_8
+  - first:
+      213: -6833233684782975081
+    second: debuff_venom_48_9
+  - first:
+      213: 4693756568182573524
+    second: debuff_venom_48_10
+  - first:
+      213: -7899783800218326036
+    second: debuff_venom_48_11
+  - first:
+      213: -7807619550590080128
+    second: debuff_venom_48_12
+  - first:
+      213: -5423453053477616621
+    second: debuff_venom_48_13
+  - first:
+      213: -4151465781037912641
+    second: debuff_venom_48_14
+  - first:
+      213: -413960789561338973
+    second: debuff_venom_48_15
+  - first:
+      213: -7498080698019291139
+    second: debuff_venom_48_16
+  - first:
+      213: 8868942063785310596
+    second: debuff_venom_48_17
+  - first:
+      213: -8444068415485219443
+    second: debuff_venom_48_18
+  - first:
+      213: 8720149005319444731
+    second: debuff_venom_48_19
+  - first:
+      213: -6057709338464568216
+    second: debuff_venom_48_20
+  - first:
+      213: 4370156480214369991
+    second: debuff_venom_48_21
+  - first:
+      213: 5829637606553121341
+    second: debuff_venom_48_22
+  - first:
+      213: 7881087948629983638
+    second: debuff_venom_48_23
+  - first:
+      213: -4242200644125427128
+    second: debuff_venom_48_24
+  - first:
+      213: 4534532308033755717
+    second: debuff_venom_48_25
+  - first:
+      213: 4423626849517260446
+    second: debuff_venom_48_26
+  - first:
+      213: -8488478257158355393
+    second: debuff_venom_48_27
+  - first:
+      213: 7079298104856005330
+    second: debuff_venom_48_28
+  - first:
+      213: -6676113445784092126
+    second: debuff_venom_48_29
+  - first:
+      213: -6531206104160288337
+    second: debuff_venom_48_30
+  - first:
+      213: 3769378010054383828
+    second: debuff_venom_48_31
+  - first:
+      213: 1339180408446298774
+    second: debuff_venom_48_32
+  - first:
+      213: 8976085823836949137
+    second: debuff_venom_48_33
+  - first:
+      213: 6180619679477340545
+    second: debuff_venom_48_34
+  - first:
+      213: -9056743742276479015
+    second: debuff_venom_48_35
+  - first:
+      213: -7648308097347059836
+    second: debuff_venom_48_36
+  - first:
+      213: -1198793141418435024
+    second: debuff_venom_48_37
+  - first:
+      213: -291588800875491648
+    second: debuff_venom_48_38
+  - first:
+      213: 6649390797174784813
+    second: debuff_venom_48_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: debuff_venom_48_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54453e8e3cf1dc020800000000000000
+      internalID: 2363580305725674565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_1
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 12
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d496b614ff3e02b0800000000000000
+      internalID: -5616481367698795308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_2
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830068249aee24030800000000000000
+      internalID: 3477604273016406072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_3
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f7e834fa76419be0800000000000000
+      internalID: -1472318109276117006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_4
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 10
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7748e69548d170f20800000000000000
+      internalID: 3388709698892891255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_5
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5f0c7c02ddf1280800000000000000
+      internalID: -9070287991640885845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_6
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52371914db1baae70800000000000000
+      internalID: 9127303021226717989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_7
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 12
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e7e6ccb1f0feb50800000000000000
+      internalID: 6624530188953615956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_8
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 0
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e6e737bab1bb840800000000000000
+      internalID: 5240813014566727190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_9
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797f64fea2a7b21a0800000000000000
+      internalID: -6833233684782975081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_10
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 10
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d9cdaceab2932140800000000000000
+      internalID: 4693756568182573524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_11
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cebe9911d745e5290800000000000000
+      internalID: -7899783800218326036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_12
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 0
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08beea1a263c5a390800000000000000
+      internalID: -7807619550590080128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_13
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 12
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314857bbe260cb4b0800000000000000
+      internalID: -5423453053477616621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_14
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbdab081ed70366c0800000000000000
+      internalID: -4151465781037912641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_15
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a3914bead0514af0800000000000000
+      internalID: -413960789561338973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_16
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 11
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffd859e45771f790800000000000000
+      internalID: -7498080698019291139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_17
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 489717d31dfc41b70800000000000000
+      internalID: 8868942063785310596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_18
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8d68e3c384a0da80800000000000000
+      internalID: -8444068415485219443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_19
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 11
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf89a8aa151340970800000000000000
+      internalID: 8720149005319444731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_20
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86cb048a371beeba0800000000000000
+      internalID: -6057709338464568216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_21
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 19
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c68c082a2ae5ac30800000000000000
+      internalID: 4370156480214369991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_22
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 0
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d327bd3348807e050800000000000000
+      internalID: 5829637606553121341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_23
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 13
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691c3b5cbbf3f5d60800000000000000
+      internalID: 7881087948629983638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_24
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a78f48dfca025c0800000000000000
+      internalID: -4242200644125427128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_25
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 17
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a52e2fb15edee30800000000000000
+      internalID: 4534532308033755717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_26
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e4b58ae21e36d30800000000000000
+      internalID: 4423626849517260446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_27
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 11
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36037ebffdd23a80800000000000000
+      internalID: -8488478257158355393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_28
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dac90f5e18be3260800000000000000
+      internalID: 7079298104856005330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_29
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 0
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22284df413ea953a0800000000000000
+      internalID: -6676113445784092126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_30
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 7
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa1c9aee6ae7c55a0800000000000000
+      internalID: -6531206104160288337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_31
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 13
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d8d57144558f4430800000000000000
+      internalID: 3769378010054383828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_32
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 0
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69aaa977c79b59210800000000000000
+      internalID: 1339180408446298774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_33
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 0
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a883bdf76719c70800000000000000
+      internalID: 8976085823836949137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_34
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 7
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18919072ad8f5c550800000000000000
+      internalID: 6180619679477340545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_35
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 11
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d75ed31d8bff4280800000000000000
+      internalID: -9056743742276479015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_36
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 0
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f72e4de40cbd590800000000000000
+      internalID: -7648308097347059836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_37
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 0
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03e54964df70d5fe0800000000000000
+      internalID: -1198793141418435024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_38
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 7
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce855fc78114fbf0800000000000000
+      internalID: -291588800875491648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: debuff_venom_48_39
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 0
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d23ca5633b1674c50800000000000000
+      internalID: 6649390797174784813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      debuff_venom_48_0: 2363580305725674565
+      debuff_venom_48_1: -5616481367698795308
+      debuff_venom_48_10: 4693756568182573524
+      debuff_venom_48_11: -7899783800218326036
+      debuff_venom_48_12: -7807619550590080128
+      debuff_venom_48_13: -5423453053477616621
+      debuff_venom_48_14: -4151465781037912641
+      debuff_venom_48_15: -413960789561338973
+      debuff_venom_48_16: -7498080698019291139
+      debuff_venom_48_17: 8868942063785310596
+      debuff_venom_48_18: -8444068415485219443
+      debuff_venom_48_19: 8720149005319444731
+      debuff_venom_48_2: 3477604273016406072
+      debuff_venom_48_20: -6057709338464568216
+      debuff_venom_48_21: 4370156480214369991
+      debuff_venom_48_22: 5829637606553121341
+      debuff_venom_48_23: 7881087948629983638
+      debuff_venom_48_24: -4242200644125427128
+      debuff_venom_48_25: 4534532308033755717
+      debuff_venom_48_26: 4423626849517260446
+      debuff_venom_48_27: -8488478257158355393
+      debuff_venom_48_28: 7079298104856005330
+      debuff_venom_48_29: -6676113445784092126
+      debuff_venom_48_3: -1472318109276117006
+      debuff_venom_48_30: -6531206104160288337
+      debuff_venom_48_31: 3769378010054383828
+      debuff_venom_48_32: 1339180408446298774
+      debuff_venom_48_33: 8976085823836949137
+      debuff_venom_48_34: 6180619679477340545
+      debuff_venom_48_35: -9056743742276479015
+      debuff_venom_48_36: -7648308097347059836
+      debuff_venom_48_37: -1198793141418435024
+      debuff_venom_48_38: -291588800875491648
+      debuff_venom_48_39: 6649390797174784813
+      debuff_venom_48_4: 3388709698892891255
+      debuff_venom_48_5: -9070287991640885845
+      debuff_venom_48_6: 9127303021226717989
+      debuff_venom_48_7: 6624530188953615956
+      debuff_venom_48_8: 5240813014566727190
+      debuff_venom_48_9: -6833233684782975081
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

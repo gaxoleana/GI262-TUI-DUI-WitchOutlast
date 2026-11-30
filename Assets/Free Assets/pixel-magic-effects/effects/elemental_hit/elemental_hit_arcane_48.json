@@ -1,0 +1,105 @@
+{
+ "name": "elemental_hit",
+ "effect": "elemental_hit",
+ "title": "Elemental hit",
+ "variant": "arcane",
+ "size": 48,
+ "image": "elemental_hit_arcane_48.png",
+ "image_size": [
+  384,
+  48
+ ],
+ "frame_width": 48,
+ "frame_height": 48,
+ "frames": 8,
+ "columns": 8,
+ "rows": 1,
+ "fps": 16,
+ "frame_duration_ms": 62,
+ "loop": false,
+ "play": "once, then remove",
+ "pivot": [
+  24,
+  24
+ ],
+ "pivot_note": "centre of the effect",
+ "palette": [
+  "#2e1452",
+  "#682aa2",
+  "#aa54e2",
+  "#e29cff",
+  "#fceaff"
+ ],
+ "frame_rects": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 48,
+   "h": 48,
+   "duration_ms": 62
+  },
+  {
+   "x": 48,
+   "y": 0,
+   "w": 48,
+   "h": 48,
+   "duration_ms": 62
+  },
+  {
+   "x": 96,
+   "y": 0,
+   "w": 48,
+   "h": 48,
+   "duration_ms": 62
+  },
+  {
+   "x": 144,
+   "y": 0,
+   "w": 48,
+   "h": 48,
+   "duration_ms": 62
+  },
+  {
+   "x": 192,
+   "y": 0,
+   "w": 48,
+   "h": 48,
+   "duration_ms": 62
+  },
+  {
+   "x": 240,
+   "y": 0,
+   "w": 48,
+   "h": 48,
+   "duration_ms": 62
+  },
+  {
+   "x": 288,
+   "y": 0,
+   "w": 48,
+   "h": 48,
+   "duration_ms": 62
+  },
+  {
+   "x": 336,
+   "y": 0,
+   "w": 48,
+   "h": 48,
+   "duration_ms": 62
+  }
+ ],
+ "phases": {
+  "anticipation": [
+   0,
+   0
+  ],
+  "peak": [
+   1,
+   2
+  ],
+  "dissipation": [
+   3,
+   7
+  ]
+ }
+}

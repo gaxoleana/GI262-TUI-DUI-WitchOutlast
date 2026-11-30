@@ -1,0 +1,975 @@
+fileFormatVersion: 2
+guid: a3deac5695e351c4ea53dc1df0f9da1a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9111897536562319174
+    second: heal_sparkle_azure_64_0
+  - first:
+      213: -8060308648173815794
+    second: heal_sparkle_azure_64_1
+  - first:
+      213: -8849964197594823273
+    second: heal_sparkle_azure_64_2
+  - first:
+      213: 2301235455848725720
+    second: heal_sparkle_azure_64_3
+  - first:
+      213: -6519050817017432479
+    second: heal_sparkle_azure_64_4
+  - first:
+      213: 4761947874560210992
+    second: heal_sparkle_azure_64_5
+  - first:
+      213: 919671950624208996
+    second: heal_sparkle_azure_64_6
+  - first:
+      213: -7179023565304223681
+    second: heal_sparkle_azure_64_7
+  - first:
+      213: 5501699416097358662
+    second: heal_sparkle_azure_64_8
+  - first:
+      213: 7866242464297897223
+    second: heal_sparkle_azure_64_9
+  - first:
+      213: -6357730430801058370
+    second: heal_sparkle_azure_64_10
+  - first:
+      213: -3265388055068600968
+    second: heal_sparkle_azure_64_11
+  - first:
+      213: 7637001965909251114
+    second: heal_sparkle_azure_64_12
+  - first:
+      213: 43590702104390288
+    second: heal_sparkle_azure_64_13
+  - first:
+      213: 217305344286978842
+    second: heal_sparkle_azure_64_14
+  - first:
+      213: -1818339833639958157
+    second: heal_sparkle_azure_64_15
+  - first:
+      213: 5647410235620802630
+    second: heal_sparkle_azure_64_16
+  - first:
+      213: -8303557507621000360
+    second: heal_sparkle_azure_64_17
+  - first:
+      213: 429023749940877352
+    second: heal_sparkle_azure_64_18
+  - first:
+      213: 981467167386258223
+    second: heal_sparkle_azure_64_19
+  - first:
+      213: -1282290994391533411
+    second: heal_sparkle_azure_64_20
+  - first:
+      213: -1816229499494934115
+    second: heal_sparkle_azure_64_21
+  - first:
+      213: -3519749100928350183
+    second: heal_sparkle_azure_64_22
+  - first:
+      213: -54851512106369828
+    second: heal_sparkle_azure_64_23
+  - first:
+      213: 6100741204701422600
+    second: heal_sparkle_azure_64_24
+  - first:
+      213: -6995961081168019694
+    second: heal_sparkle_azure_64_25
+  - first:
+      213: 4073569642296977701
+    second: heal_sparkle_azure_64_26
+  - first:
+      213: -1399350729558580611
+    second: heal_sparkle_azure_64_27
+  - first:
+      213: -5217764001509433829
+    second: heal_sparkle_azure_64_28
+  - first:
+      213: -1584065771975040135
+    second: heal_sparkle_azure_64_29
+  - first:
+      213: 6470445739845992356
+    second: heal_sparkle_azure_64_30
+  - first:
+      213: 7230873404113166835
+    second: heal_sparkle_azure_64_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_0
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 45
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab03277a7790c8180800000000000000
+      internalID: -9111897536562319174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_1
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 47
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0837956df7042090800000000000000
+      internalID: -8060308648173815794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_2
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 34
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7958f6f837c9e2580800000000000000
+      internalID: -8849964197594823273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_3
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 37
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dcb5626471afef10800000000000000
+      internalID: 2301235455848725720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_4
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 36
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 166b4f242dda785a0800000000000000
+      internalID: -6519050817017432479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_5
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 39
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 038761eac56d51240800000000000000
+      internalID: 4761947874560210992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_6
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 40
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468b8d634c453cc00800000000000000
+      internalID: 919671950624208996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_7
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 40
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3822eb7a1cfe5c90800000000000000
+      internalID: -7179023565304223681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_8
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 2
+        width: 141
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643057d3876f95c40800000000000000
+      internalID: 5501699416097358662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_9
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 39
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70dc19918d18a2d60800000000000000
+      internalID: 7866242464297897223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_10
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 32
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5696e9bddc4c7a0800000000000000
+      internalID: -6357730430801058370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_11
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 38
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87515db5dd20fa2d0800000000000000
+      internalID: -3265388055068600968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_12
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 28
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a241bfe43d41cf960800000000000000
+      internalID: 7637001965909251114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_13
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 36
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a217a338dda9000800000000000000
+      internalID: 43590702104390288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_14
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 0
+        width: 46
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13f40e2f06040300800000000000000
+      internalID: 217305344286978842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_15
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 37
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37982f62e85f3c6e0800000000000000
+      internalID: -1818339833639958157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_16
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 35
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640451320b1af5e40800000000000000
+      internalID: 5647410235620802630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_17
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 30
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85be832e076d3cc80800000000000000
+      internalID: -8303557507621000360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_18
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 0
+        width: 96
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8289e67d3d234f500800000000000000
+      internalID: 429023749940877352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_19
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 0
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b44ce403fde9d00800000000000000
+      internalID: 981467167386258223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_20
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 22
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d983c9c6223643ee0800000000000000
+      internalID: -1282290994391533411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_21
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 0
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d99d40c94e47bc6e0800000000000000
+      internalID: -1816229499494934115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_22
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 0
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9184aa457d6572fc0800000000000000
+      internalID: -3519749100928350183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_23
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 0
+        width: 46
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdcb18127d02d3ff0800000000000000
+      internalID: -54851512106369828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_24
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 17
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80421d47dcf2aa450800000000000000
+      internalID: 6100741204701422600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_25
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 0
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21fb58e767a59ee90800000000000000
+      internalID: -6995961081168019694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_26
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 0
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5292de8c10a388830800000000000000
+      internalID: 4073569642296977701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_27
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 0
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d722a70fce1849ce0800000000000000
+      internalID: -1399350729558580611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_28
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 20
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e95381947c697b0800000000000000
+      internalID: -5217764001509433829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_29
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 0
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 973a298b294440ae0800000000000000
+      internalID: -1584065771975040135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_30
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 0
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4afb5f55e14abc950800000000000000
+      internalID: 6470445739845992356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_sparkle_azure_64_31
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 23
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f12cfbdc09395460800000000000000
+      internalID: 7230873404113166835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      heal_sparkle_azure_64_0: -9111897536562319174
+      heal_sparkle_azure_64_1: -8060308648173815794
+      heal_sparkle_azure_64_10: -6357730430801058370
+      heal_sparkle_azure_64_11: -3265388055068600968
+      heal_sparkle_azure_64_12: 7637001965909251114
+      heal_sparkle_azure_64_13: 43590702104390288
+      heal_sparkle_azure_64_14: 217305344286978842
+      heal_sparkle_azure_64_15: -1818339833639958157
+      heal_sparkle_azure_64_16: 5647410235620802630
+      heal_sparkle_azure_64_17: -8303557507621000360
+      heal_sparkle_azure_64_18: 429023749940877352
+      heal_sparkle_azure_64_19: 981467167386258223
+      heal_sparkle_azure_64_2: -8849964197594823273
+      heal_sparkle_azure_64_20: -1282290994391533411
+      heal_sparkle_azure_64_21: -1816229499494934115
+      heal_sparkle_azure_64_22: -3519749100928350183
+      heal_sparkle_azure_64_23: -54851512106369828
+      heal_sparkle_azure_64_24: 6100741204701422600
+      heal_sparkle_azure_64_25: -6995961081168019694
+      heal_sparkle_azure_64_26: 4073569642296977701
+      heal_sparkle_azure_64_27: -1399350729558580611
+      heal_sparkle_azure_64_28: -5217764001509433829
+      heal_sparkle_azure_64_29: -1584065771975040135
+      heal_sparkle_azure_64_3: 2301235455848725720
+      heal_sparkle_azure_64_30: 6470445739845992356
+      heal_sparkle_azure_64_31: 7230873404113166835
+      heal_sparkle_azure_64_4: -6519050817017432479
+      heal_sparkle_azure_64_5: 4761947874560210992
+      heal_sparkle_azure_64_6: 919671950624208996
+      heal_sparkle_azure_64_7: -7179023565304223681
+      heal_sparkle_azure_64_8: 5501699416097358662
+      heal_sparkle_azure_64_9: 7866242464297897223
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

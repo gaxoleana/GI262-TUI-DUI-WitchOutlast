@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: 4c2c11461cf69584e92de4b94df247c5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5074795024378451243
+    second: summon_circle_gold_64_0
+  - first:
+      213: -1813039224009929687
+    second: summon_circle_gold_64_1
+  - first:
+      213: -6791873223943126724
+    second: summon_circle_gold_64_2
+  - first:
+      213: 2186526071768255979
+    second: summon_circle_gold_64_3
+  - first:
+      213: -2123945117464235820
+    second: summon_circle_gold_64_4
+  - first:
+      213: -7294897412820681399
+    second: summon_circle_gold_64_5
+  - first:
+      213: 3675962817897779710
+    second: summon_circle_gold_64_6
+  - first:
+      213: 4986472590592220936
+    second: summon_circle_gold_64_7
+  - first:
+      213: 5724980644945108053
+    second: summon_circle_gold_64_8
+  - first:
+      213: 5840926594928533877
+    second: summon_circle_gold_64_9
+  - first:
+      213: 4303134466241681224
+    second: summon_circle_gold_64_10
+  - first:
+      213: 7668160433548745149
+    second: summon_circle_gold_64_11
+  - first:
+      213: -282835834773649442
+    second: summon_circle_gold_64_12
+  - first:
+      213: -7822030842253628606
+    second: summon_circle_gold_64_13
+  - first:
+      213: 7718569283549956827
+    second: summon_circle_gold_64_14
+  - first:
+      213: 6395904545665703693
+    second: summon_circle_gold_64_15
+  - first:
+      213: -2297224010790400795
+    second: summon_circle_gold_64_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: summon_circle_gold_64_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 10
+        width: 60
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5daa00010d4b299b0800000000000000
+      internalID: -5074795024378451243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_gold_64_1
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 10
+        width: 60
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92cc9018e6ac6d6e0800000000000000
+      internalID: -1813039224009929687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_gold_64_2
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 10
+        width: 60
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c310267a94b6eb1a0800000000000000
+      internalID: -6791873223943126724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_gold_64_3
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 10
+        width: 60
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed80e7a0e9185e10800000000000000
+      internalID: 2186526071768255979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_gold_64_4
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 10
+        width: 60
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d07e173b2b3682e0800000000000000
+      internalID: -2123945117464235820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_gold_64_5
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 10
+        width: 60
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d38ebf37153ca90800000000000000
+      internalID: -7294897412820681399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_gold_64_6
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 10
+        width: 60
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef15750f4b4a30330800000000000000
+      internalID: 3675962817897779710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_gold_64_7
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 10
+        width: 68
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f9874d662833540800000000000000
+      internalID: 4986472590592220936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_gold_64_8
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 10
+        width: 60
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55c90f77097337f40800000000000000
+      internalID: 5724980644945108053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_gold_64_9
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 10
+        width: 60
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571e8d1aac32f0150800000000000000
+      internalID: 5840926594928533877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_gold_64_10
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 10
+        width: 60
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84753118ffdc7bb30800000000000000
+      internalID: 4303134466241681224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_gold_64_11
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 10
+        width: 60
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9d0626947ca6a60800000000000000
+      internalID: 7668160433548745149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_gold_64_12
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 10
+        width: 60
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed7c09a8e4a231cf0800000000000000
+      internalID: -282835834773649442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_gold_64_13
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 11
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ba2515460927390800000000000000
+      internalID: -7822030842253628606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_gold_64_14
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 10
+        width: 55
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda8c306edddd1b60800000000000000
+      internalID: 7718569283549956827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_gold_64_15
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 10
+        width: 60
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0fd5bd1c41d2c850800000000000000
+      internalID: 6395904545665703693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_circle_gold_64_16
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 10
+        width: 60
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec0753feee9e10e0800000000000000
+      internalID: -2297224010790400795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      summon_circle_gold_64_0: -5074795024378451243
+      summon_circle_gold_64_1: -1813039224009929687
+      summon_circle_gold_64_10: 4303134466241681224
+      summon_circle_gold_64_11: 7668160433548745149
+      summon_circle_gold_64_12: -282835834773649442
+      summon_circle_gold_64_13: -7822030842253628606
+      summon_circle_gold_64_14: 7718569283549956827
+      summon_circle_gold_64_15: 6395904545665703693
+      summon_circle_gold_64_16: -2297224010790400795
+      summon_circle_gold_64_2: -6791873223943126724
+      summon_circle_gold_64_3: 2186526071768255979
+      summon_circle_gold_64_4: -2123945117464235820
+      summon_circle_gold_64_5: -7294897412820681399
+      summon_circle_gold_64_6: 3675962817897779710
+      summon_circle_gold_64_7: 4986472590592220936
+      summon_circle_gold_64_8: 5724980644945108053
+      summon_circle_gold_64_9: 5840926594928533877
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

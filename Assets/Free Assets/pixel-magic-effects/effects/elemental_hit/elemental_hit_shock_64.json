@@ -1,0 +1,105 @@
+{
+ "name": "elemental_hit",
+ "effect": "elemental_hit",
+ "title": "Elemental hit",
+ "variant": "shock",
+ "size": 64,
+ "image": "elemental_hit_shock_64.png",
+ "image_size": [
+  512,
+  64
+ ],
+ "frame_width": 64,
+ "frame_height": 64,
+ "frames": 8,
+ "columns": 8,
+ "rows": 1,
+ "fps": 16,
+ "frame_duration_ms": 62,
+ "loop": false,
+ "play": "once, then remove",
+ "pivot": [
+  32,
+  32
+ ],
+ "pivot_note": "centre of the effect",
+ "palette": [
+  "#5c3e16",
+  "#c08e20",
+  "#fad83e",
+  "#fff69a",
+  "#fffff2"
+ ],
+ "frame_rects": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "duration_ms": 62
+  },
+  {
+   "x": 64,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "duration_ms": 62
+  },
+  {
+   "x": 128,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "duration_ms": 62
+  },
+  {
+   "x": 192,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "duration_ms": 62
+  },
+  {
+   "x": 256,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "duration_ms": 62
+  },
+  {
+   "x": 320,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "duration_ms": 62
+  },
+  {
+   "x": 384,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "duration_ms": 62
+  },
+  {
+   "x": 448,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "duration_ms": 62
+  }
+ ],
+ "phases": {
+  "anticipation": [
+   0,
+   0
+  ],
+  "peak": [
+   1,
+   2
+  ],
+  "dissipation": [
+   3,
+   7
+  ]
+ }
+}

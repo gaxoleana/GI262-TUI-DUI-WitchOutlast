@@ -1,0 +1,845 @@
+fileFormatVersion: 2
+guid: a3ff3eeb3aac8ef43a27532c1d8558f5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3059136959069991607
+    second: holy_beam_rose_64_0
+  - first:
+      213: 7353812191860668180
+    second: holy_beam_rose_64_1
+  - first:
+      213: -4158844627785940228
+    second: holy_beam_rose_64_2
+  - first:
+      213: -4533192405342276582
+    second: holy_beam_rose_64_3
+  - first:
+      213: -8998847335241830900
+    second: holy_beam_rose_64_4
+  - first:
+      213: 8366214890638705895
+    second: holy_beam_rose_64_5
+  - first:
+      213: -2339708899465243277
+    second: holy_beam_rose_64_6
+  - first:
+      213: -3119340606414300102
+    second: holy_beam_rose_64_7
+  - first:
+      213: -6523661611347015087
+    second: holy_beam_rose_64_8
+  - first:
+      213: 1035539934760221433
+    second: holy_beam_rose_64_9
+  - first:
+      213: 5977019094899824858
+    second: holy_beam_rose_64_10
+  - first:
+      213: 7938479953129855110
+    second: holy_beam_rose_64_11
+  - first:
+      213: -4241538562847557667
+    second: holy_beam_rose_64_12
+  - first:
+      213: -4654687987601095709
+    second: holy_beam_rose_64_13
+  - first:
+      213: -964317435872180705
+    second: holy_beam_rose_64_14
+  - first:
+      213: -6926082317775289265
+    second: holy_beam_rose_64_15
+  - first:
+      213: 8729479962086580752
+    second: holy_beam_rose_64_16
+  - first:
+      213: -2749174992773836443
+    second: holy_beam_rose_64_17
+  - first:
+      213: -8234080127000354785
+    second: holy_beam_rose_64_18
+  - first:
+      213: -9089096197248386828
+    second: holy_beam_rose_64_19
+  - first:
+      213: 4140589528990431747
+    second: holy_beam_rose_64_20
+  - first:
+      213: -2903645846655069456
+    second: holy_beam_rose_64_21
+  - first:
+      213: -6645272546335751543
+    second: holy_beam_rose_64_22
+  - first:
+      213: 1779970341620315334
+    second: holy_beam_rose_64_23
+  - first:
+      213: 352052305142023345
+    second: holy_beam_rose_64_24
+  - first:
+      213: 631527792209827212
+    second: holy_beam_rose_64_25
+  - first:
+      213: 4889681254243878537
+    second: holy_beam_rose_64_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: holy_beam_rose_64_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 55
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d4d5bc423cb85d0800000000000000
+      internalID: -3059136959069991607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_rose_64_1
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 3
+        width: 71
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 417bac0f93dfd0660800000000000000
+      internalID: 7353812191860668180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_rose_64_2
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 1
+        width: 18
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf207c478d0d846c0800000000000000
+      internalID: -4158844627785940228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_rose_64_3
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 0
+        width: 30
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a143315768dd611c0800000000000000
+      internalID: -4533192405342276582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_rose_64_4
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 0
+        width: 40
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ea0fac60cad1380800000000000000
+      internalID: -8998847335241830900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_rose_64_5
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 4
+        width: 24
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e48a1fed14ca1470800000000000000
+      internalID: 8366214890638705895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_rose_64_6
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 4
+        width: 26
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 375dd89f62fa78fd0800000000000000
+      internalID: -2339708899465243277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_rose_64_7
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 4
+        width: 24
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c5935de30e5b4d0800000000000000
+      internalID: -3119340606414300102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_rose_64_8
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 4
+        width: 32
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a0fcc045c4775a0800000000000000
+      internalID: -6523661611347015087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_rose_64_9
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 4
+        width: 32
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fa3d1a851afe5e00800000000000000
+      internalID: 1035539934760221433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_rose_64_10
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 0
+        width: 123
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad81b3ff233a2f250800000000000000
+      internalID: 5977019094899824858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_rose_64_11
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 32
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6885dde15752b2e60800000000000000
+      internalID: 7938479953129855110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_rose_64_12
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 35
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd7b95456270325c0800000000000000
+      internalID: -4241538562847557667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_rose_64_13
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 38
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e342c6dfe9376fb0800000000000000
+      internalID: -4654687987601095709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_rose_64_14
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 20
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f168f18b66e0e92f0800000000000000
+      internalID: -964317435872180705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_rose_64_15
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 26
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44c3e3f3dc91ef90800000000000000
+      internalID: -6926082317775289265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_rose_64_16
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 26
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 012af0656c7552970800000000000000
+      internalID: 8729479962086580752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_rose_64_17
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 28
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 561145ae8e7f8d9d0800000000000000
+      internalID: -2749174992773836443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_rose_64_18
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 0
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f106a0220cbaabd80800000000000000
+      internalID: -8234080127000354785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_rose_64_19
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 0
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f8f7a92a2b0dd180800000000000000
+      internalID: -9089096197248386828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_rose_64_20
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 0
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a3d242d34567930800000000000000
+      internalID: 4140589528990431747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_rose_64_21
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 0
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f216949c7d24b7d0800000000000000
+      internalID: -2903645846655069456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_rose_64_22
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 0
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9828008c3df37c3a0800000000000000
+      internalID: -6645272546335751543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_rose_64_23
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 0
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c472035899b3b810800000000000000
+      internalID: 1779970341620315334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_rose_64_24
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 0
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b4095ec4bdb2e400800000000000000
+      internalID: 352052305142023345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_rose_64_25
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 0
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8514785e23a3c800800000000000000
+      internalID: 631527792209827212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_beam_rose_64_26
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 0
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 986c710b133abd340800000000000000
+      internalID: 4889681254243878537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      holy_beam_rose_64_0: -3059136959069991607
+      holy_beam_rose_64_1: 7353812191860668180
+      holy_beam_rose_64_10: 5977019094899824858
+      holy_beam_rose_64_11: 7938479953129855110
+      holy_beam_rose_64_12: -4241538562847557667
+      holy_beam_rose_64_13: -4654687987601095709
+      holy_beam_rose_64_14: -964317435872180705
+      holy_beam_rose_64_15: -6926082317775289265
+      holy_beam_rose_64_16: 8729479962086580752
+      holy_beam_rose_64_17: -2749174992773836443
+      holy_beam_rose_64_18: -8234080127000354785
+      holy_beam_rose_64_19: -9089096197248386828
+      holy_beam_rose_64_2: -4158844627785940228
+      holy_beam_rose_64_20: 4140589528990431747
+      holy_beam_rose_64_21: -2903645846655069456
+      holy_beam_rose_64_22: -6645272546335751543
+      holy_beam_rose_64_23: 1779970341620315334
+      holy_beam_rose_64_24: 352052305142023345
+      holy_beam_rose_64_25: 631527792209827212
+      holy_beam_rose_64_26: 4889681254243878537
+      holy_beam_rose_64_3: -4533192405342276582
+      holy_beam_rose_64_4: -8998847335241830900
+      holy_beam_rose_64_5: 8366214890638705895
+      holy_beam_rose_64_6: -2339708899465243277
+      holy_beam_rose_64_7: -3119340606414300102
+      holy_beam_rose_64_8: -6523661611347015087
+      holy_beam_rose_64_9: 1035539934760221433
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
