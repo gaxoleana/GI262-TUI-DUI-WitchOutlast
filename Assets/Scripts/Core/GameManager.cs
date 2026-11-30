@@ -79,6 +79,7 @@ public class GameManager : MonoBehaviour
         isRunning = true;
         player.SetMovementEnabled(true);
         player.SetWeaponsEnabled(true);
+        enemySpawner.ResetRun();
         enemySpawner.StartSpawning();
 
         if (RunStarted != null)
@@ -150,6 +151,7 @@ public class GameManager : MonoBehaviour
         }
 
         isRunning = false;
+        player.Buffs.ClearBuffs();
 
         if (isPaused)
         {

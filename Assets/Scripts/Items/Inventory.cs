@@ -9,7 +9,7 @@ public class Inventory : MonoBehaviour
     [SerializeField] private Player player;
     [SerializeField] private GameManager gameManager;
     [SerializeField, Min(1)] private int capacity = 3;
-    [SerializeField] private List<ItemData> items = new List<ItemData>();
+    private readonly List<Item> items = new List<Item>();
 
     private InputAction useItem1;
     private InputAction useItem2;
@@ -70,7 +70,7 @@ public class Inventory : MonoBehaviour
         }
     }
 
-    public ItemData GetItem(int index)
+    public Item GetItem(int index)
     {
         if (index < 0 || index >= items.Count)
         {
@@ -80,21 +80,22 @@ public class Inventory : MonoBehaviour
         return items[index];
     }
 
-    public bool TryAdd(ItemData item)
+    public bool TryAdd(Item item)
     {
-        if (item == null || !CanUseItems || items.Count >= capacity)
+        if (item == null || item.IsStored || !item.gameObject.scene.IsValid() || !CanUseItems || items.Count >= capacity)
         {
             return false;
         }
 
         items.Add(item);
+        item.Store(this);
         Changed?.Invoke();
         return true;
     }
 
     public bool UseItem(int index)
     {
-        ItemData item = GetItem(index);
+        Item item = GetItem(index);
 
         if (!CanUseItem(index))
         {
@@ -103,21 +104,22 @@ public class Inventory : MonoBehaviour
 
         items.RemoveAt(index);
         item.Use(player);
+        Destroy(item.gameObject);
         Changed?.Invoke();
         return true;
     }
 
     public bool CanUseItem(int index)
     {
-        ItemData item = GetItem(index);
+        Item item = GetItem(index);
         return item != null && item.CanUseManually && CanUseItems;
     }
 
     public bool HasKey(int keyId)
     {
-        foreach (ItemData item in items)
+        foreach (Item item in items)
         {
-            if (item is KeyData key && key.KeyId == keyId)
+            if (item is KeyItem key && key.KeyId == keyId)
             {
                 return true;
             }
@@ -135,9 +137,10 @@ public class Inventory : MonoBehaviour
 
         for (int i = 0; i < items.Count; i++)
         {
-            if (items[i] is KeyData key && key.KeyId == keyId)
+            if (items[i] is KeyItem key && key.KeyId == keyId)
             {
                 items.RemoveAt(i);
+                Destroy(key.gameObject);
                 Changed?.Invoke();
                 return true;
             }
@@ -148,6 +151,14 @@ public class Inventory : MonoBehaviour
 
     private void ClearItems()
     {
+        foreach (Item item in items)
+        {
+            if (item != null)
+            {
+                Destroy(item.gameObject);
+            }
+        }
+
         items.Clear();
         Changed?.Invoke();
     }

@@ -1,7 +1,6 @@
 using UnityEngine;
 
-[CreateAssetMenu(menuName = "Witch Outlast/Items/Healing Potion")]
-public class HealingPotion : ItemData
+public class HealingPotion : Item
 {
     [SerializeField, Min(1)] private int healAmount = 50;
 

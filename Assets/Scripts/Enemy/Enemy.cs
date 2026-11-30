@@ -5,6 +5,11 @@ public abstract class Enemy : MonoBehaviour
 {
     public static event System.Action Killed;
 
+    [SerializeField] private bool spriteFacesRight = true;
+    private Animator animator;
+    private SpriteRenderer spriteRenderer;
+
+
     [SerializeField] private Transform player;
     [SerializeField] private float moveSpeed = 1f;
     [SerializeField] private int baseHealth = 100;
@@ -53,6 +58,8 @@ public abstract class Enemy : MonoBehaviour
         currentHealth = Mathf.Max(1, Mathf.CeilToInt(baseHealth * HealthMultiplier));
         currentDamage = baseDamage;
         enemyBody = GetComponent<Rigidbody2D>();
+        animator = GetComponent<Animator>();
+        spriteRenderer = GetComponent<SpriteRenderer>();
     }
 
     public void Initialize(Transform playerTarget, int health, int damage)
@@ -103,9 +110,45 @@ public abstract class Enemy : MonoBehaviour
         enemyBody.linearVelocity = Vector2.zero;
     }
 
+    private void LateUpdate()
+    {
+        UpdateFacingDirection();
+
+        if (animator != null)
+        {
+            bool isWalking = CurrentHealth > 0 && Time.timeScale > 0f
+                && enemyBody.linearVelocity.sqrMagnitude > 0.001f;
+            animator.SetBool("isWalk", isWalking);
+        }
+    }
+
+    private void UpdateFacingDirection()
+    {
+        if (spriteRenderer == null || CurrentHealth <= 0 || Time.timeScale <= 0f)
+        {
+            return;
+        }
+
+        float horizontalSpeed = enemyBody.linearVelocity.x;
+
+        if (horizontalSpeed > 0.01f)
+        {
+            spriteRenderer.flipX = !spriteFacesRight;
+        }
+        else if (horizontalSpeed < -0.01f)
+        {
+            spriteRenderer.flipX = spriteFacesRight;
+        }
+    }
+
     protected virtual void OnDisable()
     {
         enemyBody.linearVelocity = Vector2.zero;
+
+        if (animator != null)
+        {
+            animator.SetBool("isWalk", false);
+        }
     }
 
     protected void OnTriggerStay2D(Collider2D other)
@@ -123,7 +166,7 @@ public abstract class Enemy : MonoBehaviour
         }
     }
 
-    public void TakeDamage(int damage)
+    public virtual void TakeDamage(int damage)
     {
         if (damage <= 0 || currentHealth <= 0)
         {
@@ -131,6 +174,11 @@ public abstract class Enemy : MonoBehaviour
         }
 
         currentHealth = Mathf.Max(0, currentHealth - damage);
+
+        if (animator != null && currentHealth > 0)
+        {
+            animator.SetTrigger("isHurt");
+        }
 
         if (currentHealth == 0)
         {

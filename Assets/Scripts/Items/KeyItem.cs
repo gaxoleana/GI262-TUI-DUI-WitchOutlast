@@ -1,7 +1,6 @@
 using UnityEngine;
 
-[CreateAssetMenu(menuName = "Items/Key")]
-public class KeyData : ItemData
+public class KeyItem : Item
 {
     [SerializeField, Min(1)] private int keyId = 1;
 

@@ -27,6 +27,11 @@ public abstract class Weapon : MonoBehaviour
         get { return 1f / Mathf.Max(0.01f, attackSpeed); }
     }
 
+    protected virtual float AttackProgressSpeed
+    {
+        get { return player.AttackSpeedMultiplier; }
+    }
+
     public int WeaponLevel
     {
         get { return weaponLevel; }
@@ -98,7 +103,7 @@ public abstract class Weapon : MonoBehaviour
             return;
         }
 
-        attackTimer -= Time.deltaTime;
+        attackTimer -= Time.deltaTime * AttackProgressSpeed;
 
         if (attackTimer <= 0f)
         {

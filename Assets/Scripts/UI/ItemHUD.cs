@@ -8,15 +8,18 @@ public class ItemHUD : MonoBehaviour
     [SerializeField] private Image[] icons;
     [SerializeField] private Button[] buttons;
     private UnityAction[] clickActions;
+    private Color[] defaultDisabledColors;
 
     private void Awake()
     {
         clickActions = new UnityAction[buttons.Length];
+        defaultDisabledColors = new Color[buttons.Length];
 
         for (int i = 0; i < buttons.Length; i++)
         {
             int slotIndex = i;
             clickActions[i] = () => inventory.UseItem(slotIndex);
+            defaultDisabledColors[i] = buttons[i].colors.disabledColor;
         }
     }
 
@@ -46,12 +49,13 @@ public class ItemHUD : MonoBehaviour
     {
         for (int i = 0; i < icons.Length; i++)
         {
-            ItemData item = inventory.GetItem(i);
+            Item item = inventory.GetItem(i);
             icons[i].enabled = item != null;
 
             if (item != null)
             {
                 icons[i].sprite = item.Icon;
+                icons[i].preserveAspect = true;
             }
         }
     }
@@ -60,6 +64,12 @@ public class ItemHUD : MonoBehaviour
     {
         for (int i = 0; i < buttons.Length; i++)
         {
+            Item item = inventory.GetItem(i);
+            ColorBlock colors = buttons[i].colors;
+            colors.disabledColor = item != null && !item.CanUseManually
+                ? colors.normalColor
+                : defaultDisabledColors[i];
+            buttons[i].colors = colors;
             buttons[i].interactable = inventory.CanUseItem(i);
         }
     }

@@ -20,15 +20,16 @@ public class LevelUpManager : MonoBehaviour
     [SerializeField] private TMP_Text acidSpitName;
 
     private int pendingUpgrades;
+    private int pendingMaxUpgrades;
 
     public int PendingUpgrades
     {
-        get { return pendingUpgrades; }
+        get { return pendingUpgrades + pendingMaxUpgrades; }
     }
 
     public bool IsChoosingUpgrade
     {
-        get { return pendingUpgrades > 0 && upgradePanel.activeSelf; }
+        get { return PendingUpgrades > 0 && upgradePanel.activeSelf; }
     }
 
     private void Awake()
@@ -73,7 +74,7 @@ public class LevelUpManager : MonoBehaviour
 
     public void ShowUpgradeChoices()
     {
-        if (pendingUpgrades <= 0 || !HasAvailableUpgrades() || !gameManager.IsRunning || player.CurrentHealth <= 0)
+        if (PendingUpgrades <= 0 || !HasAvailableUpgrades() || !gameManager.IsRunning || player.CurrentHealth <= 0)
         {
             FinishChoices();
             return;
@@ -109,6 +110,33 @@ public class LevelUpManager : MonoBehaviour
         ChooseUpgrade(staff);
     }
 
+    public bool QueueMaxWeaponUpgrade(Player recipient)
+    {
+        if (recipient != player || !gameManager.IsRunning || player.CurrentHealth <= 0 || !HasAvailableUpgrades())
+        {
+            return false;
+        }
+
+        int availableWeapons = 0;
+
+        foreach (Weapon weapon in new Weapon[] { staff, fireSpell, acidSpit })
+        {
+            if (weapon != null && weapon.CanUpgrade)
+            {
+                availableWeapons++;
+            }
+        }
+
+        if (pendingMaxUpgrades >= availableWeapons)
+        {
+            return false;
+        }
+
+        pendingMaxUpgrades++;
+        ShowUpgradeChoices();
+        return IsChoosingUpgrade;
+    }
+
     public void ChooseFireSpellUpgrade()
     {
         ChooseUpgrade(fireSpell);
@@ -139,6 +167,10 @@ public class LevelUpManager : MonoBehaviour
         {
             title.text = weapon.DisplayName + " LV " + weapon.WeaponLevel + " MAX";
         }
+        else if (pendingMaxUpgrades > 0)
+        {
+            title.text = weapon.DisplayName + " LV " + weapon.WeaponLevel + " > LV " + weapon.MaxLevel + " MAX";
+        }
         else if (!weapon.IsUnlocked)
         {
             title.text = "Learn " + weapon.DisplayName + " LV 1";
@@ -156,12 +188,24 @@ public class LevelUpManager : MonoBehaviour
             return;
         }
 
-        if (!upgradeManager.UpgradeWeapon(weapon))
+        bool isMaxUpgrade = pendingMaxUpgrades > 0;
+        bool upgraded = isMaxUpgrade
+            ? upgradeManager.MaxUpgradeWeapon(weapon)
+            : upgradeManager.UpgradeWeapon(weapon);
+
+        if (!upgraded)
         {
             return;
         }
 
-        pendingUpgrades--;
+        if (isMaxUpgrade)
+        {
+            pendingMaxUpgrades--;
+        }
+        else
+        {
+            pendingUpgrades--;
+        }
         ShowUpgradeChoices();
     }
 
@@ -174,6 +218,7 @@ public class LevelUpManager : MonoBehaviour
     private void ResetChoices()
     {
         pendingUpgrades = 0;
+        pendingMaxUpgrades = 0;
 
         if (upgradePanel != null)
         {

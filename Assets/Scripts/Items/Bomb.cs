@@ -1,8 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-[CreateAssetMenu(menuName = "Witch Outlast/Items/Bomb")]
-public class Bomb : ItemData
+public class Bomb : Item
 {
     [SerializeField, Min(1)] private int damage = 100;
     [SerializeField, Min(0.1f)] private float radius = 3f;

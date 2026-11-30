@@ -13,6 +13,8 @@ public class FireballOrbit : MonoBehaviour
     private float remainingTime;
     private int damage;
     private readonly Dictionary<Enemy, float> nextHitTimes = new Dictionary<Enemy, float>();
+    private readonly List<Enemy> expiredHitEnemies = new List<Enemy>();
+    private float cleanupTimer;
 
     public void Initialize(FireSpell weapon, Transform center, float startingAngle, float orbitRadius, float duration, int hitDamage)
     {
@@ -38,16 +40,20 @@ public class FireballOrbit : MonoBehaviour
             return;
         }
 
-        remainingTime -= Time.deltaTime;
-
-        if (remainingTime <= 0f)
+        if (!owner.IsPermanent)
         {
-            Destroy(gameObject);
-            return;
+            remainingTime -= Time.deltaTime;
+
+            if (remainingTime <= 0f)
+            {
+                Destroy(gameObject);
+                return;
+            }
         }
 
         angle += angularSpeed * Time.deltaTime;
         UpdatePosition();
+        ClearExpiredHitTimes();
         Collider2D[] hits = Physics2D.OverlapCircleAll(transform.position, hitRadius, LayerMask.GetMask("Enemy"));
 
         foreach (Collider2D hit in hits)
@@ -74,5 +80,33 @@ public class FireballOrbit : MonoBehaviour
         float radians = angle * Mathf.Deg2Rad;
         Vector3 offset = new Vector3(Mathf.Cos(radians), Mathf.Sin(radians), 0f) * radius;
         transform.position = target.position + offset;
+    }
+
+    private void ClearExpiredHitTimes()
+    {
+        cleanupTimer -= Time.deltaTime;
+
+        if (cleanupTimer > 0f)
+        {
+            return;
+        }
+
+        cleanupTimer = 1f;
+        expiredHitEnemies.Clear();
+
+        foreach (KeyValuePair<Enemy, float> hit in nextHitTimes)
+        {
+            if (Time.time >= hit.Value)
+            {
+                expiredHitEnemies.Add(hit.Key);
+            }
+        }
+
+        foreach (Enemy enemy in expiredHitEnemies)
+        {
+            nextHitTimes.Remove(enemy);
+        }
+
+        expiredHitEnemies.Clear();
     }
 }

@@ -2,7 +2,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using System.Collections.Generic;
 
-[RequireComponent(typeof(Rigidbody2D))]
+[RequireComponent(typeof(Rigidbody2D), typeof(BuffManager))]
 public class Player : MonoBehaviour
 {
     public event System.Action LeveledUp;
@@ -84,6 +84,8 @@ public class Player : MonoBehaviour
     private Animator animator;
     private Vector2 moveDirection;
     private bool movementEnabled;
+    public BuffManager Buffs { get; private set; }
+    public float AttackSpeedMultiplier { get { return Buffs.AttackSpeedMultiplier; } }
     private float nextDamageTime;
 
     /*
@@ -107,6 +109,7 @@ public class Player : MonoBehaviour
         */
 
         currentHealth = baseHealth;
+        Buffs = GetComponent<BuffManager>();
         ResetProgression();
         playerBody = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
@@ -159,7 +162,7 @@ public class Player : MonoBehaviour
 
         if (movementEnabled)
         {
-            Vector2 moveVelocity = moveDirection * moveSpeed;
+            Vector2 moveVelocity = moveDirection * moveSpeed * Buffs.SpeedMultiplier;
             playerBody.linearVelocity = moveVelocity;
         }
         else
@@ -213,6 +216,7 @@ public class Player : MonoBehaviour
 
     public void ResetProgression()
     {
+        Buffs.ClearBuffs();
         level = 1;
         currentExp = 0;
         expRequired = Mathf.Max(1, baseExpRequired);
@@ -274,6 +278,7 @@ public class Player : MonoBehaviour
 
         if (currentHealth == 0)
         {
+            Buffs.ClearBuffs();
             SetMovementEnabled(false);
             SetWeaponsEnabled(false);
         }

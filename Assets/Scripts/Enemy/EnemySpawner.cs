@@ -20,6 +20,8 @@ public class EnemySpawner : MonoBehaviour
 
     [SerializeField] private Enemy enemyPrefab;
     [SerializeField] private Enemy[] additionalEnemyPrefabs;
+    [SerializeField] private EnemyEndSession endSessionEnemyPrefab;
+    [SerializeField, Min(0f)] private float endSessionSpawnTime = 1800f;
     [SerializeField, Min(1f)] private float spawnChanceInterval = 300f;
     [SerializeField] private SpawnChances[] spawnChancesByStep =
     {
@@ -37,12 +39,25 @@ public class EnemySpawner : MonoBehaviour
     [SerializeField] private Camera gameCamera;
     [SerializeField] private SpriteRenderer floor;
     [SerializeField, Min(0.1f)] private float spawnInterval = 2f;
+    [SerializeField, Min(1f)] private float spawnIntervalStepDuration = 300f;
+    [SerializeField, Min(0f)] private float spawnIntervalDecreasePerStep = 0.25f;
+    [SerializeField, Min(0.1f)] private float minimumSpawnInterval = 0.5f;
     [SerializeField, Min(1)] private int maxEnemies = 20;
     [SerializeField, Min(0.1f)] private float spawnDistance = 1f;
     [SerializeField, Min(0.1f)] private float spawnBandWidth = 2f;
 
     private bool isSpawning;
     private float spawnTimer;
+    private bool hasSpawnedEndSessionEnemy;
+
+    public float GetSpawnInterval(float elapsedTime)
+    {
+        float initialInterval = Mathf.Max(0.1f, spawnInterval);
+        float minimumInterval = Mathf.Clamp(minimumSpawnInterval, 0.1f, initialInterval);
+        int step = Mathf.FloorToInt(Mathf.Max(0f, elapsedTime) / Mathf.Max(1f, spawnIntervalStepDuration));
+        float decrease = step * Mathf.Max(0f, spawnIntervalDecreasePerStep);
+        return Mathf.Max(minimumInterval, initialInterval - decrease);
+    }
 
     private void Update()
     {
@@ -51,24 +66,91 @@ public class EnemySpawner : MonoBehaviour
             return;
         }
 
+        SpawnEndSessionEnemy();
+        float currentInterval = GetSpawnInterval(gameManager.ElapsedTime);
+        spawnTimer = Mathf.Min(spawnTimer, currentInterval);
         spawnTimer -= Time.deltaTime;
 
         if (spawnTimer <= 0f)
         {
             SpawnEnemy();
-            spawnTimer = spawnInterval;
+            spawnTimer = currentInterval;
         }
     }
 
     public void StartSpawning()
     {
         isSpawning = true;
-        spawnTimer = spawnInterval;
+        spawnTimer = GetSpawnInterval(gameManager.ElapsedTime);
     }
 
     public void StopSpawning()
     {
         isSpawning = false;
+    }
+
+    public void ResetRun()
+    {
+        hasSpawnedEndSessionEnemy = false;
+    }
+
+    public EnemyEndSession SpawnEndSessionEnemy()
+    {
+        if (hasSpawnedEndSessionEnemy || !isSpawning || endSessionEnemyPrefab == null
+            || gameManager == null || !gameManager.IsRunning || gameManager.IsPaused
+            || gameManager.ElapsedTime < endSessionSpawnTime || Time.timeScale <= 0f
+            || player == null || player.CurrentHealth <= 0 || floor == null || gameCamera == null)
+        {
+            return null;
+        }
+
+        if (!TrySelectEndSessionPosition(out Vector2 position))
+        {
+            return null;
+        }
+
+        EnemyEndSession enemy = Instantiate(endSessionEnemyPrefab, position, Quaternion.identity);
+        enemy.Initialize(player.transform, endSessionEnemyPrefab.BaseHealth, endSessionEnemyPrefab.BaseDamage);
+        hasSpawnedEndSessionEnemy = true;
+        return enemy;
+    }
+
+    private bool TrySelectEndSessionPosition(out Vector2 position)
+    {
+        CircleCollider2D collider = endSessionEnemyPrefab.GetComponent<CircleCollider2D>();
+        Vector3 scale = endSessionEnemyPrefab.transform.lossyScale;
+        float radius = collider.radius * Mathf.Max(Mathf.Abs(scale.x), Mathf.Abs(scale.y));
+        int wallMask = LayerMask.GetMask("Wall");
+
+        for (int attempt = 0; attempt < 20; attempt++)
+        {
+            if (TrySelectSpawnPosition(endSessionEnemyPrefab, out position)
+                && Physics2D.OverlapCircle(position, radius, wallMask) == null)
+            {
+                return true;
+            }
+        }
+
+        Bounds bounds = floor.bounds;
+        float inset = radius + 0.5f;
+
+        if (bounds.size.x > inset * 2f && bounds.size.y > inset * 2f)
+        {
+            for (int attempt = 0; attempt < 40; attempt++)
+            {
+                position = new Vector2(Random.Range(bounds.min.x + inset, bounds.max.x - inset),
+                    Random.Range(bounds.min.y + inset, bounds.max.y - inset));
+
+                if (Vector2.Distance(position, player.transform.position) > radius + 2f
+                    && Physics2D.OverlapCircle(position, radius, wallMask) == null)
+                {
+                    return true;
+                }
+            }
+        }
+
+        position = Vector2.zero;
+        return false;
     }
 
     public Enemy SpawnEnemy()

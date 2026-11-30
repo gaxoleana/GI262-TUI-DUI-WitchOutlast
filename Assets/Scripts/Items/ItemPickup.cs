@@ -3,12 +3,19 @@ using UnityEngine;
 [RequireComponent(typeof(CircleCollider2D))]
 public class ItemPickup : MonoBehaviour
 {
-    [SerializeField] private ItemData itemData;
-    private bool collected;
+    [SerializeField] private Item item;
+
+    private void Awake()
+    {
+        if (item == null)
+        {
+            item = GetComponent<Item>();
+        }
+    }
 
     public bool IsCollected
     {
-        get { return collected; }
+        get { return item != null && item.IsStored; }
     }
 
     public float WorldRadius
@@ -22,20 +29,18 @@ public class ItemPickup : MonoBehaviour
 
     private void OnTriggerStay2D(Collider2D other)
     {
-        if (collected || itemData == null)
+        if (IsCollected || item == null)
         {
             return;
         }
 
         Inventory inventory = other.GetComponentInParent<Inventory>();
 
-        if (inventory == null || !inventory.TryAdd(itemData))
+        if (inventory == null)
         {
             return;
         }
 
-        collected = true;
-        gameObject.SetActive(false);
-        Destroy(gameObject);
+        inventory.TryAdd(item);
     }
 }

@@ -13,13 +13,25 @@ public class FireSpell : Weapon
 
     public override string DisplayName { get { return "Fire Spell"; } }
     public int FireballCount { get { return Mathf.Max(1, WeaponLevel); } }
+    public bool IsPermanent { get { return IsUnlocked && WeaponLevel >= MaxLevel; } }
     public float Duration { get { return duration + Mathf.Max(0, WeaponLevel - 1) * durationIncreasePerLevel; } }
-    public float Cooldown { get { return Mathf.Max(0.5f, cooldown - Mathf.Max(0, WeaponLevel - 1) * cooldownDecreasePerLevel); } }
-    protected override float AttackInterval { get { return Duration + Cooldown; } }
+    public float Cooldown { get { return IsPermanent ? 0f : Mathf.Max(0.5f, cooldown - Mathf.Max(0, WeaponLevel - 1) * cooldownDecreasePerLevel); } }
+    protected override float AttackInterval { get { return IsPermanent ? 0.1f : Duration + Cooldown; } }
+    protected override float AttackProgressSpeed
+    {
+        get { return (Duration + Cooldown) / (Duration + Cooldown / player.AttackSpeedMultiplier); }
+    }
 
     public override void Attack()
     {
         if (!IsUnlocked || player == null || player.CurrentHealth <= 0 || fireballPrefab == null)
+        {
+            return;
+        }
+
+        fireballs.RemoveAll(fireball => fireball == null);
+
+        if (IsPermanent && fireballs.Count == FireballCount)
         {
             return;
         }
@@ -39,6 +51,21 @@ public class FireSpell : Weapon
     {
         ClearFireballs();
         base.ResetUpgrades();
+    }
+
+    public override bool Upgrade()
+    {
+        if (!base.Upgrade())
+        {
+            return false;
+        }
+
+        if (IsPermanent && isActiveAndEnabled)
+        {
+            Attack();
+        }
+
+        return true;
     }
 
     private void OnDisable()

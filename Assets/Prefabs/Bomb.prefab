@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 8328108566004612247}
   - component: {fileID: 1000000200}
   - component: {fileID: 1000000201}
+  - component: {fileID: 8900000000000000001}
   m_Layer: 0
   m_Name: Bomb
   m_TagString: Untagged
@@ -83,8 +84,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
-  m_Color: {r: 0.4117647, g: 0.4117647, b: 0.4117647, a: 1}
+  m_Sprite: {fileID: -5020514758781672274, guid: 15764c3e1702b1a429f693e8a161f0d9, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -94,6 +95,19 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!114 &1000000200
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1533254601038376968}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c3ac9fc456f5eea9f887c7f1c99f7a1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ItemPickup
+  item: {fileID: 8900000000000000001}
 --- !u!58 &1000000201
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -130,7 +144,7 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.5
---- !u!114 &1000000200
+--- !u!114 &8900000000000000001
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -139,7 +153,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 1533254601038376968}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4c3ac9fc456f5eea9f887c7f1c99f7a1, type: 3}
+  m_Script: {fileID: 11500000, guid: 91636e1821df5d8baecb597c1f4036ef, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ItemPickup
-  itemData: {fileID: 11400000, guid: 8e02f6a3b71e52eca96e577b54971bcc, type: 2}
+  m_EditorClassIdentifier: Assembly-CSharp::Bomb
+  itemName: Bomb
+  damage: 1000
+  radius: 5
