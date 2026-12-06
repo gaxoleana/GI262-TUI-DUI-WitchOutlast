@@ -20,6 +20,7 @@ public abstract class Enemy : MonoBehaviour
 
     protected Rigidbody2D enemyBody;
     private int currentDamage;
+    private CircleCollider2D bodyCollider;
 
     protected Transform PlayerTarget => player;
 
@@ -36,6 +37,7 @@ public abstract class Enemy : MonoBehaviour
         currentHealth = Mathf.Max(1, Mathf.CeilToInt(baseHealth * HealthMultiplier));
         currentDamage = baseDamage;
         enemyBody = GetComponent<Rigidbody2D>();
+        bodyCollider = GetComponent<CircleCollider2D>();
     }
 
     public void Initialize(Transform playerTarget, int health, int damage)
@@ -57,6 +59,12 @@ public abstract class Enemy : MonoBehaviour
         Vector2 playerPosition = player.position;
         float moveDistance = moveSpeed * Time.fixedDeltaTime;
 
+        if (EnemyPathfinding.Instance != null)
+        {
+            enemyBody.linearVelocity = EnemyPathfinding.Instance.GetDirection(enemyPosition, NavigationRadius, moveDistance) * moveSpeed;
+            return;
+        }
+
         Vector2 nextPosition = Vector2.MoveTowards(enemyPosition, playerPosition, moveDistance);
         Vector2 movement = nextPosition - enemyPosition;
 
@@ -71,6 +79,13 @@ public abstract class Enemy : MonoBehaviour
             return;
         }
 
+        if (EnemyPathfinding.Instance != null)
+        {
+            enemyBody.linearVelocity = EnemyPathfinding.Instance.GetRetreatDirection(enemyBody.position,
+                NavigationRadius, moveSpeed * Time.fixedDeltaTime) * moveSpeed;
+            return;
+        }
+
         Vector2 direction = enemyBody.position - (Vector2)player.position;
 
         if (direction.sqrMagnitude < 0.001f)
@@ -79,6 +94,16 @@ public abstract class Enemy : MonoBehaviour
         }
 
         enemyBody.linearVelocity = direction.normalized * moveSpeed;
+    }
+
+    private float NavigationRadius
+    {
+        get
+        {
+            Vector3 scale = transform.lossyScale;
+            float radius = bodyCollider != null ? bodyCollider.radius : 0.5f;
+            return radius * Mathf.Max(Mathf.Abs(scale.x), Mathf.Abs(scale.y));
+        }
     }
 
     protected void StopMoving()

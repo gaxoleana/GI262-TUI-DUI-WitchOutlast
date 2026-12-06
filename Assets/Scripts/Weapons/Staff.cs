@@ -56,13 +56,20 @@ public class Staff : Weapon
 
     private Enemy FindNearestEnemy()
     {
+        Camera gameCamera = Camera.main;
+
+        if (gameCamera == null)
+        {
+            return null;
+        }
+
         Enemy[] enemies = FindObjectsByType<Enemy>(FindObjectsInactive.Exclude);
         Enemy nearestEnemy = null;
         float nearestDistance = float.PositiveInfinity;
 
         foreach (Enemy enemy in enemies)
         {
-            if (!enemy.isActiveAndEnabled || enemy.CurrentHealth <= 0)
+            if (!enemy.isActiveAndEnabled || enemy.CurrentHealth <= 0 || !IsOnScreen(enemy, gameCamera))
             {
                 continue;
             }
@@ -77,5 +84,12 @@ public class Staff : Weapon
         }
 
         return nearestEnemy;
+    }
+
+    private bool IsOnScreen(Enemy enemy, Camera gameCamera)
+    {
+        Vector3 position = gameCamera.WorldToViewportPoint(enemy.transform.position);
+        return position.z > 0f && position.x >= 0f && position.x <= 1f
+            && position.y >= 0f && position.y <= 1f;
     }
 }

@@ -10,8 +10,10 @@ public class ItemSpawner : MonoBehaviour
     [SerializeField, Min(0.1f)] private float spawnInterval = 120f;
     [SerializeField, Min(1)] private int maxItems = 5;
     [SerializeField, Min(0f)] private float spawnDistance = 1f;
+    [SerializeField, Min(0f)] private float spawnClearance = 0.25f;
 
     private readonly List<ItemPickup> spawnedItems = new List<ItemPickup>();
+    private readonly List<Collider2D> obstacles = new List<Collider2D>();
     private float spawnTimer;
 
     public int GroundItemCount
@@ -118,7 +120,7 @@ public class ItemSpawner : MonoBehaviour
                 continue;
             }
 
-            if (Physics2D.OverlapCircle(candidate, radius, LayerMask.GetMask("Wall")) != null)
+            if (HasObstacle(candidate, radius))
             {
                 continue;
             }
@@ -142,5 +144,11 @@ public class ItemSpawner : MonoBehaviour
         }
 
         return false;
+    }
+
+    private bool HasObstacle(Vector2 position, float radius)
+    {
+        ContactFilter2D filter = new ContactFilter2D { useTriggers = false };
+        return Physics2D.OverlapCircle(position, radius + spawnClearance, filter, obstacles) > 0;
     }
 }

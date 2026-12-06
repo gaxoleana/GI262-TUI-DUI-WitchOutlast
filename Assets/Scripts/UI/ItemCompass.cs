@@ -77,6 +77,6 @@ public class ItemCompass : MonoBehaviour
 
     private bool CanPointTo(ItemPickup item)
     {
-        return item.isActiveAndEnabled && !item.IsCollected;
+        return item.isActiveAndEnabled && !item.IsCollected && item.GetComponent<KeyItem>() == null;
     }
 }

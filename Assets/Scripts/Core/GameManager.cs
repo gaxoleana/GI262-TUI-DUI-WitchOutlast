@@ -11,11 +11,14 @@ public class GameManager : MonoBehaviour
     private float elapsedTime;
     private int killCount;
     private bool isPaused;
+    private bool isMenuPaused;
     private float resumeTimeScale = 1f;
 
     public bool IsRunning => isRunning;
 
     public bool IsPaused => isPaused;
+
+    public bool IsMenuPaused => isPaused && isMenuPaused;
 
     public float ElapsedTime => elapsedTime;
 
@@ -34,6 +37,7 @@ public class GameManager : MonoBehaviour
         {
             Time.timeScale = resumeTimeScale;
             isPaused = false;
+            isMenuPaused = false;
         }
     }
 
@@ -54,6 +58,7 @@ public class GameManager : MonoBehaviour
 
         Time.timeScale = 1f;
         isPaused = false;
+        isMenuPaused = false;
         elapsedTime = 0f;
         killCount = 0;
         player.ResetProgression();
@@ -97,8 +102,20 @@ public class GameManager : MonoBehaviour
 
         resumeTimeScale = Time.timeScale;
         isPaused = true;
+        isMenuPaused = false;
         Time.timeScale = 0f;
         player.SetMovementEnabled(false);
+        return true;
+    }
+
+    public bool PauseForMenu()
+    {
+        if (!PauseRun())
+        {
+            return false;
+        }
+
+        isMenuPaused = true;
         return true;
     }
 
@@ -110,6 +127,7 @@ public class GameManager : MonoBehaviour
         }
 
         isPaused = false;
+        isMenuPaused = false;
         Time.timeScale = resumeTimeScale;
         player.SetMovementEnabled(true);
     }
@@ -130,6 +148,7 @@ public class GameManager : MonoBehaviour
         }
 
         isRunning = false;
+        isMenuPaused = false;
         player.Buffs.ClearBuffs();
 
         if (isPaused)

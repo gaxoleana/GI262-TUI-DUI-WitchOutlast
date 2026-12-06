@@ -47,6 +47,11 @@ public class SecretDoor : MonoBehaviour
             doorRenderer.enabled = false;
         }
 
+        if (EnemyPathfinding.Instance != null)
+        {
+            EnemyPathfinding.Instance.RebuildGrid();
+        }
+
         return true;
     }
 }

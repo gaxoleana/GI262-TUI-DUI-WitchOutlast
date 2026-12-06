@@ -4,6 +4,7 @@ using UnityEngine;
 public class FireSpell : Weapon
 {
     [SerializeField] private FireballOrbit fireballPrefab;
+    [SerializeField] private AudioSource castAudioSource;
     [SerializeField, Min(0.1f)] private float orbitRadius = 3f;
     [SerializeField, Min(0.1f)] private float duration = 8f;
     [SerializeField, Min(0.1f)] private float cooldown = 8f;
@@ -60,6 +61,11 @@ public class FireSpell : Weapon
             FireballOrbit fireball = Instantiate(fireballPrefab, transform);
             fireball.Initialize(this, player.transform, angle, orbitRadius, Duration, Damage);
             fireballs.Add(fireball);
+        }
+
+        if (castAudioSource != null && castAudioSource.clip != null)
+        {
+            castAudioSource.PlayOneShot(castAudioSource.clip);
         }
     }
 

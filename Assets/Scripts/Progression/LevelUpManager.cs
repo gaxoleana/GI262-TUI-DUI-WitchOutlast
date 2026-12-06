@@ -72,6 +72,11 @@ public class LevelUpManager : MonoBehaviour
 
     public void ShowUpgradeChoices()
     {
+        if (gameManager.IsMenuPaused)
+        {
+            return;
+        }
+
         if (PendingUpgrades <= 0 || !HasAvailableUpgrades() || !gameManager.IsRunning || player.CurrentHealth <= 0)
         {
             FinishChoices();
@@ -120,7 +125,7 @@ public class LevelUpManager : MonoBehaviour
 
         pendingMaxUpgrades++;
         ShowUpgradeChoices();
-        return IsChoosingUpgrade;
+        return PendingUpgrades > 0;
     }
 
     public void ChooseFireSpellUpgrade()

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Witch Outlast</title>
+    <link rel="icon" href="TemplateData/favicon.ico">
+    <link rel="stylesheet" href="TemplateData/style.css">
+  </head>
+  <body>
+    <main id="unity-container">
+      <canvas id="unity-canvas" width="{{{ WIDTH }}}" height="{{{ HEIGHT }}}" tabindex="-1" aria-label="Witch Outlast"></canvas>
+      <div id="unity-loading-bar" role="status">
+        <div id="unity-loading-title">Witch Outlast</div>
+        <div id="unity-progress-track"><div id="unity-progress-bar-full"></div></div>
+      </div>
+      <div id="unity-warning" role="alert"></div>
+      <button id="unity-fullscreen-button" type="button" aria-label="Enter fullscreen" title="Fullscreen" disabled>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M8 21H3v-5"/></svg>
+      </button>
+    </main>
+    <script>
+      var canvas = document.querySelector("#unity-canvas");
+      var container = document.querySelector("#unity-container");
+      var fullscreenButton = document.querySelector("#unity-fullscreen-button");
+
+      function unityShowBanner(message, type) {
+        var banner = document.querySelector("#unity-warning");
+        var item = document.createElement("div");
+        item.textContent = message;
+        item.className = type === "error" ? "error" : "warning";
+        banner.appendChild(item);
+        if (type !== "error") setTimeout(() => item.remove(), 5000);
+      }
+
+      var buildUrl = "Build";
+      var loaderUrl = buildUrl + "/{{{ LOADER_FILENAME }}}";
+      var config = {
+        arguments: [],
+        dataUrl: buildUrl + "/{{{ DATA_FILENAME }}}",
+        frameworkUrl: buildUrl + "/{{{ FRAMEWORK_FILENAME }}}",
+#if USE_WASM
+        codeUrl: buildUrl + "/{{{ CODE_FILENAME }}}",
+#endif
+#if SYMBOLS_FILENAME
+        symbolsUrl: buildUrl + "/{{{ SYMBOLS_FILENAME }}}",
+#endif
+        streamingAssetsUrl: "StreamingAssets",
+        companyName: {{{ JSON.stringify(COMPANY_NAME) }}},
+        productName: {{{ JSON.stringify(PRODUCT_NAME) }}},
+        productVersion: {{{ JSON.stringify(PRODUCT_VERSION) }}},
+        matchWebGLToCanvasSize: true,
+        showBanner: unityShowBanner
+      };
+
+      fullscreenButton.onclick = async () => {
+        try {
+          if (document.fullscreenElement) await document.exitFullscreen();
+          else await container.requestFullscreen({ navigationUI: "hide" });
+          canvas.focus();
+        } catch (error) {
+          unityShowBanner("Fullscreen is unavailable. Use the fullscreen option on the game page.", "warning");
+        }
+      };
+
+      document.addEventListener("fullscreenchange", () => {
+        var active = Boolean(document.fullscreenElement);
+        fullscreenButton.setAttribute("aria-label", active ? "Exit fullscreen" : "Enter fullscreen");
+        fullscreenButton.title = active ? "Exit fullscreen (Esc)" : "Fullscreen";
+      });
+
+      var script = document.createElement("script");
+      script.src = loaderUrl;
+      script.onload = () => {
+        createUnityInstance(canvas, config, progress => {
+          document.querySelector("#unity-progress-bar-full").style.width = progress * 100 + "%";
+        }).then(() => {
+          document.querySelector("#unity-loading-bar").hidden = true;
+          fullscreenButton.disabled = false;
+        }).catch(message => unityShowBanner(message, "error"));
+      };
+      script.onerror = () => unityShowBanner("Unable to load the game. Please refresh this page.", "error");
+      document.body.appendChild(script);
+    </script>
+  </body>
+</html>

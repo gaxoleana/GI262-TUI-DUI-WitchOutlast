@@ -60,7 +60,7 @@ public class Projectile : MonoBehaviour
 
             Finish();
         }
-        else if (other.gameObject.layer == LayerMask.NameToLayer("Wall"))
+        else if (!other.isTrigger && other.GetComponentInParent<Player>() == null)
         {
             Finish();
         }

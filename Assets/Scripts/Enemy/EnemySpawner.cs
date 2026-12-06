@@ -142,8 +142,11 @@ public class EnemySpawner : MonoBehaviour
                 position = new Vector2(Random.Range(bounds.min.x + inset, bounds.max.x - inset),
                     Random.Range(bounds.min.y + inset, bounds.max.y - inset));
 
-                if (Vector2.Distance(position, player.transform.position) > radius + 2f
-                    && Physics2D.OverlapCircle(position, radius, wallMask) == null)
+                bool clear = EnemyPathfinding.Instance != null
+                    ? EnemyPathfinding.Instance.IsPositionClear(position, radius)
+                    : Physics2D.OverlapCircle(position, radius, wallMask) == null;
+
+                if (Vector2.Distance(position, player.transform.position) > radius + 2f && clear)
                 {
                     return true;
                 }
@@ -305,12 +308,22 @@ public class EnemySpawner : MonoBehaviour
             return false;
         }
 
-        int areaIndex = Random.Range(0, spawnAreas.Count);
-        Rect selectedArea = spawnAreas[areaIndex];
-        float spawnX = Random.Range(selectedArea.xMin, selectedArea.xMax);
-        float spawnY = Random.Range(selectedArea.yMin, selectedArea.yMax);
-        spawnPosition = new Vector2(spawnX, spawnY);
-        return true;
+        for (int attempt = 0; attempt < 20; attempt++)
+        {
+            int areaIndex = Random.Range(0, spawnAreas.Count);
+            Rect selectedArea = spawnAreas[areaIndex];
+            float spawnX = Random.Range(selectedArea.xMin, selectedArea.xMax);
+            float spawnY = Random.Range(selectedArea.yMin, selectedArea.yMax);
+            Vector2 candidate = new Vector2(spawnX, spawnY);
+
+            if (EnemyPathfinding.Instance == null || EnemyPathfinding.Instance.IsPositionClear(candidate, enemyRadius))
+            {
+                spawnPosition = candidate;
+                return true;
+            }
+        }
+
+        return false;
     }
 
     private void AddSpawnArea(List<Rect> spawnAreas, float minX, float minY, float maxX, float maxY,

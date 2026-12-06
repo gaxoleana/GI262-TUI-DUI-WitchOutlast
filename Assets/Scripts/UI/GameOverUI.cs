@@ -77,13 +77,19 @@ public class GameOverUI : MonoBehaviour
 
     private void ReloadScene(bool startImmediately)
     {
-        if (isRestarting || gameManager.IsRunning || !endPanel.activeSelf)
+        bool isShowingResults = !gameManager.IsRunning && endPanel.activeSelf;
+
+        if (isRestarting || (!isShowingResults && !gameManager.IsMenuPaused))
         {
             return;
         }
 
         isRestarting = true;
         startNextRun = startImmediately;
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.SaveVolumeSettings();
+        }
         restartButton.interactable = false;
         menuButton.interactable = false;
         Time.timeScale = 1f;
